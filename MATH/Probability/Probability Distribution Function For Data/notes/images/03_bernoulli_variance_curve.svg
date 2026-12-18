@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400">
+<rect width="100%" height="100%" fill="#ffffff" rx="10" stroke="#e2e8f0" stroke-width="1"/>
+<text x="380.0" y="32" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Bernoulli Variance Curve: Var(X) = p(1 - p)</text>
+<line x1="78" y1="336.0" x2="718" y2="336.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="340.0" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.00</text>
+<line x1="78" y1="287.1" x2="718" y2="287.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="291.1" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.05</text>
+<line x1="78" y1="238.1" x2="718" y2="238.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="242.1" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.10</text>
+<line x1="78" y1="189.2" x2="718" y2="189.2" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="193.2" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.15</text>
+<line x1="78" y1="140.3" x2="718" y2="140.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="144.3" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.20</text>
+<line x1="78" y1="91.4" x2="718" y2="91.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="68" y="95.4" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.25</text>
+<line x1="78.0" y1="62" x2="78.0" y2="336" stroke="#f1f5f9" stroke-width="1"/>
+<text x="78.0" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.0</text>
+<line x1="142.0" y1="62" x2="142.0" y2="336" stroke="#f1f5f9" stroke-width="1"/>
+<text x="142.0" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.1</text>
+<line x1="206.0" y1="62" x2="206.0" y2="336" stroke="#f1f5f9" stroke-width="1"/>
+<text x="206.0" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.2</text>
+<line x1="270.0" y1="62" x2="270.0" y2="336" stroke="#f1f5f9" stroke-width="1"/>
+<text x="270.0" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.3</text>
+<line x1="334.0" y1="62" x2="334.0" y2="336" stroke="#f1f5f9" stroke-width="1"/>
+<text x="334.0" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.4</text>
+<line x1="398.0" y1="62" x2="398.0" y2="336" stroke="#f1f5f9" stroke-width="1"/>
+<text x="398.0" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.5</text>
+<line x1="462.0" y1="62" x2="462.0" y2="336" stroke="#f1f5f9" stroke-width="1"/>
+<text x="462.0" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.6</text>
+<line x1="526.0" y1="62" x2="526.0" y2="336" stroke="#f1f5f9" stroke-width="1"/>
+<text x="526.0" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.7</text>
+<line x1="590.0" y1="62" x2="590.0" y2="336" stroke="#f1f5f9" stroke-width="1"/>
+<text x="590.0" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.8</text>
+<line x1="654.0" y1="62" x2="654.0" y2="336" stroke="#f1f5f9" stroke-width="1"/>
+<text x="654.0" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">0.9</text>
+<line x1="718.0" y1="62" x2="718.0" y2="336" stroke="#f1f5f9" stroke-width="1"/>
+<text x="718.0" y="354" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">1.0</text>
+<line x1="78" y1="62" x2="78" y2="336" stroke="#334155" stroke-width="1.5"/>
+<line x1="78" y1="336" x2="718" y2="336" stroke="#334155" stroke-width="1.5"/>
+<text x="398.0" y="386" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#334155">Success Probability (p)</text>
+<text x="22" y="199.0" text-anchor="middle" transform="rotate(-90 22 199.0)" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#334155">Variance Var(X) = p(1 - p)</text>
+<polygon points="78.0,336.0 78.0,336.0 84.4,326.3 90.8,316.8 97.2,307.5 103.6,298.4 110.0,289.5 116.4,280.8 122.8,272.3 129.2,264.0 135.6,255.9 142.0,247.9 148.4,240.2 154.8,232.7 161.2,225.3 167.6,218.2 174.0,211.2 180.4,204.5 186.8,197.9 193.2,191.6 199.6,185.4 206.0,179.4 212.4,173.7 218.8,168.1 225.2,162.7 231.6,157.5 238.0,152.5 244.4,147.7 250.8,143.1 257.2,138.7 263.6,134.5 270.0,130.5 276.4,126.7 282.8,123.1 289.2,119.6 295.6,116.4 302.0,113.4 308.4,110.5 314.8,107.9 321.2,105.4 327.6,103.2 334.0,101.1 340.4,99.3 346.8,97.6 353.2,96.2 359.6,94.9 366.0,93.8 372.4,92.9 378.8,92.2 385.2,91.7 391.6,91.5 398.0,91.4 404.4,91.5 410.8,91.7 417.2,92.2 423.6,92.9 430.0,93.8 436.4,94.9 442.8,96.2 449.2,97.6 455.6,99.3 462.0,101.1 468.4,103.2 474.8,105.4 481.2,107.9 487.6,110.5 494.0,113.4 500.4,116.4 506.8,119.6 513.2,123.1 519.6,126.7 526.0,130.5 532.4,134.5 538.8,138.7 545.2,143.1 551.6,147.7 558.0,152.5 564.4,157.5 570.8,162.7 577.2,168.1 583.6,173.7 590.0,179.4 596.4,185.4 602.8,191.6 609.2,197.9 615.6,204.5 622.0,211.2 628.4,218.2 634.8,225.3 641.2,232.7 647.6,240.2 654.0,247.9 660.4,255.9 666.8,264.0 673.2,272.3 679.6,280.8 686.0,289.5 692.4,298.4 698.8,307.5 705.2,316.8 711.6,326.3 718.0,336.0 718.0,336.0" fill="#93c5fd" fill-opacity="0.22"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.8" points="78.0,336.0 84.4,326.3 90.8,316.8 97.2,307.5 103.6,298.4 110.0,289.5 116.4,280.8 122.8,272.3 129.2,264.0 135.6,255.9 142.0,247.9 148.4,240.2 154.8,232.7 161.2,225.3 167.6,218.2 174.0,211.2 180.4,204.5 186.8,197.9 193.2,191.6 199.6,185.4 206.0,179.4 212.4,173.7 218.8,168.1 225.2,162.7 231.6,157.5 238.0,152.5 244.4,147.7 250.8,143.1 257.2,138.7 263.6,134.5 270.0,130.5 276.4,126.7 282.8,123.1 289.2,119.6 295.6,116.4 302.0,113.4 308.4,110.5 314.8,107.9 321.2,105.4 327.6,103.2 334.0,101.1 340.4,99.3 346.8,97.6 353.2,96.2 359.6,94.9 366.0,93.8 372.4,92.9 378.8,92.2 385.2,91.7 391.6,91.5 398.0,91.4 404.4,91.5 410.8,91.7 417.2,92.2 423.6,92.9 430.0,93.8 436.4,94.9 442.8,96.2 449.2,97.6 455.6,99.3 462.0,101.1 468.4,103.2 474.8,105.4 481.2,107.9 487.6,110.5 494.0,113.4 500.4,116.4 506.8,119.6 513.2,123.1 519.6,126.7 526.0,130.5 532.4,134.5 538.8,138.7 545.2,143.1 551.6,147.7 558.0,152.5 564.4,157.5 570.8,162.7 577.2,168.1 583.6,173.7 590.0,179.4 596.4,185.4 602.8,191.6 609.2,197.9 615.6,204.5 622.0,211.2 628.4,218.2 634.8,225.3 641.2,232.7 647.6,240.2 654.0,247.9 660.4,255.9 666.8,264.0 673.2,272.3 679.6,280.8 686.0,289.5 692.4,298.4 698.8,307.5 705.2,316.8 711.6,326.3 718.0,336.0"/>
+<line x1="206.0" y1="179.4" x2="590.0" y2="179.4" stroke="#16a34a" stroke-width="1.6" stroke-dasharray="5,4"/>
+<line x1="398.0" y1="91.4" x2="398.0" y2="336.0" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,4"/>
+<circle cx="78.0" cy="336.0" r="3.5" fill="#2563eb"/>
+<circle cx="142.0" cy="247.9" r="3.5" fill="#2563eb"/>
+<circle cx="270.0" cy="130.5" r="3.5" fill="#2563eb"/>
+<circle cx="334.0" cy="101.1" r="3.5" fill="#2563eb"/>
+<circle cx="462.0" cy="101.1" r="3.5" fill="#2563eb"/>
+<circle cx="526.0" cy="130.5" r="3.5" fill="#2563eb"/>
+<circle cx="654.0" cy="247.9" r="3.5" fill="#2563eb"/>
+<circle cx="718.0" cy="336.0" r="3.5" fill="#2563eb"/>
+<circle cx="398.0" cy="91.4" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="398.0" y="79.4" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#dc2626">Max Uncertainty: (0.5, 0.25)</text>
+<circle cx="206.0" cy="179.4" r="5" fill="#16a34a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="590.0" cy="179.4" r="5" fill="#16a34a" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="280.0" y="184.4" width="236" height="18" rx="4" fill="#ffffff" fill-opacity="0.9"/>
+<text x="398.0" y="197.4" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#15803d">Symmetry: Var(0.2) = Var(0.8) = 0.16</text>
+<text x="602.8" y="169.4" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#15803d">Dariyo (p=0.8)</text>
+</svg>

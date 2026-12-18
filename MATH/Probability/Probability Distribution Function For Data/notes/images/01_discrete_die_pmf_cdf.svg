@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380">
+<rect width="100%" height="100%" fill="#ffffff" rx="10" stroke="#e2e8f0" stroke-width="1"/>
+<text x="380.0" y="30" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Discrete Random Variable: Fair Die PMF &amp; Step CDF</text>
+<text x="380.0" y="50" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">Highlighted: X ≤ 2  (P(X ≤ 2) = P(1) + P(2) = 1/6 + 1/6 = 1/3)</text>
+<text x="210.5" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">PMF: Fair Die — P(X = x)</text>
+<line x1="68" y1="307.0" x2="353" y2="307.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="61" y="311.0" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">0</text>
+<line x1="68" y1="234.9" x2="353" y2="234.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="61" y="238.9" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">1/12</text>
+<line x1="68" y1="162.8" x2="353" y2="162.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="61" y="166.8" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">1/6</text>
+<line x1="68" y1="90.7" x2="353" y2="90.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="61" y="94.7" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">1/4</text>
+<line x1="68" y1="82" x2="68" y2="307" stroke="#334155" stroke-width="1.5"/>
+<line x1="68" y1="307" x2="353" y2="307" stroke="#334155" stroke-width="1.5"/>
+<rect x="78.0" y="162.8" width="27.5" height="144.2" rx="3" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="91.8" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">1</text>
+<rect x="125.5" y="162.8" width="27.5" height="144.2" rx="3" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="139.2" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">2</text>
+<text x="115.5" y="152.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1d4ed8">each 1/6</text>
+<rect x="173.0" y="162.8" width="27.5" height="144.2" rx="3" fill="#93c5fd" stroke="#60a5fa" stroke-width="1.3"/>
+<text x="186.8" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">3</text>
+<rect x="220.5" y="162.8" width="27.5" height="144.2" rx="3" fill="#93c5fd" stroke="#60a5fa" stroke-width="1.3"/>
+<text x="234.2" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">4</text>
+<rect x="268.0" y="162.8" width="27.5" height="144.2" rx="3" fill="#93c5fd" stroke="#60a5fa" stroke-width="1.3"/>
+<text x="281.8" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">5</text>
+<rect x="315.5" y="162.8" width="27.5" height="144.2" rx="3" fill="#93c5fd" stroke="#60a5fa" stroke-width="1.3"/>
+<text x="329.2" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">6</text>
+<text x="210.5" y="349" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#334155">Die Face (x)</text>
+<text x="584.5" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">CDF: Fair Die — P(X ≤ x)</text>
+<line x1="442" y1="307.0" x2="727" y2="307.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="435" y="311.0" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">0</text>
+<line x1="442" y1="272.9" x2="727" y2="272.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="435" y="276.9" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">1/6</text>
+<line x1="442" y1="238.8" x2="727" y2="238.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="435" y="242.8" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">2/6</text>
+<line x1="442" y1="204.7" x2="727" y2="204.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="435" y="208.7" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">3/6</text>
+<line x1="442" y1="170.6" x2="727" y2="170.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="435" y="174.6" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">4/6</text>
+<line x1="442" y1="136.5" x2="727" y2="136.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="435" y="140.5" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">5/6</text>
+<line x1="442" y1="102.5" x2="727" y2="102.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="435" y="106.5" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">1</text>
+<line x1="442" y1="82" x2="442" y2="307" stroke="#334155" stroke-width="1.5"/>
+<line x1="442" y1="307" x2="727" y2="307" stroke="#334155" stroke-width="1.5"/>
+<rect x="452.0" y="272.9" width="27.5" height="34.1" rx="3" fill="#93c5fd" stroke="#60a5fa" stroke-width="1.3"/>
+<text x="465.8" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">1</text>
+<rect x="499.5" y="238.8" width="27.5" height="68.2" rx="3" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="513.2" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">2</text>
+<text x="513.2" y="231.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">2/6 = 1/3</text>
+<rect x="547.0" y="204.7" width="27.5" height="102.3" rx="3" fill="#93c5fd" stroke="#60a5fa" stroke-width="1.3"/>
+<text x="560.8" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">3</text>
+<rect x="594.5" y="170.6" width="27.5" height="136.4" rx="3" fill="#93c5fd" stroke="#60a5fa" stroke-width="1.3"/>
+<text x="608.2" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">4</text>
+<rect x="642.0" y="136.5" width="27.5" height="170.5" rx="3" fill="#93c5fd" stroke="#60a5fa" stroke-width="1.3"/>
+<text x="655.8" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">5</text>
+<rect x="689.5" y="102.5" width="27.5" height="204.5" rx="3" fill="#93c5fd" stroke="#60a5fa" stroke-width="1.3"/>
+<text x="703.2" y="325" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0f172a">6</text>
+<text x="703.2" y="95.5" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">6/6 = 1</text>
+<text x="584.5" y="349" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#334155">Die Face (x)</text>
+</svg>
