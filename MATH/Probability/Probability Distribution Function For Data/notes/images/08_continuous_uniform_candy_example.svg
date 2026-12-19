@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="675" viewBox="0 0 760 675">
+<rect width="100%" height="100%" fill="#ffffff" rx="10" stroke="#e2e8f0" stroke-width="1"/>
+<text x="380.0" y="30" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Continuous Uniform Distribution: Candy Shop U(a = 10, b = 40)</text>
+<text x="380.0" y="50" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#475569">Constant density f(x) = 1 / (40 − 10) = 1/30 ≈ 0.0333   |   Mean = Median = 25   |   σ² = 75</text>
+<text x="400.0" y="78" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Probability Density Function (PDF) — f(x)</text>
+<line x1="80" y1="303.0" x2="720" y2="303.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="307.0" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#475569">0</text>
+<line x1="80" y1="255.2" x2="720" y2="255.2" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="259.2" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#475569">0.01</text>
+<line x1="80" y1="207.4" x2="720" y2="207.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="211.4" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#475569">0.02</text>
+<line x1="80" y1="143.7" x2="720" y2="143.7" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="72" y="147.7" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">1/30</text>
+<line x1="80" y1="111.9" x2="720" y2="111.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="115.9" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#475569">0.04</text>
+<line x1="80.0" y1="88" x2="80.0" y2="303" stroke="#f1f5f9" stroke-width="1"/>
+<text x="80.0" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">0</text>
+<line x1="144.0" y1="88" x2="144.0" y2="303" stroke="#f1f5f9" stroke-width="1"/>
+<text x="144.0" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">5</text>
+<line x1="208.0" y1="88" x2="208.0" y2="303" stroke="#f1f5f9" stroke-width="1"/>
+<text x="208.0" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0f172a">10</text>
+<line x1="272.0" y1="88" x2="272.0" y2="303" stroke="#f1f5f9" stroke-width="1"/>
+<text x="272.0" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0f172a">15</text>
+<line x1="336.0" y1="88" x2="336.0" y2="303" stroke="#f1f5f9" stroke-width="1"/>
+<text x="336.0" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">20</text>
+<line x1="400.0" y1="88" x2="400.0" y2="303" stroke="#f1f5f9" stroke-width="1"/>
+<text x="400.0" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0f172a">25</text>
+<line x1="464.0" y1="88" x2="464.0" y2="303" stroke="#f1f5f9" stroke-width="1"/>
+<text x="464.0" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0f172a">30</text>
+<line x1="528.0" y1="88" x2="528.0" y2="303" stroke="#f1f5f9" stroke-width="1"/>
+<text x="528.0" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">35</text>
+<line x1="592.0" y1="88" x2="592.0" y2="303" stroke="#f1f5f9" stroke-width="1"/>
+<text x="592.0" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0f172a">40</text>
+<line x1="656.0" y1="88" x2="656.0" y2="303" stroke="#f1f5f9" stroke-width="1"/>
+<text x="656.0" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">45</text>
+<line x1="720.0" y1="88" x2="720.0" y2="303" stroke="#f1f5f9" stroke-width="1"/>
+<text x="720.0" y="320" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">50</text>
+<rect x="208.0" y="143.7" width="384.0" height="159.3" fill="#dbeafe" fill-opacity="0.45"/>
+<rect x="272.0" y="143.7" width="192.0" height="159.3" fill="#3b82f6" fill-opacity="0.38" stroke="#1d4ed8" stroke-width="1.2"/>
+<line x1="336.0" y1="143.7" x2="336.0" y2="303.0" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="316.8" y="133.7" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#c2410c">x = 20 (P ≥ 20: 66.7%)</text>
+<line x1="400.0" y1="143.7" x2="400.0" y2="303.0" stroke="#dc2626" stroke-width="1.7" stroke-dasharray="5,3"/>
+<line x1="80.0" y1="303.0" x2="208.0" y2="303.0" stroke="#2563eb" stroke-width="2.6"/>
+<line x1="208.0" y1="303.0" x2="208.0" y2="143.7" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4,3"/>
+<line x1="208.0" y1="143.7" x2="592.0" y2="143.7" stroke="#2563eb" stroke-width="2.8"/>
+<line x1="592.0" y1="143.7" x2="592.0" y2="303.0" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4,3"/>
+<line x1="592.0" y1="303.0" x2="720.0" y2="303.0" stroke="#2563eb" stroke-width="2.6"/>
+<circle cx="208.0" cy="143.7" r="4.2" fill="#2563eb"/>
+<circle cx="208.0" cy="303.0" r="3.8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<circle cx="592.0" cy="143.7" r="4.2" fill="#2563eb"/>
+<circle cx="592.0" cy="303.0" r="3.8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="296.0" y="199.8" width="144" height="38" rx="5" fill="#ffffff" fill-opacity="0.92" stroke="#1d4ed8" stroke-width="1"/>
+<text x="368.0" y="215.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1e40af">P(15 ≤ X ≤ 30) = 0.50</text>
+<text x="368.0" y="230.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1e3a8a">(30 − 15) × 1/30 = 50%</text>
+<text x="419.2" y="133.7" text-anchor="start" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">μ = 25</text>
+<line x1="415.4" y1="130.7" x2="400.0" y2="141.7" stroke="#dc2626" stroke-width="1.1"/>
+<text x="144.0" y="264.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b">f(x) = 0</text>
+<text x="656.0" y="264.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b">f(x) = 0</text>
+<line x1="80" y1="88" x2="80" y2="303" stroke="#334155" stroke-width="1.5"/>
+<line x1="80" y1="303" x2="720" y2="303" stroke="#334155" stroke-width="1.5"/>
+<text x="20" y="195.5" text-anchor="middle" transform="rotate(-90 20 195.5)" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#334155">Density f(x)</text>
+<text x="400.0" y="375" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Cumulative Distribution Function (CDF) — F(x) = P(X ≤ x)</text>
+<line x1="80" y1="605.0" x2="720" y2="605.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="609.0" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">0.0</text>
+<line x1="80" y1="564.3" x2="720" y2="564.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="568.3" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">0.2</text>
+<line x1="80" y1="523.5" x2="720" y2="523.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="527.5" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">0.4</text>
+<line x1="80" y1="503.1" x2="720" y2="503.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="507.1" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">0.5</text>
+<line x1="80" y1="482.8" x2="720" y2="482.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="486.8" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">0.6</text>
+<line x1="80" y1="442.0" x2="720" y2="442.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="446.0" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">0.8</text>
+<line x1="80" y1="401.3" x2="720" y2="401.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="405.3" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#475569">1.0</text>
+<line x1="80.0" y1="385" x2="80.0" y2="605" stroke="#f1f5f9" stroke-width="1"/>
+<text x="80.0" y="622" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">0</text>
+<line x1="144.0" y1="385" x2="144.0" y2="605" stroke="#f1f5f9" stroke-width="1"/>
+<text x="144.0" y="622" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">5</text>
+<line x1="208.0" y1="385" x2="208.0" y2="605" stroke="#f1f5f9" stroke-width="1"/>
+<text x="208.0" y="622" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0f172a">10</text>
+<line x1="272.0" y1="385" x2="272.0" y2="605" stroke="#f1f5f9" stroke-width="1"/>
+<text x="272.0" y="622" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0f172a">15</text>
+<line x1="336.0" y1="385" x2="336.0" y2="605" stroke="#f1f5f9" stroke-width="1"/>
+<text x="336.0" y="622" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">20</text>
+<line x1="400.0" y1="385" x2="400.0" y2="605" stroke="#f1f5f9" stroke-width="1"/>
+<text x="400.0" y="622" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0f172a">25</text>
+<line x1="464.0" y1="385" x2="464.0" y2="605" stroke="#f1f5f9" stroke-width="1"/>
+<text x="464.0" y="622" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0f172a">30</text>
+<line x1="528.0" y1="385" x2="528.0" y2="605" stroke="#f1f5f9" stroke-width="1"/>
+<text x="528.0" y="622" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">35</text>
+<line x1="592.0" y1="385" x2="592.0" y2="605" stroke="#f1f5f9" stroke-width="1"/>
+<text x="592.0" y="622" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0f172a">40</text>
+<line x1="656.0" y1="385" x2="656.0" y2="605" stroke="#f1f5f9" stroke-width="1"/>
+<text x="656.0" y="622" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">45</text>
+<line x1="720.0" y1="385" x2="720.0" y2="605" stroke="#f1f5f9" stroke-width="1"/>
+<text x="720.0" y="622" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="400" fill="#64748b">50</text>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.8" points="80.0,605.0 208.0,605.0 592.0,401.3 720.0,401.3"/>
+<line x1="272.0" y1="571.0" x2="464.0" y2="571.0" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="4,3"/>
+<line x1="464.0" y1="571.0" x2="464.0" y2="469.2" stroke="#1d4ed8" stroke-width="1.6" stroke-dasharray="4,3"/>
+<circle cx="272.0" cy="571.0" r="4.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="400.0" cy="503.1" r="4.2" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="464.0" cy="469.2" r="4.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+<text x="263.0" y="563.0" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e40af">F(15) = 1/6</text>
+<text x="455.0" y="459.2" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e40af">F(30) = 2/3</text>
+<text x="473.0" y="524.1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e40af">ΔF = 0.50</text>
+<text x="384.6" y="493.1" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#dc2626">Median = 25</text>
+<text x="592.0" y="392.3" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#15803d">F(40) = 1.0</text>
+<line x1="80" y1="385" x2="80" y2="605" stroke="#334155" stroke-width="1.5"/>
+<line x1="80" y1="605" x2="720" y2="605" stroke="#334155" stroke-width="1.5"/>
+<text x="20" y="495.0" text-anchor="middle" transform="rotate(-90 20 495.0)" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#334155">CDF F(x)</text>
+<text x="400.0" y="661" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#334155">Candies Sold Daily (x)</text>
+</svg>
