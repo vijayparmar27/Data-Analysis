@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 390" width="940" height="390">
+  <title>Sum of Combinations Equals 2 to the n and Pascals Triangle</title>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0F172A; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 12.6px; fill: #64748B; }
+  </style>
+  <rect width="940" height="390" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="34" y="38" class="title">Total Subsets Identity:  C(n,0) + C(n,1) + … + C(n,n) = 2ⁿ</text>
+  <text x="34" y="58" class="subtitle">L-8 (01:21:41–01:27:45) — Every element has 2 choices (include or exclude), generating 2ⁿ subsets in total</text>
+
+  <!-- LEFT PANEL: POWER SET FOR S = (1, 2, 3) -->
+  <rect x="34" y="78" width="444" height="288" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="52" y="102" font-size="13.2" font-weight="700" fill="#0F172A">1. All Subsets of S = {1, 2, 3}   (n = 3  ⇒  2³ = 8)</text>
+  <text x="52" y="119" font-size="10.8" fill="#64748B">Grouped by subset size r  (0! = 1 leaves the set as-is → ∅)</text>
+  <rect x="52" y="136" width="54" height="36" rx="6" fill="#64748B"/>
+  <text x="79" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">r = 0</text>
+  <text x="140" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="#64748B">³C₀ = 1</text>
+  <rect x="180" y="139" width="84" height="30" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1.2"/>
+  <text x="222" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">∅</text>
+  <rect x="52" y="184" width="54" height="36" rx="6" fill="#2563EB"/>
+  <text x="79" y="206" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">r = 1</text>
+  <text x="140" y="206" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563EB">³C₁ = 3</text>
+  <rect x="180" y="187" width="84" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="222" y="206" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">{1}</text>
+  <rect x="274" y="187" width="84" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="316" y="206" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">{2}</text>
+  <rect x="368" y="187" width="84" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="410" y="206" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">{3}</text>
+  <rect x="52" y="232" width="54" height="36" rx="6" fill="#0D9488"/>
+  <text x="79" y="254" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">r = 2</text>
+  <text x="140" y="254" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D9488">³C₂ = 3</text>
+  <rect x="180" y="235" width="84" height="30" rx="6" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="222" y="254" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">{1,2}</text>
+  <rect x="274" y="235" width="84" height="30" rx="6" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="316" y="254" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">{1,3}</text>
+  <rect x="368" y="235" width="84" height="30" rx="6" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="410" y="254" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">{2,3}</text>
+  <rect x="52" y="280" width="54" height="36" rx="6" fill="#7C3AED"/>
+  <text x="79" y="302" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">r = 3</text>
+  <text x="140" y="302" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7C3AED">³C₃ = 1</text>
+  <rect x="180" y="283" width="84" height="30" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="222" y="302" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">{1,2,3}</text>
+
+  <rect x="52" y="328" width="408" height="28" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.1"/>
+  <text x="256" y="346" text-anchor="middle" font-size="11.8" font-weight="700" fill="#16A34A">Sum = 1 + 3 + 3 + 1 = 8 = 2 × 2 × 2 = 2³</text>
+
+  <!-- RIGHT PANEL: PASCAL'S TRIANGLE (n=0..5) -->
+  <rect x="496" y="78" width="410" height="288" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="514" y="102" font-size="13.2" font-weight="700" fill="#0F172A">2. Pascal’s Triangle — Row Sums Equal 2ⁿ</text>
+  <text x="514" y="119" font-size="10.8" fill="#64748B">Each entry is C(n, r); highlighted rows are L-8 examples</text>
+  <text x="514" y="152" font-size="10.5" font-weight="500" fill="#64748B">n=0</text>
+  <circle cx="668.0" cy="148" r="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="668.0" y="152" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <text x="822" y="152" font-size="10.5" font-weight="600" fill="#475569">= 2⁰ = 1</text>
+  <text x="514" y="186" font-size="10.5" font-weight="500" fill="#64748B">n=1</text>
+  <circle cx="647.0" cy="182" r="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="647.0" y="186" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <circle cx="689.0" cy="182" r="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="689.0" y="186" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <text x="822" y="186" font-size="10.5" font-weight="600" fill="#475569">= 2¹ = 2</text>
+  <text x="514" y="220" font-size="10.5" font-weight="500" fill="#64748B">n=2</text>
+  <circle cx="626.0" cy="216" r="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="626.0" y="220" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <circle cx="668.0" cy="216" r="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="668.0" y="220" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">2</text>
+  <circle cx="710.0" cy="216" r="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="710.0" y="220" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <text x="822" y="220" font-size="10.5" font-weight="600" fill="#475569">= 2² = 4</text>
+  <text x="514" y="254" font-size="10.5" font-weight="700" fill="#2563EB">n=3</text>
+  <circle cx="605.0" cy="250" r="14" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="605.0" y="254" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <circle cx="647.0" cy="250" r="14" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="647.0" y="254" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">3</text>
+  <circle cx="689.0" cy="250" r="14" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="689.0" y="254" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">3</text>
+  <circle cx="731.0" cy="250" r="14" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="731.0" y="254" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <text x="822" y="254" font-size="10.5" font-weight="700" fill="#2563EB">= 2³ = 8</text>
+  <text x="514" y="288" font-size="10.5" font-weight="500" fill="#64748B">n=4</text>
+  <circle cx="584.0" cy="284" r="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="584.0" y="288" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <circle cx="626.0" cy="284" r="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="626.0" y="288" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">4</text>
+  <circle cx="668.0" cy="284" r="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="668.0" y="288" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">6</text>
+  <circle cx="710.0" cy="284" r="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="710.0" y="288" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">4</text>
+  <circle cx="752.0" cy="284" r="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="752.0" y="288" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <text x="822" y="288" font-size="10.5" font-weight="600" fill="#475569">= 2⁴ = 16</text>
+  <text x="514" y="322" font-size="10.5" font-weight="700" fill="#D97706">n=5</text>
+  <circle cx="563.0" cy="318" r="14" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+  <text x="563.0" y="322" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <circle cx="605.0" cy="318" r="14" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+  <text x="605.0" y="322" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">5</text>
+  <circle cx="647.0" cy="318" r="14" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+  <text x="647.0" y="322" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">10</text>
+  <circle cx="689.0" cy="318" r="14" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+  <text x="689.0" y="322" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">10</text>
+  <circle cx="731.0" cy="318" r="14" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+  <text x="731.0" y="322" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">5</text>
+  <circle cx="773.0" cy="318" r="14" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+  <text x="773.0" y="322" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <text x="822" y="322" font-size="10.5" font-weight="700" fill="#D97706">= 2⁵ = 32</text>
+  <text x="701" y="348" text-anchor="middle" font-size="10.2" fill="#64748B">Tip: Binary choice for each element (0 = skip, 1 = pick) gives 2ⁿ subsets.</text>
+</svg>
