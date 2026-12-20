@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 336" width="940" height="336">
+  <title>Malaria Survival Rate Comparison</title>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0F172A; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 12.8px; fill: #64748B; }
+  </style>
+  <rect width="940" height="336" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="34" y="38" class="title">Comparing Survival Probabilities from the Same Cohort (n = 500)</text>
+  <text x="34" y="58" class="subtitle">L-4 Cohort Numbers — Conditioning reveals medicine efficacy vs. baseline (note: bonus comparison derived from video counts)</text>
+
+  <rect x="34" y="78" width="872" height="206" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="292.0" y1="100" x2="292.0" y2="250" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="292.0" y="268" text-anchor="middle" font-size="10.8" fill="#64748B">0%</text>
+  <line x1="379.3" y1="100" x2="379.3" y2="250" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="379.3" y="268" text-anchor="middle" font-size="10.8" fill="#64748B">10%</text>
+  <line x1="466.7" y1="100" x2="466.7" y2="250" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="466.7" y="268" text-anchor="middle" font-size="10.8" fill="#64748B">20%</text>
+  <line x1="554.0" y1="100" x2="554.0" y2="250" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="554.0" y="268" text-anchor="middle" font-size="10.8" fill="#64748B">30%</text>
+  <line x1="641.3" y1="100" x2="641.3" y2="250" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="641.3" y="268" text-anchor="middle" font-size="10.8" fill="#64748B">40%</text>
+  <line x1="728.7" y1="100" x2="728.7" y2="250" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="728.7" y="268" text-anchor="middle" font-size="10.8" fill="#64748B">50%</text>
+  <line x1="816.0" y1="100" x2="816.0" y2="250" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="816.0" y="268" text-anchor="middle" font-size="10.8" fill="#64748B">60%</text>
+  <text x="278" y="127" text-anchor="end" font-size="12" font-weight="700" fill="#0F172A">Joint:  P(M ∩ S)</text>
+  <rect x="292" y="112" width="43.7" height="21" rx="5" fill="#7C3AED"/>
+  <text x="345.7" y="127" font-size="11.5" font-weight="700" fill="#7C3AED">5.0%  (25 / 500)</text>
+  <text x="278" y="162" text-anchor="end" font-size="12" font-weight="700" fill="#0F172A">No Medicine:  P(S | Mᶜ)*</text>
+  <rect x="292" y="147" width="339.6" height="21" rx="5" fill="#64748B"/>
+  <text x="641.6" y="162" font-size="11.5" font-weight="700" fill="#64748B">38.9%  (175 / 450)</text>
+  <text x="278" y="197" text-anchor="end" font-size="12" font-weight="700" fill="#0F172A">Overall Baseline:  P(S)</text>
+  <rect x="292" y="182" width="349.3" height="21" rx="5" fill="#0D9488"/>
+  <text x="651.3" y="197" font-size="11.5" font-weight="700" fill="#0D9488">40.0%  (200 / 500)</text>
+  <text x="278" y="232" text-anchor="end" font-size="12" font-weight="700" fill="#0F172A">With Medicine:  P(S | M)</text>
+  <rect x="292" y="217" width="436.7" height="21" rx="5" fill="#16A34A"/>
+  <text x="738.7" y="232" font-size="11.5" font-weight="700" fill="#16A34A">50.0%  (25 / 50)</text>
+  <line x1="631.6" y1="158" x2="631.6" y2="246" stroke="#D97706" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <rect x="652.2" y="209" width="56" height="14" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="0.9"/>
+  <text x="680.2" y="219.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#D97706">+11.1 pp</text>
+  <text x="470" y="302" text-anchor="middle" font-size="10.6" fill="#64748B">*Derived bonus check: Mᶜ (no medicine) = 500 − 50 = 450 patients, of whom 200 − 25 = 175 survived (175/450 ≈ 38.9%).</text>
+  <text x="470" y="318" text-anchor="middle" font-size="10.6" fill="#64748B">Always check sample size (n = 50 vs. 450) and statistical significance before concluding causality.</text>
+</svg>

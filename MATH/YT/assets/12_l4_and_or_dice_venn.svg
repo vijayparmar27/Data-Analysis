@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 415" width="940" height="415">
+  <title>Fair Die AND vs OR Venn Diagrams</title>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0F172A; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 12.8px; fill: #64748B; }
+  </style>
+  <rect width="940" height="415" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="34" y="38" class="title">Logical AND (∩) vs. OR (∪): Fair 6-Sided Die Exercise</text>
+  <text x="34" y="58" class="subtitle">L-4 (fG6MV62Oy4g) — A = Even {2, 4, 6}, B = Prime {2, 3, 5}, C = Odd {1, 3, 5} (Note: 1 is NOT prime)</text>
+
+  <!-- LEFT PANEL: 3-CIRCLE VENN A ∩ B ∩ C -->
+  <rect x="34" y="78" width="424" height="314" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="52" y="102" font-size="13.5" font-weight="700" fill="#0F172A">Part (a): A ∩ B ∩ C   (Even AND Prime AND Odd)</text>
+
+  <!-- Triangle-arranged 3 circles: A top-left, B top-right, C bottom -->
+  <circle cx="204" cy="184" r="64" fill="#2563EB" fill-opacity="0.14" stroke="#2563EB" stroke-width="2.2"/>
+  <circle cx="288" cy="184" r="64" fill="#D97706" fill-opacity="0.16" stroke="#D97706" stroke-width="2.2"/>
+  <circle cx="246" cy="252" r="64" fill="#0D9488" fill-opacity="0.14" stroke="#0D9488" stroke-width="2.2"/>
+
+  <!-- Set labels -->
+  <text x="136" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">A (Even)</text>
+  <text x="356" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#D97706">B (Prime)</text>
+  <text x="246" y="331" text-anchor="middle" font-size="12" font-weight="700" fill="#0D9488">C (Odd)</text>
+
+  <!-- Exact die face placements -->
+  <!-- A only: 4, 6 -->
+  <circle cx="174" cy="176" r="14" fill="#2563EB"/>
+  <text x="174" y="181" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
+  <circle cx="192" cy="208" r="14" fill="#2563EB"/>
+  <text x="192" y="213" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">6</text>
+
+  <!-- A ∩ B only: 2 -->
+  <circle cx="246" cy="166" r="14" fill="#7C3AED"/>
+  <text x="246" y="171" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
+
+  <!-- Center A ∩ B ∩ C: EMPTY! -->
+  <rect x="232" y="198" width="28" height="24" rx="5" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="246" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#DC2626">∅</text>
+
+  <!-- B ∩ C only: 3, 5 -->
+  <circle cx="283" cy="222" r="13.5" fill="#0D9488"/>
+  <text x="283" y="227" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
+  <circle cx="308" cy="204" r="13.5" fill="#0D9488"/>
+  <text x="308" y="209" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">5</text>
+
+  <!-- C only: 1 -->
+  <circle cx="246" cy="284" r="14" fill="#64748B"/>
+  <text x="246" y="289" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
+
+  <!-- Formula badge -->
+  <rect x="52" y="344" width="388" height="36" rx="7" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="246" y="366" text-anchor="middle" font-size="12.2" font-weight="700" fill="#DC2626">A ∩ B ∩ C = ∅   ⇒   P(A ∩ B ∩ C) = 0 / 6 = 0 (impossible)</text>
+
+  <!-- RIGHT PANEL: PART (b) A ∪ B -->
+  <rect x="482" y="78" width="424" height="314" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="500" y="102" font-size="13.5" font-weight="700" fill="#0F172A">Part (b): A ∪ B   (Even OR Prime)</text>
+
+  <!-- Sample space box S -->
+  <rect x="500" y="122" width="388" height="206" rx="8" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="514" y="142" font-size="11.5" font-weight="700" fill="#0F172A">S = {1, 2, 3, 4, 5, 6}   (n(S) = 6)</text>
+
+  <!-- Union A ∪ B shaded circles -->
+  <circle cx="640" cy="222" r="70" fill="#2563EB" fill-opacity="0.24" stroke="#2563EB" stroke-width="2.2"/>
+  <circle cx="728" cy="222" r="70" fill="#D97706" fill-opacity="0.24" stroke="#D97706" stroke-width="2.2"/>
+
+  <text x="614" y="176" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">A only</text>
+  <text x="684" y="190" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7C3AED">Both</text>
+  <text x="754" y="176" text-anchor="middle" font-size="12" font-weight="700" fill="#D97706">B only</text>
+
+  <!-- Elements inside A ∪ B -->
+  <circle cx="606" cy="212" r="15" fill="#2563EB"/>
+  <text x="606" y="217" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+  <circle cx="622" cy="252" r="15" fill="#2563EB"/>
+  <text x="622" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">6</text>
+
+  <circle cx="684" cy="222" r="16" fill="#7C3AED"/>
+  <text x="684" y="227" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">2</text>
+
+  <circle cx="748" cy="212" r="15" fill="#D97706"/>
+  <text x="748" y="217" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+  <circle cx="764" cy="252" r="15" fill="#D97706"/>
+  <text x="764" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">5</text>
+
+  <!-- Excluded element 1 outside union -->
+  <circle cx="848" cy="284" r="15" fill="#CBD5E1" stroke="#64748B" stroke-width="1.6"/>
+  <text x="848" y="289" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">1</text>
+  <text x="848" y="311" text-anchor="middle" font-size="9.5" fill="#64748B">Excluded</text>
+
+  <!-- Formula badge -->
+  <rect x="500" y="344" width="388" height="36" rx="7" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="694" y="366" text-anchor="middle" font-size="12.2" font-weight="700" fill="#16A34A">n(A ∪ B) = 3 + 3 − 1 = 5   ⇒   P(A ∪ B) = 5 / 6 ≈ 83.33%</text>
+</svg>
