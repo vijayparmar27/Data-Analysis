@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="480" viewBox="0 0 940 480">
+<style>
+  svg { fill: #0F172A; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+</style>
+<rect x="0.75" y="0.75" width="938.5" height="478.5" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="34" y="42" font-size="22" font-weight="700" fill="#0F172A">Binomial Distribution PMF: Rolling Five Fair Dice — Bin(n = 5, p = 1/6)</text>
+<text x="34" y="66" font-size="13.5" fill="#475569">Probability of getting exactly r twos in 5 independent rolls; probabilities sum strictly to 1.0000 (100%)</text>
+<line x1="86" y1="398.0" x2="876" y2="398.0" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="74" y="402.5" text-anchor="end" font-size="12" fill="#475569">0.0</text>
+<line x1="86" y1="340.0" x2="876" y2="340.0" stroke="#E2E8F0" stroke-width="1.0" stroke-dasharray="4,4"/>
+<text x="74" y="344.5" text-anchor="end" font-size="12" fill="#475569">0.1</text>
+<line x1="86" y1="282.0" x2="876" y2="282.0" stroke="#E2E8F0" stroke-width="1.0" stroke-dasharray="4,4"/>
+<text x="74" y="286.5" text-anchor="end" font-size="12" fill="#475569">0.2</text>
+<line x1="86" y1="224.0" x2="876" y2="224.0" stroke="#E2E8F0" stroke-width="1.0" stroke-dasharray="4,4"/>
+<text x="74" y="228.5" text-anchor="end" font-size="12" fill="#475569">0.3</text>
+<line x1="86" y1="166.0" x2="876" y2="166.0" stroke="#E2E8F0" stroke-width="1.0" stroke-dasharray="4,4"/>
+<text x="74" y="170.5" text-anchor="end" font-size="12" fill="#475569">0.4</text>
+<line x1="86" y1="108.0" x2="876" y2="108.0" stroke="#E2E8F0" stroke-width="1.0" stroke-dasharray="4,4"/>
+<text x="74" y="112.5" text-anchor="end" font-size="12" fill="#475569">0.5</text>
+<text x="26" y="253.0" text-anchor="middle" font-size="13" font-weight="600" fill="#334155" transform="rotate(-90 26 253.0)">P(X = r)</text>
+<rect x="110.8" y="164.9" width="82" height="233.1" rx="5" fill="#60A5FA" stroke="#2563EB" stroke-width="1.3"/>
+<text x="151.8" y="142.9" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">40.19%</text>
+<text x="151.8" y="157.9" text-anchor="middle" font-size="10.5" fill="#64748B">3125/7776</text>
+<text x="151.8" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">r = 0</text>
+<rect x="242.5" y="164.9" width="82" height="233.1" rx="5" fill="#4F46E5" stroke="#3730A3" stroke-width="1.3"/>
+<rect x="245.5" y="128.9" width="76" height="33" rx="5" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="283.5" y="142.9" text-anchor="middle" font-size="12.5" font-weight="800" fill="#312E81">40.19%</text>
+<text x="283.5" y="157.9" text-anchor="middle" font-size="10.5" fill="#4338CA">3125/7776</text>
+<text x="283.5" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">r = 1</text>
+<rect x="374.2" y="304.8" width="82" height="93.2" rx="5" fill="#94A3B8" stroke="#64748B" stroke-width="1.3"/>
+<text x="415.2" y="282.8" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">16.08%</text>
+<text x="415.2" y="297.8" text-anchor="middle" font-size="10.5" fill="#64748B">1250/7776</text>
+<text x="415.2" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">r = 2</text>
+<rect x="505.8" y="379.4" width="82" height="18.6" rx="5" fill="#94A3B8" stroke="#64748B" stroke-width="1.3"/>
+<text x="546.8" y="357.4" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">3.22%</text>
+<text x="546.8" y="372.4" text-anchor="middle" font-size="10.5" fill="#64748B">250/7776</text>
+<text x="546.8" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">r = 3</text>
+<rect x="637.5" y="396.1" width="82" height="2.0" rx="5" fill="#94A3B8" stroke="#64748B" stroke-width="1.3"/>
+<text x="678.5" y="374.1" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">0.32%</text>
+<text x="678.5" y="389.1" text-anchor="middle" font-size="10.5" fill="#64748B">25/7776</text>
+<text x="678.5" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">r = 4</text>
+<rect x="769.2" y="397.9" width="82" height="2.0" rx="5" fill="#94A3B8" stroke="#64748B" stroke-width="1.3"/>
+<text x="810.2" y="375.9" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">0.013%</text>
+<text x="810.2" y="390.9" text-anchor="middle" font-size="10.5" fill="#64748B">1/7776</text>
+<text x="810.2" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">r = 5</text>
+<line x1="261.6" y1="110" x2="261.6" y2="128.9" stroke="#D97706" stroke-width="2.2" stroke-dasharray="5,3"/>
+<line x1="261.6" y1="164.9" x2="261.6" y2="398" stroke="#FDE68A" stroke-width="2.0" stroke-dasharray="6,4"/>
+<rect x="195.6" y="90" width="132" height="22" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+<text x="261.6" y="105" text-anchor="middle" font-size="11.2" font-weight="700" fill="#92400E">E[X] = np = 0.83</text>
+<rect x="339.5" y="138" width="234" height="58" rx="9" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.3"/>
+<text x="353.5" y="161" font-size="12.5" font-weight="700" fill="#312E81">Video Example (r = 1)</text>
+<text x="353.5" y="181" font-size="11.6" fill="#3730A3">Tie for mode with r = 0! Both = 40.19%</text>
+<line x1="339.5" y1="168" x2="324.5" y2="168" stroke="#6366F1" stroke-width="1.4"/>
+<text x="481.0" y="444" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Number of Times Face "2" Appears (r)</text>
+<rect x="614" y="138" width="268" height="72" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="630" y="160" font-size="12" font-weight="700" fill="#0F172A">Summary Stats (Bonus)</text>
+<text x="630" y="179" font-size="11.4" fill="#334155" class="mono">Mean = np      = 5/6   ≈ 0.833</text>
+<text x="630" y="197" font-size="11.4" fill="#334155" class="mono">Var  = np(1−p) = 25/36 ≈ 0.694</text>
+</svg>

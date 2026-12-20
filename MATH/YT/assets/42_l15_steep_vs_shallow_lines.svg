@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 385" width="940" height="385">
+  <title>Steep Line A vs Shallow Line B Covariance vs Correlation Quiz</title>
+  <style>
+    svg { fill: #0F172A; }
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 12.6px; fill: #64748B; }
+  </style>
+  <rect width="940" height="385" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="34" y="38" class="title">L-15 Quiz: Steep Line A vs. Shallow Line B (Same X Spread)</text>
+  <text x="34" y="58" class="subtitle">L-15 (02:26:03–02:28:40) — Slope m changes Covariance (Cov = m · Var(X)), but cancels out in Correlation (r = +1 for both!)</text>
+
+  <!-- LEFT: OVERLAID LINES PLOT -->
+  <rect x="34" y="78" width="468" height="282" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="86" y1="299.1" x2="474" y2="299.1" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="78" y="303.1" text-anchor="end" font-size="9.8" fill="#64748B">-6</text>
+  <line x1="86" y1="254.6" x2="474" y2="254.6" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="78" y="258.6" text-anchor="end" font-size="9.8" fill="#64748B">-3</text>
+  <line x1="86" y1="210.0" x2="474" y2="210.0" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="78" y="214.0" text-anchor="end" font-size="9.8" fill="#64748B">0</text>
+  <line x1="86" y1="165.4" x2="474" y2="165.4" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="78" y="169.4" text-anchor="end" font-size="9.8" fill="#64748B">3</text>
+  <line x1="86" y1="120.9" x2="474" y2="120.9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="78" y="124.9" text-anchor="end" font-size="9.8" fill="#64748B">6</text>
+  <line x1="124.8" y1="106" x2="124.8" y2="314" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="124.8" y="330.0" text-anchor="middle" font-size="9.8" fill="#64748B">-2</text>
+  <line x1="202.4" y1="106" x2="202.4" y2="314" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="202.4" y="330.0" text-anchor="middle" font-size="9.8" fill="#64748B">-1</text>
+  <line x1="280.0" y1="106" x2="280.0" y2="314" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="280.0" y="330.0" text-anchor="middle" font-size="9.8" fill="#64748B">0</text>
+  <line x1="357.6" y1="106" x2="357.6" y2="314" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="357.6" y="330.0" text-anchor="middle" font-size="9.8" fill="#64748B">1</text>
+  <line x1="435.2" y1="106" x2="435.2" y2="314" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="435.2" y="330.0" text-anchor="middle" font-size="9.8" fill="#64748B">2</text>
+  <line x1="113.2" y1="305.8" x2="446.8" y2="114.2" stroke="#2563EB" stroke-width="3"/>
+  <circle cx="124.8" cy="299.1" r="5.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="202.4" cy="254.6" r="5.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="280.0" cy="210.0" r="5.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="357.6" cy="165.4" r="5.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="435.2" cy="120.9" r="5.2" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.6"/>
+  <line x1="101.5" y1="227.1" x2="458.5" y2="192.9" stroke="#D97706" stroke-width="3"/>
+  <circle cx="124.8" cy="224.9" r="5.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="202.4" cy="217.4" r="5.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="280.0" cy="210.0" r="5.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="357.6" cy="202.6" r="5.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="435.2" cy="195.1" r="5.2" fill="#D97706" stroke="#FFFFFF" stroke-width="1.6"/>
+  <text x="294.0" y="131.3" font-size="11.2" font-weight="700" fill="#2563EB">Line A  (y = 3x, steep)</text>
+  <text x="365.4" y="236.7" font-size="11.2" font-weight="700" fill="#D97706">Line B  (y = 0.5x)</text>
+  <text x="280.0" y="348" text-anchor="middle" font-size="10.4" fill="#475569">Same x = {−2, −1, 0, 1, 2}  (Var(X) = 2.50)</text>
+
+  <rect x="520" y="78" width="386" height="282" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="713" y="104" text-anchor="middle" font-size="13.2" font-weight="700" fill="#0F172A">Answers &amp; Why</text>
+
+  <rect x="538" y="120" width="350" height="72" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.3"/>
+  <text x="554" y="142" font-size="12" font-weight="700" fill="#2563EB">Part 1: Which has higher Covariance?</text>
+  <text x="554" y="161" font-size="12.2" font-weight="700" fill="#0F172A">Answer:  A   (Cov_A = 7.50  &gt;  Cov_B = 1.25)</text>
+  <text x="554" y="179" font-size="10" fill="#475569">Steeper slope → larger y-spread:  Cov(X, mx+c) = m·Var(X)</text>
+
+  <rect x="538" y="204" width="350" height="72" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+  <text x="554" y="226" font-size="12" font-weight="700" fill="#16A34A">Part 2: Which has higher Correlation?</text>
+  <text x="554" y="245" font-size="12.2" font-weight="700" fill="#0F172A">Answer:  C  (A = B:  r_A = r_B = +1.00)</text>
+  <text x="554" y="263" font-size="10" fill="#475569">Both are perfect positive lines; slope m cancels out!</text>
+
+  <rect x="538" y="288" width="350" height="58" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="713" y="309" text-anchor="middle" font-size="11.2" font-weight="700" fill="#7C3AED">Proof for any line  y = mx + c  (m ≠ 0):</text>
+  <text x="713" y="328" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">r = m / |m|  =  +1  (if m &gt; 0)   or   −1  (if m &lt; 0)</text>
+</svg>

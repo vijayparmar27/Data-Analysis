@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="448" viewBox="0 0 980 448">
+<style>
+  svg { fill: #0F172A; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+</style>
+<rect x="0.75" y="0.75" width="978.5" height="446.5" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="34" y="42" font-size="22" font-weight="700" fill="#0F172A">Worked Example: 3-Meter Rod — Continuous Uniform PDF &amp; CDF</text>
+<text x="34" y="66" font-size="13.5" fill="#475569">L-17 (02:50:52–02:55:31) — Constant density f(x) = 1/3 m⁻¹ on [0, 3]; Part 1: P(0.2 ≤ X ≤ 0.5) = 0.1 · Part 2: P(X ≤ 3) = 1</text>
+<rect x="34" y="94" width="444" height="326" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="256.0" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">PDF: f(x) = 1/3  on  [0, 3]</text>
+<text x="256.0" y="135" text-anchor="middle" font-size="11.2" fill="#64748B">Total rectangle area = 3 × (1/3) = 1.00</text>
+<line x1="90" y1="362.0" x2="452" y2="362.0" stroke="#94A3B8" stroke-width="1.3"/>
+<text x="82" y="366.0" text-anchor="end" font-size="11" font-weight="500" fill="#64748B">0</text>
+<line x1="90" y1="228.7" x2="452" y2="228.7" stroke="#E2E8F0" stroke-width="0.9" stroke-dasharray="4,4"/>
+<text x="82" y="232.7" text-anchor="end" font-size="11" font-weight="700" fill="#1E40AF">1/3</text>
+<line x1="90" y1="162.0" x2="452" y2="162.0" stroke="#E2E8F0" stroke-width="0.9" stroke-dasharray="4,4"/>
+<text x="82" y="166.0" text-anchor="end" font-size="11" font-weight="500" fill="#64748B">1/2</text>
+<rect x="117.8" y="228.7" width="278.5" height="133.3" fill="#DBEAFE" fill-opacity="0.65" stroke="#1D4ED8" stroke-width="2.2"/>
+<rect x="136.4" y="228.7" width="27.8" height="133.3" fill="#0D9488" fill-opacity="0.82" stroke="#0F766E" stroke-width="1.6"/>
+<line x1="90.0" y1="362.0" x2="117.8" y2="362.0" stroke="#1D4ED8" stroke-width="2.4"/>
+<line x1="396.3" y1="362.0" x2="452.0" y2="362.0" stroke="#1D4ED8" stroke-width="2.4"/>
+<rect x="144" y="166" width="212" height="48" rx="7" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.3"/>
+<text x="250" y="186" text-anchor="middle" font-size="11.5" font-weight="700" fill="#115E59">Part 1: [0.2, 0.5]</text>
+<text x="250" y="203" text-anchor="middle" font-size="11.2" fill="#0F766E">0.3 × (1/3) = 0.10 (10%)</text>
+<line x1="182" y1="214" x2="150.3" y2="228.7" stroke="#0D9488" stroke-width="1.5"/>
+<circle cx="150.3" cy="228.7" r="3.2" fill="#0D9488"/>
+<text x="289.6" y="299.3" text-anchor="middle" font-size="12" font-weight="700" fill="#1E3A8A">Total Area = 1.0</text>
+<line x1="117.8" y1="362.0" x2="117.8" y2="367.0" stroke="#64748B" stroke-width="1.2"/>
+<text x="117.8" y="381.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155">0</text>
+<line x1="210.7" y1="362.0" x2="210.7" y2="367.0" stroke="#64748B" stroke-width="1.2"/>
+<text x="210.7" y="381.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155">1</text>
+<line x1="303.5" y1="362.0" x2="303.5" y2="367.0" stroke="#64748B" stroke-width="1.2"/>
+<text x="303.5" y="381.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155">2</text>
+<line x1="396.3" y1="362.0" x2="396.3" y2="367.0" stroke="#64748B" stroke-width="1.2"/>
+<text x="396.3" y="381.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155">3</text>
+<text x="271.0" y="402.0" text-anchor="middle" font-size="11.8" fill="#475569">Position x along rod (meters)</text>
+<rect x="502" y="94" width="444" height="326" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="724.0" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Part 3 — CDF: F(x) = P(X ≤ x)</text>
+<text x="724.0" y="135" text-anchor="middle" font-size="11.2" fill="#64748B">Linear ramp x/3 on [0, 3], then flat at 1</text>
+<line x1="558" y1="362.0" x2="920" y2="362.0" stroke="#94A3B8" stroke-width="1.3"/>
+<text x="550" y="366.0" text-anchor="end" font-size="11" font-weight="500" fill="#475569">0</text>
+<line x1="558" y1="305.5" x2="920" y2="305.5" stroke="#E2E8F0" stroke-width="0.9" stroke-dasharray="4,4"/>
+<text x="550" y="309.5" text-anchor="end" font-size="11" font-weight="700" fill="#475569">1/3</text>
+<line x1="558" y1="249.0" x2="920" y2="249.0" stroke="#E2E8F0" stroke-width="0.9" stroke-dasharray="4,4"/>
+<text x="550" y="253.0" text-anchor="end" font-size="11" font-weight="700" fill="#475569">2/3</text>
+<line x1="558" y1="192.5" x2="920" y2="192.5" stroke="#EF4444" stroke-width="1.3" stroke-dasharray="4,4"/>
+<text x="550" y="196.5" text-anchor="end" font-size="11" font-weight="700" fill="#B91C1C">1</text>
+<polyline points="558.0,362.0 582.1,362.0 823.5,192.5 920.0,192.5" fill="none" stroke="#4F46E5" stroke-width="3.2" stroke-linejoin="round"/>
+<line x1="662.6" y1="362.0" x2="662.6" y2="305.5" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="3,3"/>
+<circle cx="662.6" cy="305.5" r="4.8" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.4"/>
+<text x="694.6" y="321.5" text-anchor="middle" font-size="10.8" font-weight="700" fill="#312E81">(1, 1/3)</text>
+<line x1="743.0" y1="362.0" x2="743.0" y2="249.0" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="3,3"/>
+<circle cx="743.0" cy="249.0" r="4.8" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.4"/>
+<text x="775.0" y="265.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#312E81">(2, 2/3)</text>
+<line x1="823.5" y1="362.0" x2="823.5" y2="192.5" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="3,3"/>
+<circle cx="823.5" cy="192.5" r="4.8" fill="#4F46E5" stroke="#FFFFFF" stroke-width="1.4"/>
+<text x="817.5" y="179.5" text-anchor="middle" font-size="10.8" font-weight="700" fill="#312E81">(3, 1)</text>
+<text x="875.8" y="209.5" text-anchor="middle" font-size="10.2" font-weight="700" fill="#B91C1C">Saturates = 1</text>
+<line x1="582.1" y1="362.0" x2="582.1" y2="367.0" stroke="#64748B" stroke-width="1.2"/>
+<text x="582.1" y="381.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155">0</text>
+<line x1="662.6" y1="362.0" x2="662.6" y2="367.0" stroke="#64748B" stroke-width="1.2"/>
+<text x="662.6" y="381.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155">1</text>
+<line x1="743.0" y1="362.0" x2="743.0" y2="367.0" stroke="#64748B" stroke-width="1.2"/>
+<text x="743.0" y="381.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155">2</text>
+<line x1="823.5" y1="362.0" x2="823.5" y2="367.0" stroke="#64748B" stroke-width="1.2"/>
+<text x="823.5" y="381.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155">3</text>
+<line x1="903.9" y1="362.0" x2="903.9" y2="367.0" stroke="#64748B" stroke-width="1.2"/>
+<text x="903.9" y="381.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155">4</text>
+<text x="739.0" y="402.0" text-anchor="middle" font-size="11.8" fill="#475569">Position x along rod (meters)</text>
+</svg>

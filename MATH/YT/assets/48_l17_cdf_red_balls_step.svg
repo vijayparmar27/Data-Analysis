@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="466" viewBox="0 0 980 466">
+<style>
+  svg { fill: #0F172A; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+</style>
+<rect x="0.75" y="0.75" width="978.5" height="464.5" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="34" y="42" font-size="22" font-weight="700" fill="#0F172A">PMF vs. CDF: Cumulative Probability of Red Balls (n = 5 Draws)</text>
+<text x="34" y="66" font-size="13.5" fill="#475569">L-17 (02:45:30–02:50:29) — CDF adds up PMF values from left to right and always saturates at 1.00</text>
+<rect x="34" y="94" width="434" height="316" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="251.0" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">PMF: P(X = k)</text>
+<text x="251.0" y="135" text-anchor="middle" font-size="11.2" fill="#64748B">Individual probabilities (sum = 1.00)</text>
+<line x1="82" y1="362.0" x2="448" y2="362.0" stroke="#94A3B8" stroke-width="1.2"/>
+<text x="74" y="366.0" text-anchor="end" font-size="10.8" fill="#64748B">0.0</text>
+<line x1="82" y1="304.8" x2="448" y2="304.8" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="74" y="308.8" text-anchor="end" font-size="10.8" fill="#64748B">0.1</text>
+<line x1="82" y1="247.6" x2="448" y2="247.6" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="74" y="251.6" text-anchor="end" font-size="10.8" fill="#64748B">0.2</text>
+<line x1="82" y1="190.3" x2="448" y2="190.3" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="74" y="194.3" text-anchor="end" font-size="10.8" fill="#64748B">0.3</text>
+<rect x="92.4" y="333.4" width="40.3" height="28.6" rx="4" fill="#0D9488" stroke="#0F766E" stroke-width="1.1"/>
+<text x="112.5" y="327.4" text-anchor="middle" font-size="10.8" font-weight="700" fill="#115E59">0.05</text>
+<text x="112.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">0</text>
+<rect x="153.4" y="304.8" width="40.3" height="57.2" rx="4" fill="#0D9488" stroke="#0F766E" stroke-width="1.1"/>
+<text x="173.5" y="298.8" text-anchor="middle" font-size="10.8" font-weight="700" fill="#115E59">0.10</text>
+<text x="173.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">1</text>
+<rect x="214.4" y="218.9" width="40.3" height="143.1" rx="4" fill="#0D9488" stroke="#0F766E" stroke-width="1.1"/>
+<text x="234.5" y="212.9" text-anchor="middle" font-size="10.8" font-weight="700" fill="#115E59">0.25</text>
+<text x="234.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">2</text>
+<rect x="275.4" y="190.3" width="40.3" height="171.7" rx="4" fill="#0D9488" stroke="#0F766E" stroke-width="1.1"/>
+<text x="295.5" y="184.3" text-anchor="middle" font-size="10.8" font-weight="700" fill="#115E59">0.30</text>
+<text x="295.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">3</text>
+<rect x="336.4" y="247.6" width="40.3" height="114.4" rx="4" fill="#94A3B8" stroke="#64748B" stroke-width="1.1"/>
+<text x="356.5" y="241.6" text-anchor="middle" font-size="10.8" font-weight="700" fill="#475569">0.20</text>
+<text x="356.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">4</text>
+<rect x="397.4" y="304.8" width="40.3" height="57.2" rx="4" fill="#94A3B8" stroke="#64748B" stroke-width="1.1"/>
+<text x="417.5" y="298.8" text-anchor="middle" font-size="10.8" font-weight="700" fill="#475569">0.10</text>
+<text x="417.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">5</text>
+<text x="204.0" y="398.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0F766E">k ≤ 3 sums to 0.70 →</text>
+<rect x="500" y="94" width="446" height="316" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="723.0" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">CDF: F(x) = P(X ≤ x)</text>
+<text x="723.0" y="135" text-anchor="middle" font-size="11.2" fill="#64748B">Non-decreasing staircase, saturates at 1.00</text>
+<line x1="550" y1="362.0" x2="924" y2="362.0" stroke="#94A3B8" stroke-width="1.2"/>
+<text x="542" y="366.0" text-anchor="end" font-size="10.8" fill="#64748B">0.00</text>
+<line x1="550" y1="317.2" x2="924" y2="317.2" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="542" y="321.2" text-anchor="end" font-size="10.8" fill="#64748B">0.25</text>
+<line x1="550" y1="272.4" x2="924" y2="272.4" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="542" y="276.4" text-anchor="end" font-size="10.8" fill="#64748B">0.50</text>
+<line x1="550" y1="227.7" x2="924" y2="227.7" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="542" y="231.7" text-anchor="end" font-size="10.8" fill="#64748B">0.75</text>
+<line x1="550" y1="182.9" x2="924" y2="182.9" stroke="#EF4444" stroke-width="1.2" stroke-dasharray="4,4"/>
+<text x="542" y="186.9" text-anchor="end" font-size="10.8" fill="#B91C1C">1.00</text>
+<line x1="550.0" y1="362.0" x2="577.5" y2="362.0" stroke="#4F46E5" stroke-width="2.8"/>
+<line x1="577.5" y1="362.0" x2="577.5" y2="353.0" stroke="#A5B4FC" stroke-width="1.3" stroke-dasharray="3,2"/>
+<line x1="577.5" y1="353.0" x2="632.5" y2="353.0" stroke="#4F46E5" stroke-width="2.8"/>
+<circle cx="577.5" cy="362.0" r="4.0" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<circle cx="577.5" cy="353.0" r="4.5" fill="#4F46E5"/>
+<text x="591.5" y="343.0" text-anchor="middle" font-size="10.4" font-weight="700" fill="#312E81">0.05</text>
+<text x="577.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">0</text>
+<line x1="632.5" y1="353.0" x2="632.5" y2="335.1" stroke="#A5B4FC" stroke-width="1.3" stroke-dasharray="3,2"/>
+<line x1="632.5" y1="335.1" x2="687.5" y2="335.1" stroke="#4F46E5" stroke-width="2.8"/>
+<circle cx="632.5" cy="353.0" r="4.0" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<circle cx="632.5" cy="335.1" r="4.5" fill="#4F46E5"/>
+<text x="646.5" y="325.1" text-anchor="middle" font-size="10.4" font-weight="700" fill="#312E81">0.15</text>
+<text x="632.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">1</text>
+<line x1="687.5" y1="335.1" x2="687.5" y2="290.3" stroke="#A5B4FC" stroke-width="1.3" stroke-dasharray="3,2"/>
+<line x1="687.5" y1="290.3" x2="742.5" y2="290.3" stroke="#4F46E5" stroke-width="2.8"/>
+<circle cx="687.5" cy="335.1" r="4.0" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<circle cx="687.5" cy="290.3" r="4.5" fill="#4F46E5"/>
+<text x="701.5" y="280.3" text-anchor="middle" font-size="10.4" font-weight="700" fill="#312E81">0.40</text>
+<text x="687.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">2</text>
+<line x1="742.5" y1="290.3" x2="742.5" y2="236.6" stroke="#A5B4FC" stroke-width="1.3" stroke-dasharray="3,2"/>
+<line x1="742.5" y1="236.6" x2="797.5" y2="236.6" stroke="#4F46E5" stroke-width="2.8"/>
+<circle cx="742.5" cy="290.3" r="4.0" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<circle cx="742.5" cy="236.6" r="4.5" fill="#0D9488"/>
+<text x="756.5" y="226.6" text-anchor="middle" font-size="10.4" font-weight="700" fill="#0F766E">0.70</text>
+<text x="742.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">3</text>
+<line x1="797.5" y1="236.6" x2="797.5" y2="200.8" stroke="#A5B4FC" stroke-width="1.3" stroke-dasharray="3,2"/>
+<line x1="797.5" y1="200.8" x2="852.5" y2="200.8" stroke="#4F46E5" stroke-width="2.8"/>
+<circle cx="797.5" cy="236.6" r="4.0" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<circle cx="797.5" cy="200.8" r="4.5" fill="#4F46E5"/>
+<text x="811.5" y="215.8" text-anchor="middle" font-size="10.4" font-weight="700" fill="#312E81">0.90</text>
+<text x="797.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">4</text>
+<line x1="852.5" y1="200.8" x2="852.5" y2="182.9" stroke="#A5B4FC" stroke-width="1.3" stroke-dasharray="3,2"/>
+<line x1="852.5" y1="182.9" x2="924.0" y2="182.9" stroke="#4F46E5" stroke-width="2.8"/>
+<circle cx="852.5" cy="200.8" r="4.0" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/>
+<circle cx="852.5" cy="182.9" r="4.5" fill="#4F46E5"/>
+<text x="870.5" y="172.9" text-anchor="middle" font-size="10.4" font-weight="700" fill="#312E81">1.00</text>
+<text x="852.5" y="380.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">5</text>
+<text x="891.0" y="199.9" text-anchor="middle" font-size="10.2" font-weight="700" fill="#B91C1C">Saturates at 1</text>
+<text x="737.0" y="398.0" text-anchor="middle" font-size="10.8" fill="#475569">x (Number of Red Balls)</text>
+<rect x="34" y="422" width="912" height="30" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="490" y="442" text-anchor="middle" font-size="11.4" fill="#475569">Note: Video lists illustrative PMF values 0.05, 0.10, 0.25, 0.30, 0.21, 0.10 (sum = 1.01); plotted with 0.20 at k = 4 so ∑ PMF = 1.00 and CDF hits 1.00 exactly.</text>
+</svg>

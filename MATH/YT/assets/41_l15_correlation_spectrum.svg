@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 345" width="940" height="345">
+  <title>Pearson Correlation Spectrum from minus 1 to plus 1</title>
+  <style>
+    svg { fill: #0F172A; }
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 12.6px; fill: #64748B; }
+  </style>
+  <rect width="940" height="345" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <defs>
+    <linearGradient id="corrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="25%" stop-color="#D97706"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="75%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+  </defs>
+  <text x="34" y="38" class="title">Pearson Correlation Spectrum: r ∈ [−1, +1]</text>
+  <text x="34" y="58" class="subtitle">L-15 (02:24:05–02:25:55) — Closer points hug a straight line, the closer |r| approaches 1 (higher linear predictability)</text>
+  <rect x="34" y="84" width="160" height="160" rx="9" fill="#F8FAFC" stroke="#DC2626" stroke-width="1.4"/>
+  <text x="114.0" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#DC2626">r = -1.00</text>
+  <text x="114.0" y="116" text-anchor="middle" font-size="9.5" fill="#475569">Perfect Neg.</text>
+  <line x1="50" y1="179.0" x2="178" y2="179.0" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="114.0" y1="128" x2="114.0" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="56.4" y1="133.1" x2="171.6" y2="224.9" stroke="#DC2626" stroke-width="1.3" stroke-dasharray="3,2" opacity="0.65"/>
+  <circle cx="58.3" cy="134.7" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="62.8" cy="138.2" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="67.3" cy="141.7" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="71.7" cy="145.3" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="76.2" cy="148.8" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="80.6" cy="152.4" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="85.1" cy="155.9" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="89.5" cy="159.5" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="94.0" cy="163.0" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="98.4" cy="166.6" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="102.9" cy="170.1" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="107.3" cy="173.7" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="111.8" cy="177.2" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="116.2" cy="180.8" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="120.7" cy="184.3" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="125.1" cy="187.9" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="129.6" cy="191.4" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="134.0" cy="195.0" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="138.5" cy="198.5" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="142.9" cy="202.1" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="147.4" cy="205.6" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="151.8" cy="209.2" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="156.3" cy="212.7" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="160.7" cy="216.3" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="165.2" cy="219.8" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <circle cx="169.7" cy="223.3" r="3.2" fill="#DC2626" opacity="0.88"/>
+  <rect x="212" y="84" width="160" height="160" rx="9" fill="#F8FAFC" stroke="#D97706" stroke-width="1.4"/>
+  <text x="292.0" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#D97706">r = -0.80</text>
+  <text x="292.0" y="116" text-anchor="middle" font-size="9.5" fill="#475569">Strong Neg.</text>
+  <line x1="228" y1="179.0" x2="356" y2="179.0" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="292.0" y1="128" x2="292.0" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="234.4" y1="142.3" x2="349.6" y2="215.7" stroke="#D97706" stroke-width="1.3" stroke-dasharray="3,2" opacity="0.65"/>
+  <circle cx="236.3" cy="165.5" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="240.8" cy="134.7" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="245.3" cy="152.3" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="249.7" cy="145.2" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="254.2" cy="171.8" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="258.6" cy="175.2" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="263.1" cy="171.5" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="267.5" cy="170.0" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="272.0" cy="161.6" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="276.4" cy="168.6" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="280.9" cy="179.8" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="285.3" cy="188.5" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="289.8" cy="184.3" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="294.2" cy="162.1" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="298.7" cy="191.6" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="303.1" cy="179.0" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="307.6" cy="178.2" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="312.0" cy="206.1" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="316.5" cy="186.8" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="320.9" cy="171.3" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="325.4" cy="218.5" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="329.8" cy="197.0" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="334.3" cy="195.8" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="338.7" cy="207.3" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="343.2" cy="191.0" r="3.2" fill="#D97706" opacity="0.88"/>
+  <circle cx="347.7" cy="200.4" r="3.2" fill="#D97706" opacity="0.88"/>
+  <rect x="390" y="84" width="160" height="160" rx="9" fill="#F8FAFC" stroke="#64748B" stroke-width="1.4"/>
+  <text x="470.0" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#64748B">r = 0.00</text>
+  <text x="470.0" y="116" text-anchor="middle" font-size="9.5" fill="#475569">No Linear Trend</text>
+  <line x1="406" y1="179.0" x2="534" y2="179.0" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="470.0" y1="128" x2="470.0" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="414.3" cy="215.6" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="418.8" cy="163.6" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="423.3" cy="166.4" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="427.7" cy="159.4" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="432.2" cy="147.6" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="436.6" cy="171.0" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="441.1" cy="175.7" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="445.5" cy="206.6" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="450.0" cy="163.0" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="454.4" cy="189.7" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="458.9" cy="185.4" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="463.3" cy="202.8" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="467.8" cy="195.4" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="472.2" cy="184.9" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="476.7" cy="143.4" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="481.1" cy="217.0" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="485.6" cy="203.4" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="490.0" cy="164.7" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="494.5" cy="137.0" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="498.9" cy="155.6" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="503.4" cy="210.3" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="507.8" cy="223.3" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="512.3" cy="158.2" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="516.7" cy="182.0" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="521.2" cy="189.8" r="3.2" fill="#64748B" opacity="0.88"/>
+  <circle cx="525.7" cy="142.1" r="3.2" fill="#64748B" opacity="0.88"/>
+  <rect x="568" y="84" width="160" height="160" rx="9" fill="#F8FAFC" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="648.0" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D9488">r = +0.90</text>
+  <text x="648.0" y="116" text-anchor="middle" font-size="9.5" fill="#475569">Strong Pos.</text>
+  <line x1="584" y1="179.0" x2="712" y2="179.0" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="648.0" y1="128" x2="648.0" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="590.4" y1="220.3" x2="705.6" y2="137.7" stroke="#0D9488" stroke-width="1.3" stroke-dasharray="3,2" opacity="0.65"/>
+  <circle cx="592.3" cy="205.6" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="596.8" cy="212.4" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="601.3" cy="208.7" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="605.7" cy="203.9" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="610.2" cy="189.3" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="614.6" cy="196.4" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="619.1" cy="194.6" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="623.5" cy="191.5" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="628.0" cy="210.3" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="632.4" cy="178.4" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="636.9" cy="178.9" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="641.3" cy="180.4" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="645.8" cy="203.2" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="650.2" cy="186.7" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="654.7" cy="168.8" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="659.1" cy="193.1" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="663.6" cy="173.6" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="668.0" cy="158.5" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="672.5" cy="179.5" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="676.9" cy="146.8" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="681.4" cy="154.8" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="685.8" cy="159.2" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="690.3" cy="151.5" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="694.7" cy="145.4" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="699.2" cy="147.9" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <circle cx="703.7" cy="134.7" r="3.2" fill="#0D9488" opacity="0.88"/>
+  <rect x="746" y="84" width="160" height="160" rx="9" fill="#F8FAFC" stroke="#16A34A" stroke-width="1.4"/>
+  <text x="826.0" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16A34A">r = +1.00</text>
+  <text x="826.0" y="116" text-anchor="middle" font-size="9.5" fill="#475569">Perfect Pos.</text>
+  <line x1="762" y1="179.0" x2="890" y2="179.0" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="826.0" y1="128" x2="826.0" y2="230" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="768.4" y1="224.9" x2="883.6" y2="133.1" stroke="#16A34A" stroke-width="1.3" stroke-dasharray="3,2" opacity="0.65"/>
+  <circle cx="770.3" cy="223.3" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="774.8" cy="219.8" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="779.3" cy="216.3" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="783.7" cy="212.7" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="788.2" cy="209.2" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="792.6" cy="205.6" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="797.1" cy="202.1" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="801.5" cy="198.5" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="806.0" cy="195.0" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="810.4" cy="191.4" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="814.9" cy="187.9" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="819.3" cy="184.3" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="823.8" cy="180.8" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="828.2" cy="177.2" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="832.7" cy="173.7" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="837.1" cy="170.1" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="841.6" cy="166.6" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="846.0" cy="163.0" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="850.5" cy="159.5" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="854.9" cy="155.9" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="859.4" cy="152.4" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="863.8" cy="148.8" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="868.3" cy="145.3" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="872.7" cy="141.7" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="877.2" cy="138.2" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <circle cx="881.7" cy="134.7" r="3.2" fill="#16A34A" opacity="0.88"/>
+  <rect x="72" y="272" width="796" height="18" rx="9" fill="url(#corrGrad)"/>
+  <line x1="72.0" y1="290" x2="72.0" y2="297" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="72.0" y="312" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">−1.0</text>
+  <line x1="271.0" y1="290" x2="271.0" y2="297" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="271.0" y="312" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">−0.5</text>
+  <line x1="470.0" y1="290" x2="470.0" y2="297" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="470.0" y="312" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">0.0 (no linear trend)</text>
+  <line x1="669.0" y1="290" x2="669.0" y2="297" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="669.0" y="312" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">+0.5</text>
+  <line x1="868.0" y1="290" x2="868.0" y2="297" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="868.0" y="312" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">+1.0</text>
+  <text x="470" y="330" text-anchor="middle" font-size="10.4" fill="#64748B">Note: r measures ONLY linear strength &amp; direction — a curve like y = x² still gives r = 0!</text>
+</svg>

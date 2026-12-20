@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="492" viewBox="0 0 920 492">
+<style>
+  svg { fill: #0F172A; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+</style>
+<rect x="0.75" y="0.75" width="918.5" height="490.5" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="34" y="42" font-size="22" font-weight="700" fill="#0F172A">PMF (Probability Mass Function): Football Match Goals</text>
+<text x="34" y="66" font-size="13.5" fill="#475569">L-17 (02:35:04–02:37:35) — Discrete integer outcomes only; read P(X = k) directly from bar height</text>
+<line x1="88" y1="380.0" x2="858" y2="380.0" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="76" y="384.5" text-anchor="end" font-size="12" fill="#475569">0.0</text>
+<line x1="88" y1="331.4" x2="858" y2="331.4" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="76" y="335.9" text-anchor="end" font-size="12" fill="#475569">0.1</text>
+<line x1="88" y1="282.9" x2="858" y2="282.9" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="76" y="287.4" text-anchor="end" font-size="12" fill="#475569">0.2</text>
+<line x1="88" y1="234.3" x2="858" y2="234.3" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="76" y="238.8" text-anchor="end" font-size="12" fill="#475569">0.3</text>
+<line x1="88" y1="185.7" x2="858" y2="185.7" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="76" y="190.2" text-anchor="end" font-size="12" fill="#475569">0.4</text>
+<line x1="88" y1="137.1" x2="858" y2="137.1" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="76" y="141.6" text-anchor="end" font-size="12" fill="#475569">0.5</text>
+<text x="28" y="244.0" text-anchor="middle" font-size="13" font-weight="600" fill="#334155" transform="rotate(-90 28 244.0)">Probability P(X = k)</text>
+<rect x="121.0" y="333.7" width="88" height="46.3" rx="6" fill="#60A5FA" stroke="#2563EB" stroke-width="1.3"/>
+<text x="165.0" y="312.7" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1E293B">9.52%</text>
+<text x="165.0" y="327.7" text-anchor="middle" font-size="10.8" fill="#64748B">10 / 105</text>
+<text x="165.0" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">k = 0</text>
+<rect x="275.0" y="241.2" width="88" height="138.8" rx="6" fill="#60A5FA" stroke="#2563EB" stroke-width="1.3"/>
+<text x="319.0" y="220.2" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1E293B">28.57%</text>
+<text x="319.0" y="235.2" text-anchor="middle" font-size="10.8" fill="#64748B">30 / 105</text>
+<text x="319.0" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">k = 1</text>
+<rect x="429.0" y="148.7" width="88" height="231.3" rx="6" fill="#4F46E5" stroke="#3730A3" stroke-width="1.3"/>
+<text x="473.0" y="127.7" text-anchor="middle" font-size="12.5" font-weight="800" fill="#312E81">47.62%</text>
+<text x="473.0" y="142.7" text-anchor="middle" font-size="10.8" fill="#64748B">50 / 105</text>
+<text x="473.0" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">k = 2</text>
+<rect x="583.0" y="333.7" width="88" height="46.3" rx="6" fill="#60A5FA" stroke="#2563EB" stroke-width="1.3"/>
+<text x="627.0" y="312.7" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1E293B">9.52%</text>
+<text x="627.0" y="327.7" text-anchor="middle" font-size="10.8" fill="#64748B">10 / 105</text>
+<text x="627.0" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">k = 3</text>
+<rect x="737.0" y="356.9" width="88" height="23.1" rx="6" fill="#60A5FA" stroke="#2563EB" stroke-width="1.3"/>
+<text x="781.0" y="335.9" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1E293B">4.76%</text>
+<text x="781.0" y="350.9" text-anchor="middle" font-size="10.8" fill="#64748B">5 / 105</text>
+<text x="781.0" y="403" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">k = 4</text>
+<line x1="550.0" y1="376" x2="550.0" y2="232" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="3,3"/>
+<rect x="522.0" y="190" width="168" height="42" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.3"/>
+<text x="606.0" y="208" text-anchor="middle" font-size="11.5" font-weight="700" fill="#991B1B">P(X = 2.5) = 0</text>
+<text x="606.0" y="224" text-anchor="middle" font-size="10.4" fill="#B91C1C">Gaps → strictly discrete</text>
+<text x="473.0" y="428" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Number of Goals Scored in a Match (k)</text>
+<rect x="34" y="446" width="852" height="32" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="460" y="467" text-anchor="middle" font-size="11.6" fill="#475569">Video counts: 10, 30, 50, 10, 5 (sum = 105 matches, normalized here so ∑ P(X = k) = 1.0000). Mode = 2 goals (47.62%).</text>
+</svg>

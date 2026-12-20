@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="472" viewBox="0 0 980 472">
+<style>
+  svg { fill: #0F172A; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+</style>
+<rect x="0.75" y="0.75" width="978.5" height="470.5" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="34" y="42" font-size="22" font-weight="700" fill="#0F172A">Microsoft Q2: 3 Friends &amp; Rain — Video (8/27) vs. Bayes (8/9)</text>
+<text x="34" y="66" font-size="13.5" fill="#475569">L-18(3) (03:16:31–03:19:08) — Each friend lies with p = 1/3 (truth = 2/3); all 3 SAY "YES, it will rain!"</text>
+<rect x="34" y="96" width="514" height="344" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="291.0" y="120" text-anchor="middle" font-size="13.8" font-weight="700" fill="#0F172A">All 2³ = 8 Independent Truth / Lie Outcomes</text>
+<text x="291.0" y="137" text-anchor="middle" font-size="11.2" fill="#64748B">Observing all 3 say "YES" eliminates the 6 mixed-agreement cases!</text>
+<rect x="54" y="154" width="228" height="56" rx="8" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+<text x="68" y="177" font-size="14" font-weight="800" fill="#065F46" class="mono">TTT</text>
+<text x="268" y="177" text-anchor="end" font-size="12.8" font-weight="800" fill="#047857">8 / 27</text>
+<text x="68" y="196" font-size="10.8" fill="#065F46">All YES → Rain!</text>
+<rect x="300" y="154" width="228" height="56" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,2"/>
+<text x="314" y="177" font-size="14" font-weight="800" fill="#64748B" class="mono">TTL</text>
+<text x="514" y="177" text-anchor="end" font-size="12.8" font-weight="800" fill="#94A3B8">4 / 27</text>
+<text x="314" y="196" font-size="10.8" fill="#64748B">2 YES, 1 NO (ruled out)</text>
+<rect x="54" y="222" width="228" height="56" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,2"/>
+<text x="68" y="245" font-size="14" font-weight="800" fill="#64748B" class="mono">TLT</text>
+<text x="268" y="245" text-anchor="end" font-size="12.8" font-weight="800" fill="#94A3B8">4 / 27</text>
+<text x="68" y="264" font-size="10.8" fill="#64748B">2 YES, 1 NO (ruled out)</text>
+<rect x="300" y="222" width="228" height="56" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,2"/>
+<text x="314" y="245" font-size="14" font-weight="800" fill="#64748B" class="mono">LTT</text>
+<text x="514" y="245" text-anchor="end" font-size="12.8" font-weight="800" fill="#94A3B8">4 / 27</text>
+<text x="314" y="264" font-size="10.8" fill="#64748B">2 YES, 1 NO (ruled out)</text>
+<rect x="54" y="290" width="228" height="56" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,2"/>
+<text x="68" y="313" font-size="14" font-weight="800" fill="#64748B" class="mono">TLL</text>
+<text x="268" y="313" text-anchor="end" font-size="12.8" font-weight="800" fill="#94A3B8">2 / 27</text>
+<text x="68" y="332" font-size="10.8" fill="#64748B">1 YES, 2 NO (ruled out)</text>
+<rect x="300" y="290" width="228" height="56" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,2"/>
+<text x="314" y="313" font-size="14" font-weight="800" fill="#64748B" class="mono">LTL</text>
+<text x="514" y="313" text-anchor="end" font-size="12.8" font-weight="800" fill="#94A3B8">2 / 27</text>
+<text x="314" y="332" font-size="10.8" fill="#64748B">1 YES, 2 NO (ruled out)</text>
+<rect x="54" y="358" width="228" height="56" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,2"/>
+<text x="68" y="381" font-size="14" font-weight="800" fill="#64748B" class="mono">LLT</text>
+<text x="268" y="381" text-anchor="end" font-size="12.8" font-weight="800" fill="#94A3B8">2 / 27</text>
+<text x="68" y="400" font-size="10.8" fill="#64748B">1 YES, 2 NO (ruled out)</text>
+<rect x="300" y="358" width="228" height="56" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8"/>
+<text x="314" y="381" font-size="14" font-weight="800" fill="#991B1B" class="mono">LLL</text>
+<text x="514" y="381" text-anchor="end" font-size="12.8" font-weight="800" fill="#B91C1C">1 / 27</text>
+<text x="314" y="400" font-size="10.8" fill="#991B1B">All YES → No Rain!</text>
+<text x="291.0" y="426" text-anchor="middle" font-size="11.2" font-weight="600" fill="#475569">Total probability: (8 + 4 + 4 + 4 + 2 + 2 + 2 + 1) / 27 = 27 / 27 = 1.000</text>
+<rect x="570" y="96" width="376" height="128" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+<rect x="588" y="112" width="136" height="22" rx="11" fill="#F59E0B"/>
+<text x="656" y="127" text-anchor="middle" font-size="10.6" font-weight="800" fill="#FFFFFF">VIDEO APPROACH</text>
+<text x="928" y="130" text-anchor="end" font-size="18" font-weight="800" fill="#92400E">8 / 27 ≈ 29.6%</text>
+<text x="588" y="158" font-size="12" font-weight="700" fill="#78350F" class="mono">P(TTT) = (2/3) × (2/3) × (2/3)</text>
+<text x="588" y="180" font-size="11.3" fill="#92400E">Counts ALL 27 scenarios in denominator — even the</text>
+<text x="588" y="196" font-size="11.3" fill="#92400E">18/27 mixed cases where friends DISAGREE!</text>
+<text x="588" y="213" font-size="10.6" font-weight="600" fill="#B45309">(Assumes no conditioning on observed agreement)</text>
+<rect x="570" y="244" width="376" height="196" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+<rect x="588" y="260" width="186" height="22" rx="11" fill="#059669"/>
+<text x="681" y="275" text-anchor="middle" font-size="10.6" font-weight="800" fill="#FFFFFF">BAYES INTERVIEW ANSWER</text>
+<text x="928" y="278" text-anchor="end" font-size="19" font-weight="800" fill="#065F46">8 / 9 ≈ 88.9%</text>
+<text x="588" y="308" font-size="11.6" font-weight="700" fill="#065F46" class="mono">P(Rain | all YES) = (8/27) / (8/27 + 1/27)</text>
+<text x="588" y="328" font-size="11.6" font-weight="700" fill="#047857" class="mono">                  = 8 / (8 + 1) = 8 / 9</text>
+<line x1="588" y1="342" x2="928" y2="342" stroke="#A7F3D0" stroke-width="1.1"/>
+<text x="588" y="362" font-size="11.3" fill="#065F46">Assumes equal prior: P(Rain) = P(No Rain) = 0.5</text>
+<text x="588" y="380" font-size="11.3" fill="#065F46">Only TTT (8/27) and LLL (1/27) make all 3 agree!</text>
+<text x="588" y="402" font-size="11" font-weight="700" fill="#047857">Watch out for the 26/27 trap:</text>
+<text x="588" y="418" font-size="10.6" fill="#065F46">1 − (1/3)³ = 26/27 is "≥1 tells truth" (not agreement!)</text>
+</svg>

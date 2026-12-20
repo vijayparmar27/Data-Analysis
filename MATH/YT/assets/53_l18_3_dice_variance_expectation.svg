@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 960 468">
+<style>
+  svg { fill: #0F172A; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+</style>
+<rect x="0.75" y="0.75" width="958.5" height="466.5" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="34" y="42" font-size="22" font-weight="700" fill="#0F172A">Microsoft Q1: Fair Die Payout — Variance via Expectation</text>
+<text x="34" y="66" font-size="13.5" fill="#475569">L-18(3) (03:08:25–03:16:26) — Win ₹X equal to face shown (p = 1/6 each); compute Var(X) = E[X²] − (E[X])²</text>
+<rect x="34" y="94" width="578" height="344" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="323.0" y="118" text-anchor="middle" font-size="13.8" font-weight="700" fill="#0F172A">Outcome X (₹) &amp; Squared Deviation (x − 3.5)²</text>
+<text x="323.0" y="135" text-anchor="middle" font-size="11.2" fill="#64748B">Each bar represents one equally likely die face (P = 1/6)</text>
+<line x1="88" y1="370.0" x2="588" y2="370.0" stroke="#94A3B8" stroke-width="1.3"/>
+<text x="78" y="374.0" text-anchor="end" font-size="11.2" fill="#475569">₹0</text>
+<line x1="88" y1="339.4" x2="588" y2="339.4" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="78" y="343.4" text-anchor="end" font-size="11.2" fill="#475569">₹1</text>
+<line x1="88" y1="308.9" x2="588" y2="308.9" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="78" y="312.9" text-anchor="end" font-size="11.2" fill="#475569">₹2</text>
+<line x1="88" y1="278.3" x2="588" y2="278.3" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="78" y="282.3" text-anchor="end" font-size="11.2" fill="#475569">₹3</text>
+<line x1="88" y1="247.7" x2="588" y2="247.7" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="78" y="251.7" text-anchor="end" font-size="11.2" fill="#475569">₹4</text>
+<line x1="88" y1="217.1" x2="588" y2="217.1" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="78" y="221.1" text-anchor="end" font-size="11.2" fill="#475569">₹5</text>
+<line x1="88" y1="186.6" x2="588" y2="186.6" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="78" y="190.6" text-anchor="end" font-size="11.2" fill="#475569">₹6</text>
+<rect x="102.7" y="339.4" width="54" height="30.6" rx="5" fill="#60A5FA" stroke="#2563EB" stroke-width="1.2"/>
+<text x="129.7" y="321.4" text-anchor="middle" font-size="10.8" font-weight="700" fill="#1E293B">x=1</text>
+<text x="129.7" y="334.4" text-anchor="middle" font-size="9.6" fill="#64748B">d²=6.25</text>
+<text x="129.7" y="388.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0F172A">Face 1</text>
+<rect x="186.0" y="308.9" width="54" height="61.1" rx="5" fill="#818CF8" stroke="#4F46E5" stroke-width="1.2"/>
+<text x="213.0" y="290.9" text-anchor="middle" font-size="10.8" font-weight="700" fill="#1E293B">x=2</text>
+<text x="213.0" y="303.9" text-anchor="middle" font-size="9.6" fill="#64748B">d²=2.25</text>
+<text x="213.0" y="388.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0F172A">Face 2</text>
+<rect x="269.3" y="278.3" width="54" height="91.7" rx="5" fill="#34D399" stroke="#059669" stroke-width="1.2"/>
+<text x="296.3" y="260.3" text-anchor="middle" font-size="10.8" font-weight="700" fill="#1E293B">x=3</text>
+<text x="296.3" y="273.3" text-anchor="middle" font-size="9.6" fill="#64748B">d²=0.25</text>
+<text x="296.3" y="388.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0F172A">Face 3</text>
+<rect x="352.7" y="247.7" width="54" height="122.3" rx="5" fill="#34D399" stroke="#059669" stroke-width="1.2"/>
+<text x="379.7" y="229.7" text-anchor="middle" font-size="10.8" font-weight="700" fill="#1E293B">x=4</text>
+<text x="379.7" y="242.7" text-anchor="middle" font-size="9.6" fill="#64748B">d²=0.25</text>
+<text x="379.7" y="388.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0F172A">Face 4</text>
+<rect x="436.0" y="217.1" width="54" height="152.9" rx="5" fill="#818CF8" stroke="#4F46E5" stroke-width="1.2"/>
+<text x="463.0" y="199.1" text-anchor="middle" font-size="10.8" font-weight="700" fill="#1E293B">x=5</text>
+<text x="463.0" y="212.1" text-anchor="middle" font-size="9.6" fill="#64748B">d²=2.25</text>
+<text x="463.0" y="388.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0F172A">Face 5</text>
+<rect x="519.3" y="186.6" width="54" height="183.4" rx="5" fill="#60A5FA" stroke="#2563EB" stroke-width="1.2"/>
+<text x="546.3" y="168.6" text-anchor="middle" font-size="10.8" font-weight="700" fill="#1E293B">x=6</text>
+<text x="546.3" y="181.6" text-anchor="middle" font-size="9.6" fill="#64748B">d²=6.25</text>
+<text x="546.3" y="388.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0F172A">Face 6</text>
+<line x1="88" y1="263.0" x2="588" y2="263.0" stroke="#D97706" stroke-width="2.2" stroke-dasharray="6,4"/>
+<rect x="94" y="239.0" width="118" height="20" rx="5" fill="#FEF3C7" stroke="#D97706" stroke-width="1.1"/>
+<text x="153" y="253.0" text-anchor="middle" font-size="10.8" font-weight="800" fill="#92400E">E[X] = μ = ₹3.50</text>
+<text x="338.0" y="420" text-anchor="middle" font-size="11.2" fill="#475569">Note: d² = (x − 3.5)² — average of (6.25, 2.25, 0.25, 0.25, 2.25, 6.25) = 17.5 / 6 = 2.9167</text>
+<rect x="632" y="94" width="294" height="344" rx="10" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.5"/>
+<text x="652" y="124" font-size="14.5" font-weight="700" fill="#312E81">Step-by-Step Solution</text>
+<line x1="650" y1="136" x2="908" y2="136" stroke="#C7D2FE" stroke-width="1.2"/>
+<text x="652" y="164" font-size="11.6" font-weight="700" fill="#312E81">1. Expected Value E[X]</text>
+<text x="652" y="181" font-size="10.8" fill="#475569" class="mono">(1+2+3+4+5+6) / 6 = 21/6</text>
+<text x="906" y="198" text-anchor="end" font-size="13.2" font-weight="800" fill="#1E293B">= ₹3.50</text>
+<line x1="650" y1="208" x2="908" y2="208" stroke="#C7D2FE" stroke-width="0.9"/>
+<text x="652" y="220" font-size="11.6" font-weight="700" fill="#312E81">2. Second Moment E[X²]</text>
+<text x="652" y="237" font-size="10.8" fill="#475569" class="mono">(1+4+9+16+25+36) / 6 = 91/6</text>
+<text x="906" y="254" text-anchor="end" font-size="13.2" font-weight="800" fill="#1E293B">≈ 15.1667</text>
+<line x1="650" y1="264" x2="908" y2="264" stroke="#C7D2FE" stroke-width="0.9"/>
+<text x="652" y="276" font-size="11.6" font-weight="700" fill="#312E81">3. Variance Formula</text>
+<text x="652" y="293" font-size="10.8" fill="#475569" class="mono">Var(X) = E[X²] − (E[X])²</text>
+<text x="906" y="310" text-anchor="end" font-size="13.2" font-weight="800" fill="#3730A3">91/6 − 3.5²</text>
+<line x1="650" y1="320" x2="908" y2="320" stroke="#C7D2FE" stroke-width="0.9"/>
+<text x="652" y="332" font-size="11.6" font-weight="700" fill="#312E81">4. Exact Variance</text>
+<text x="652" y="349" font-size="10.8" fill="#475569" class="mono">91/6 − 49/4 = 35/12</text>
+<text x="906" y="366" text-anchor="end" font-size="13.2" font-weight="800" fill="#047857">≈ 2.9167 ₹²</text>
+<line x1="650" y1="376" x2="908" y2="376" stroke="#C7D2FE" stroke-width="0.9"/>
+<text x="652" y="388" font-size="11.6" font-weight="700" fill="#312E81">5. Std. Deviation (σ)</text>
+<text x="652" y="405" font-size="10.8" fill="#475569" class="mono">√(35/12)  (same unit: ₹)</text>
+<text x="906" y="422" text-anchor="end" font-size="13.2" font-weight="800" fill="#0F766E">≈ ₹1.71</text>
+</svg>
