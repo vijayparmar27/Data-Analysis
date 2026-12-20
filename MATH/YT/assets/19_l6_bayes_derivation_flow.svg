@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 390" width="940" height="390">
+  <title>Bayes Theorem Derivation and Four Components</title>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0F172A; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 12.6px; fill: #64748B; }
+  </style>
+  <rect width="940" height="390" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="34" y="38" class="title">Bayes’ Theorem: Step-by-Step Derivation &amp; Anatomy</text>
+  <text x="34" y="58" class="subtitle">L-6 (00:53:38–00:56:14) — Derived directly from symmetry of joint probability: P(A ∩ B) = P(B ∩ A)</text>
+
+  <!-- TOP DERIVATION FLOW -->
+  <rect x="34" y="80" width="270" height="72" rx="9" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+  <text x="169" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563EB">Equation (1) — from P(B | A)</text>
+  <text x="169" y="122" text-anchor="middle" font-size="12" fill="#0F172A">P(B | A) = P(B ∩ A) / P(A)</text>
+  <text x="169" y="140" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563EB">⇒  P(B ∩ A) = P(A) · P(B | A)</text>
+
+  <rect x="636" y="80" width="270" height="72" rx="9" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="771" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D9488">Equation (2) — from P(A | B)</text>
+  <text x="771" y="122" text-anchor="middle" font-size="12" fill="#0F172A">P(A | B) = P(A ∩ B) / P(B)</text>
+  <text x="771" y="140" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D9488">⇒  P(A ∩ B) = P(B) · P(A | B)</text>
+
+  <!-- Center symmetry badge -->
+  <rect x="352" y="94" width="236" height="44" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.4"/>
+  <text x="470" y="113" text-anchor="middle" font-size="11.2" font-weight="700" fill="#7C3AED">Symmetry of Joint Probability</text>
+  <text x="470" y="129" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">P(B ∩ A)  =  P(A ∩ B)</text>
+
+  <!-- Connectors -->
+  <line x1="304" y1="116" x2="348" y2="116" stroke="#7C3AED" stroke-width="2"/>
+  <polygon points="352,116 344,111 344,121" fill="#7C3AED"/>
+  <line x1="636" y1="116" x2="592" y2="116" stroke="#7C3AED" stroke-width="2"/>
+  <polygon points="588,116 596,111 596,121" fill="#7C3AED"/>
+
+  <!-- Down arrow to equate step -->
+  <line x1="470" y1="138" x2="470" y2="164" stroke="#7C3AED" stroke-width="2.2"/>
+  <polygon points="470,169 464,160 476,160" fill="#7C3AED"/>
+
+  <!-- Equate & divide bar -->
+  <rect x="200" y="170" width="540" height="36" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="470" y="193" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">P(A | B) · P(B)  =  P(A) · P(B | A)     ──( divide both sides by P(B) )──▶</text>
+
+  <!-- Down arrow to final hero equation -->
+  <line x1="470" y1="206" x2="470" y2="226" stroke="#0F172A" stroke-width="2.2"/>
+  <polygon points="470,231 464,222 476,222" fill="#0F172A"/>
+
+  <!-- HERO FORMULA BOX -->
+  <rect x="240" y="232" width="460" height="58" rx="10" fill="#F8FAFC" stroke="#0F172A" stroke-width="2"/>
+  <text x="352" y="268" text-anchor="end" font-size="22" font-weight="700" fill="#7C3AED">P(A | B)</text>
+  <text x="372" y="268" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">=</text>
+  <text x="462" y="254" text-anchor="middle" font-size="18" font-weight="700" fill="#2563EB">P(A)</text>
+  <text x="502" y="254" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">·</text>
+  <text x="562" y="254" text-anchor="middle" font-size="18" font-weight="700" fill="#0D9488">P(B | A)</text>
+  <line x1="418" y1="262" x2="612" y2="262" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="515" y="282" text-anchor="middle" font-size="18" font-weight="700" fill="#D97706">P(B)</text>
+
+  <!-- 4 ANATOMY CARDS ALONG BOTTOM -->
+  <rect x="34" y="308" width="206" height="64" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="137" y="328" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7C3AED">Posterior:  P(A | B)</text>
+  <text x="137" y="345" text-anchor="middle" font-size="10.5" fill="#475569">Updated belief in A</text>
+  <text x="137" y="360" text-anchor="middle" font-size="10.5" fill="#475569">AFTER seeing evidence B</text>
+
+  <rect x="256" y="308" width="206" height="64" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="359" y="328" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563EB">Prior:  P(A)</text>
+  <text x="359" y="345" text-anchor="middle" font-size="10.5" fill="#475569">Initial belief in A</text>
+  <text x="359" y="360" text-anchor="middle" font-size="10.5" fill="#475569">BEFORE seeing evidence B</text>
+
+  <rect x="478" y="308" width="206" height="64" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="581" y="328" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0D9488">Likelihood:  P(B | A)</text>
+  <text x="581" y="345" text-anchor="middle" font-size="10.5" fill="#475569">Chance of seeing evidence B</text>
+  <text x="581" y="360" text-anchor="middle" font-size="10.5" fill="#475569">IF hypothesis A is true</text>
+
+  <rect x="700" y="308" width="206" height="64" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <text x="803" y="328" text-anchor="middle" font-size="12.5" font-weight="700" fill="#D97706">Evidence:  P(B)</text>
+  <text x="803" y="345" text-anchor="middle" font-size="10.5" fill="#475569">Total probability of B</text>
+  <text x="803" y="360" text-anchor="middle" font-size="10.5" fill="#475569">(normalizes result to [0, 1])</text>
+</svg>

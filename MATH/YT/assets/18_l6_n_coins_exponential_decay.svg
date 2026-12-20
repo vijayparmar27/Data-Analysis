@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 390" width="940" height="390">
+  <title>Probability of All Heads in n Independent Fair Coins</title>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0F172A; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 12.6px; fill: #64748B; }
+  </style>
+  <rect width="940" height="390" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="34" y="38" class="title">Conjoint (Product) Rule: P(All Heads in n Coins) = (1/2)ⁿ</text>
+  <text x="34" y="58" class="subtitle">L-6 (00:45:43–00:48:56) — Independent coin flips multiply, causing exponential decay as n grows</text>
+
+  <!-- LEFT PANEL: BAR + CURVE PLOT -->
+  <rect x="34" y="78" width="562" height="288" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="54" y="102" font-size="13.2" font-weight="700" fill="#0F172A">P(E₁ ∩ E₂ ∩ … ∩ Eₙ) = 1 / 2ⁿ  vs.  Number of Coins n</text>
+  <line x1="96" y1="308.0" x2="570" y2="308.0" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="88" y="312.0" text-anchor="end" font-size="10.5" fill="#64748B">0%</text>
+  <line x1="96" y1="274.9" x2="570" y2="274.9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="278.9" text-anchor="end" font-size="10.5" fill="#64748B">10%</text>
+  <line x1="96" y1="241.8" x2="570" y2="241.8" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="245.8" text-anchor="end" font-size="10.5" fill="#64748B">20%</text>
+  <line x1="96" y1="208.7" x2="570" y2="208.7" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="212.7" text-anchor="end" font-size="10.5" fill="#64748B">30%</text>
+  <line x1="96" y1="175.6" x2="570" y2="175.6" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="179.6" text-anchor="end" font-size="10.5" fill="#64748B">40%</text>
+  <line x1="96" y1="142.5" x2="570" y2="142.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="146.5" text-anchor="end" font-size="10.5" fill="#64748B">50%</text>
+  <rect x="106.6" y="142.5" width="38" height="165.5" rx="4" fill="#2563EB" opacity="0.88"/>
+  <text x="125.6" y="136.5" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2563EB">50.0%</text>
+  <text x="125.6" y="324.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">1</text>
+  <text x="125.6" y="337.0" text-anchor="middle" font-size="8.8" fill="#64748B">1/2</text>
+  <rect x="165.9" y="225.3" width="38" height="82.7" rx="4" fill="#2563EB" opacity="0.88"/>
+  <text x="184.9" y="219.3" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2563EB">25.0%</text>
+  <text x="184.9" y="324.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">2</text>
+  <text x="184.9" y="337.0" text-anchor="middle" font-size="8.8" fill="#64748B">1/4</text>
+  <rect x="225.1" y="266.6" width="38" height="41.4" rx="4" fill="#2563EB" opacity="0.88"/>
+  <text x="244.1" y="260.6" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2563EB">12.5%</text>
+  <text x="244.1" y="324.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">3</text>
+  <text x="244.1" y="337.0" text-anchor="middle" font-size="8.8" fill="#64748B">1/8</text>
+  <rect x="284.4" y="287.3" width="38" height="20.7" rx="4" fill="#0D9488" opacity="0.88"/>
+  <text x="303.4" y="281.3" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0D9488">6.25%</text>
+  <text x="303.4" y="324.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">4</text>
+  <text x="303.4" y="337.0" text-anchor="middle" font-size="8.8" fill="#64748B">1/16</text>
+  <rect x="343.6" y="297.7" width="38" height="10.3" rx="4" fill="#0D9488" opacity="0.88"/>
+  <text x="362.6" y="291.7" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0D9488">3.13%</text>
+  <text x="362.6" y="324.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">5</text>
+  <text x="362.6" y="337.0" text-anchor="middle" font-size="8.8" fill="#64748B">1/32</text>
+  <rect x="402.9" y="302.8" width="38" height="5.2" rx="4" fill="#64748B" opacity="0.88"/>
+  <text x="421.9" y="296.8" text-anchor="middle" font-size="9.2" font-weight="700" fill="#64748B">1.56%</text>
+  <text x="421.9" y="324.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">6</text>
+  <text x="421.9" y="337.0" text-anchor="middle" font-size="8.8" fill="#64748B">1/64</text>
+  <rect x="462.1" y="305.4" width="38" height="2.6" rx="4" fill="#64748B" opacity="0.88"/>
+  <text x="481.1" y="299.4" text-anchor="middle" font-size="9.2" font-weight="700" fill="#64748B">0.78%</text>
+  <text x="481.1" y="324.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">7</text>
+  <text x="481.1" y="337.0" text-anchor="middle" font-size="8.8" fill="#64748B">1/128</text>
+  <rect x="521.4" y="306.7" width="38" height="1.3" rx="4" fill="#64748B" opacity="0.88"/>
+  <text x="540.4" y="300.7" text-anchor="middle" font-size="9.2" font-weight="700" fill="#64748B">0.39%</text>
+  <text x="540.4" y="324.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">8</text>
+  <text x="540.4" y="337.0" text-anchor="middle" font-size="8.8" fill="#64748B">1/256</text>
+  <polyline points="125.6,142.5 184.9,225.3 244.1,266.6 303.4,287.3 362.6,297.7 421.9,302.8 481.1,305.4 540.4,306.7" fill="none" stroke="#DC2626" stroke-width="2" opacity="0.75"/>
+  <circle cx="125.6" cy="142.5" r="3.4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <circle cx="184.9" cy="225.3" r="3.4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <circle cx="244.1" cy="266.6" r="3.4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <circle cx="303.4" cy="287.3" r="3.4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <circle cx="362.6" cy="297.7" r="3.4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <circle cx="421.9" cy="302.8" r="3.4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <circle cx="481.1" cy="305.4" r="3.4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <circle cx="540.4" cy="306.7" r="3.4" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <text x="333.0" y="357" text-anchor="middle" font-size="10.8" font-weight="600" fill="#475569">Number of fair coins tossed, n  (denominator 2ⁿ shown below)</text>
+
+  <rect x="614" y="78" width="292" height="288" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="760" y="102" text-anchor="middle" font-size="13.2" font-weight="700" fill="#0F172A">3-Coin Grouping Proof</text>
+  <text x="760" y="119" text-anchor="middle" font-size="10.5" fill="#64748B">How 2-event rule extends to n events</text>
+
+  <rect x="632" y="136" width="256" height="44" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="760" y="155" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563EB">Step 1: Group (E₂ ∩ E₃)</text>
+  <text x="760" y="171" text-anchor="middle" font-size="11" fill="#0F172A">P(E₁ ∩ (E₂ ∩ E₃))</text>
+
+  <line x1="760" y1="180" x2="760" y2="196" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="760,200 755,192 765,192" fill="#475569"/>
+
+  <rect x="632" y="201" width="256" height="44" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="760" y="220" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7C3AED">Step 2: Apply independence twice</text>
+  <text x="760" y="236" text-anchor="middle" font-size="11" fill="#0F172A">= P(E₁) · P(E₂ ∩ E₃) = P(E₁)P(E₂)P(E₃)</text>
+
+  <line x1="760" y1="245" x2="760" y2="261" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="760,265 755,257 765,257" fill="#475569"/>
+
+  <rect x="632" y="266" width="256" height="48" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="760" y="286" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16A34A">Result for n = 3 fair coins:</text>
+  <text x="760" y="304" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">1/2 × 1/2 × 1/2 = 1/8 = 12.5%</text>
+
+  <text x="760" y="340" text-anchor="middle" font-size="10.2" font-weight="600" fill="#DC2626">Note: By n = 10, P = 1/1,024 ≈ 0.098%!</text>
+  <text x="760" y="355" text-anchor="middle" font-size="9.6" fill="#64748B">(Only valid when events are mutually independent)</text>
+</svg>
