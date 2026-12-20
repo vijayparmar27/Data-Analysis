@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440">
+  <title>Convergence of Experimental Probability for a Fair Coin</title>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0F172A; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 13px; fill: #64748B; }
+    .label { font-size: 13px; font-weight: 600; }
+    .body { font-size: 12px; fill: #475569; }
+    .small { font-size: 11px; fill: #64748B; }
+    .mono { font-family: 'SF Mono', Menlo, Consolas, monospace; }
+    .math { font-family: 'STIX Two Text', 'Times New Roman', Georgia, serif; font-style: italic; }
+  </style>
+  <rect width="920" height="440" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="36" y="38" class="title">Fair Coin Experiment: Convergence to Theoretical Probability</text>
+  <text x="36" y="58" class="subtitle">L-3 (Data Dissection) — Log-scale plot of exact whiteboard observations: as n → ∞, P̂(H) → 0.5 (Theory)</text>
+
+  <!-- Main plot card -->
+  <rect x="36" y="76" width="585" height="334" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="104" y1="352.0" x2="592" y2="352.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="94" y="356.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#64748B">0.45</text>
+  <line x1="104" y1="290.5" x2="592" y2="290.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="94" y="294.5" text-anchor="end" font-size="11.5" font-weight="700" fill="#DC2626">0.50</text>
+  <line x1="104" y1="229.0" x2="592" y2="229.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="94" y="233.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#64748B">0.55</text>
+  <line x1="104" y1="167.5" x2="592" y2="167.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="94" y="171.5" text-anchor="end" font-size="11.5" font-weight="500" fill="#64748B">0.60</text>
+  <line x1="104" y1="106.0" x2="592" y2="106.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="94" y="110.0" text-anchor="end" font-size="11.5" font-weight="500" fill="#64748B">0.65</text>
+  <line x1="104.0" y1="106" x2="104.0" y2="352" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="104.0" y1="352" x2="104.0" y2="358" stroke="#0F172A" stroke-width="1.2"/>
+  <text x="104.0" y="374" text-anchor="middle" font-size="11.5" fill="#475569">10</text>
+  <line x1="201.6" y1="106" x2="201.6" y2="352" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="201.6" y1="352" x2="201.6" y2="358" stroke="#0F172A" stroke-width="1.2"/>
+  <text x="201.6" y="374" text-anchor="middle" font-size="11.5" fill="#475569">100</text>
+  <line x1="299.2" y1="106" x2="299.2" y2="352" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="299.2" y1="352" x2="299.2" y2="358" stroke="#0F172A" stroke-width="1.2"/>
+  <text x="299.2" y="374" text-anchor="middle" font-size="11.5" fill="#475569">1,000</text>
+  <line x1="396.8" y1="106" x2="396.8" y2="352" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="396.8" y1="352" x2="396.8" y2="358" stroke="#0F172A" stroke-width="1.2"/>
+  <text x="396.8" y="374" text-anchor="middle" font-size="11.5" fill="#475569">10⁴</text>
+  <line x1="494.4" y1="106" x2="494.4" y2="352" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="494.4" y1="352" x2="494.4" y2="358" stroke="#0F172A" stroke-width="1.2"/>
+  <text x="494.4" y="374" text-anchor="middle" font-size="11.5" fill="#475569">10⁵</text>
+  <line x1="592.0" y1="106" x2="592.0" y2="352" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="592.0" y1="352" x2="592.0" y2="358" stroke="#0F172A" stroke-width="1.2"/>
+  <text x="592.0" y="374" text-anchor="middle" font-size="11.5" fill="#475569">10⁶</text>
+  <line x1="104" y1="106" x2="104" y2="352" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="104" y1="352" x2="592" y2="352" stroke="#0F172A" stroke-width="1.5"/>
+  <polygon points="104.0,167.5 201.6,265.9 299.2,275.7 592.0,290.5 592.0,290.5 104.0,290.5" fill="#2563EB" opacity="0.10"/>
+  <line x1="104" y1="290.5" x2="592" y2="290.5" stroke="#DC2626" stroke-width="2.2" stroke-dasharray="8,5"/>
+  <rect x="112" y="298.5" width="188" height="22" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="0.9"/>
+  <text x="206" y="313.5" text-anchor="middle" font-size="11" font-weight="700" fill="#DC2626">Theory: P(H) = 0.50 (fair coin)</text>
+  <polyline points="104.0,167.5 201.6,265.9 299.2,275.7" fill="none" stroke="#2563EB" stroke-width="2.8" stroke-linejoin="round"/>
+  <line x1="299.2" y1="275.7" x2="592.0" y2="290.5" stroke="#2563EB" stroke-width="2.4" stroke-dasharray="6,5"/>
+  <circle cx="104.0" cy="167.5" r="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.8"/>
+  <line x1="104.0" y1="160.5" x2="120.0" y2="147.5" stroke="#64748B" stroke-width="0.9" opacity="0.6"/>
+  <text x="116.0" y="137.5" text-anchor="start" font-size="11.5" font-weight="700" fill="#2563EB">0.60000</text>
+  <text x="116.0" y="151.5" text-anchor="start" font-size="10" fill="#475569">(6 / 10)</text>
+  <circle cx="201.6" cy="265.9" r="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.8"/>
+  <line x1="201.6" y1="258.9" x2="215.6" y2="245.9" stroke="#64748B" stroke-width="0.9" opacity="0.6"/>
+  <text x="215.6" y="235.9" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563EB">0.52000</text>
+  <text x="215.6" y="249.9" text-anchor="middle" font-size="10" fill="#475569">(52 / 100)</text>
+  <circle cx="299.2" cy="275.7" r="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.8"/>
+  <line x1="299.2" y1="268.7" x2="317.2" y2="257.7" stroke="#64748B" stroke-width="0.9" opacity="0.6"/>
+  <text x="313.2" y="247.7" text-anchor="start" font-size="11.5" font-weight="700" fill="#2563EB">0.51200</text>
+  <text x="313.2" y="261.7" text-anchor="start" font-size="10" fill="#475569">(512 / 1,000)</text>
+  <circle cx="592.0" cy="290.5" r="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.8"/>
+  <line x1="592.0" y1="283.5" x2="578.0" y2="270.5" stroke="#64748B" stroke-width="0.9" opacity="0.6"/>
+  <text x="582.0" y="260.5" text-anchor="end" font-size="11.5" font-weight="700" fill="#2563EB">0.50001</text>
+  <text x="582.0" y="274.5" text-anchor="end" font-size="10" fill="#475569">(500,010 / 10⁶)</text>
+  <text x="348.0" y="395" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Number of Coin Tosses, n  (logarithmic scale)</text>
+  <text x="58" y="229.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A" transform="rotate(-90 58 229.0)">Experimental Probability  P̂(H) = Count / n</text>
+  <rect x="412" y="90" width="194" height="58" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="424" y1="108" x2="452" y2="108" stroke="#2563EB" stroke-width="2.6"/>
+  <circle cx="438" cy="108" r="3.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="460" y="112" font-size="10.8" fill="#0F172A">Observed whiteboard pts</text>
+  <line x1="424" y1="126" x2="452" y2="126" stroke="#2563EB" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <text x="460" y="130" font-size="10.8" fill="#64748B">Gap (n = 10³ to 10⁶)</text>
+  <line x1="424" y1="141" x2="452" y2="141" stroke="#DC2626" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="460" y="144" font-size="10.8" fill="#DC2626">Theoretical P(H) = 0.5</text>
+
+  <rect x="641" y="76" width="243" height="334" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="762" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Error vs. Theory</text>
+  <text x="762" y="119" text-anchor="middle" font-size="11.5" fill="#64748B">| P̂(H) − 0.50 |</text>
+  <text x="665" y="148" font-size="11.5" font-weight="700" fill="#0F172A">n = 10</text>
+  <text x="857" y="148" text-anchor="end" font-size="11.5" font-weight="700" fill="#D97706">0.10000</text>
+  <rect x="665" y="156" width="192" height="18" rx="4" fill="#E2E8F0"/>
+  <rect x="665" y="156" width="192.0" height="18" rx="4" fill="#D97706"/>
+  <text x="665" y="204" font-size="11.5" font-weight="700" fill="#0F172A">n = 100</text>
+  <text x="857" y="204" text-anchor="end" font-size="11.5" font-weight="700" fill="#2563EB">0.02000</text>
+  <rect x="665" y="212" width="192" height="18" rx="4" fill="#E2E8F0"/>
+  <rect x="665" y="212" width="38.4" height="18" rx="4" fill="#2563EB"/>
+  <text x="665" y="260" font-size="11.5" font-weight="700" fill="#0F172A">n = 1,000</text>
+  <text x="857" y="260" text-anchor="end" font-size="11.5" font-weight="700" fill="#0D9488">0.01200</text>
+  <rect x="665" y="268" width="192" height="18" rx="4" fill="#E2E8F0"/>
+  <rect x="665" y="268" width="23.0" height="18" rx="4" fill="#0D9488"/>
+  <text x="665" y="316" font-size="11.5" font-weight="700" fill="#0F172A">n = 10⁶</text>
+  <text x="857" y="316" text-anchor="end" font-size="11.5" font-weight="700" fill="#16A34A">0.00001</text>
+  <rect x="665" y="324" width="192" height="18" rx="4" fill="#E2E8F0"/>
+  <rect x="665" y="324" width="2.5" height="18" rx="4" fill="#16A34A"/>
+  <rect x="659" y="366" width="207" height="32" rx="7" fill="#DCFCE7" stroke="#16A34A" stroke-width="1"/>
+  <text x="762" y="386" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16A34A">10,000× smaller error at n = 10⁶</text>
+</svg>

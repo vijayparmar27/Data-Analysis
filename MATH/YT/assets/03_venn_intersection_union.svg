@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410">
+  <title>Venn Diagrams for Intersection and Union</title>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0F172A; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 13px; fill: #64748B; }
+    .label { font-size: 13px; font-weight: 600; }
+    .body { font-size: 12px; fill: #475569; }
+    .small { font-size: 11px; fill: #64748B; }
+    .mono { font-family: 'SF Mono', Menlo, Consolas, monospace; }
+    .math { font-family: 'STIX Two Text', 'Times New Roman', Georgia, serif; font-style: italic; }
+  </style>
+  <rect width="920" height="410" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <defs>
+    <clipPath id="clipLeftA">
+      <circle cx="188" cy="212" r="78"/>
+    </clipPath>
+    <clipPath id="clipRightA">
+      <circle cx="628" cy="212" r="78"/>
+    </clipPath>
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#DC2626" stroke-width="2.2" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <text x="36" y="38" class="title">Set Operations via Venn Diagrams: Intersection (∩) vs. Union (∪)</text>
+  <text x="36" y="58" class="subtitle">L-2 (Data Dissection) — School example: U = all students, A = Class 9 (IX), B = Computer Science (CS)</text>
+
+  <!-- LEFT PANEL: INTERSECTION -->
+  <rect x="36" y="82" width="408" height="252" rx="10" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.6"/>
+  <text x="54" y="106" font-size="14" font-weight="700" fill="#0F172A">U</text>
+  <text x="72" y="106" font-size="11.5" fill="#64748B">(Universal Set — all students)</text>
+  <text x="240" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#7C3AED">Intersection: A ∩ B   (Class 9 AND CS)</text>
+
+  <!-- Unshaded circles -->
+  <circle cx="188" cy="212" r="78" fill="#E2E8F0" fill-opacity="0.35" stroke="#2563EB" stroke-width="2.2"/>
+  <circle cx="292" cy="212" r="78" fill="#E2E8F0" fill-opacity="0.35" stroke="#0D9488" stroke-width="2.2"/>
+  <!-- Exact lens intersection via clipPath -->
+  <g clip-path="url(#clipLeftA)">
+    <circle cx="292" cy="212" r="78" fill="#7C3AED" fill-opacity="0.72"/>
+  </g>
+  <!-- Crisp re-strokes on top -->
+  <circle cx="188" cy="212" r="78" fill="none" stroke="#2563EB" stroke-width="2.2"/>
+  <circle cx="292" cy="212" r="78" fill="none" stroke="#0D9488" stroke-width="2.2"/>
+
+  <text x="155" y="206" text-anchor="middle" font-size="16" font-weight="700" fill="#2563EB">A</text>
+  <text x="155" y="224" text-anchor="middle" font-size="11" fill="#475569">Class 9</text>
+  <text x="325" y="206" text-anchor="middle" font-size="16" font-weight="700" fill="#0D9488">B</text>
+  <text x="325" y="224" text-anchor="middle" font-size="11" fill="#475569">CS</text>
+  <text x="240" y="216" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">A ∩ B</text>
+
+  <!-- Caption bar under Left -->
+  <rect x="36" y="346" width="408" height="46" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="240" y="366" text-anchor="middle" font-size="13" font-weight="700" fill="#7C3AED">Count of overlap:  n(A ∩ B)</text>
+  <text x="240" y="383" text-anchor="middle" font-size="11" fill="#475569">Students belonging to BOTH A and B (common elements)</text>
+
+  <!-- RIGHT PANEL: UNION -->
+  <rect x="476" y="82" width="408" height="252" rx="10" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.6"/>
+  <text x="494" y="106" font-size="14" font-weight="700" fill="#0F172A">U</text>
+  <text x="512" y="106" font-size="11.5" fill="#64748B">(Universal Set — all students)</text>
+  <text x="680" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#2563EB">Union: A ∪ B   (Class 9 OR CS)</text>
+
+  <!-- Both circles shaded -->
+  <circle cx="628" cy="212" r="78" fill="#2563EB" fill-opacity="0.32" stroke="#2563EB" stroke-width="2.2"/>
+  <circle cx="732" cy="212" r="78" fill="#2563EB" fill-opacity="0.32" stroke="#0D9488" stroke-width="2.2"/>
+  <!-- Hatch overlap to highlight double counting -->
+  <g clip-path="url(#clipRightA)">
+    <circle cx="732" cy="212" r="78" fill="url(#diagHatch)"/>
+  </g>
+  <circle cx="628" cy="212" r="78" fill="none" stroke="#2563EB" stroke-width="2.2"/>
+  <circle cx="732" cy="212" r="78" fill="none" stroke="#0D9488" stroke-width="2.2"/>
+
+  <text x="590" y="206" text-anchor="middle" font-size="16" font-weight="700" fill="#2563EB">A</text>
+  <text x="590" y="224" text-anchor="middle" font-size="11" fill="#0F172A">Class 9</text>
+  <text x="770" y="206" text-anchor="middle" font-size="16" font-weight="700" fill="#0D9488">B</text>
+  <text x="770" y="224" text-anchor="middle" font-size="11" fill="#0F172A">CS</text>
+  <rect x="654" y="191" width="52" height="44" rx="6" fill="#FFFFFF" fill-opacity="0.88" stroke="#DC2626" stroke-width="1"/>
+  <text x="680" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">Counted</text>
+  <text x="680" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">2× in</text>
+  <text x="680" y="230" text-anchor="middle" font-size="9" font-weight="700" fill="#DC2626">n(A)+n(B)</text>
+
+  <!-- Arrow pointing to overlap -->
+  <line x1="680" y1="296" x2="680" y2="262" stroke="#DC2626" stroke-width="1.6"/>
+  <polygon points="680,256 675,266 685,266" fill="#DC2626"/>
+  <text x="680" y="313" text-anchor="middle" font-size="10.8" font-weight="600" fill="#DC2626">Subtract n(A ∩ B) once to avoid double-counting</text>
+
+  <!-- Caption bar under Right -->
+  <rect x="476" y="346" width="408" height="46" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="680" y="366" text-anchor="middle" font-size="13" font-weight="700" fill="#2563EB">n(A ∪ B) = n(A) + n(B) − n(A ∩ B)</text>
+  <text x="680" y="383" text-anchor="middle" font-size="10.6" fill="#475569">Dividing by n(S):  P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</text>
+</svg>

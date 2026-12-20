@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320">
+  <title>Disjoint Sets and Empty Set</title>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0F172A; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 13px; fill: #64748B; }
+    .label { font-size: 13px; font-weight: 600; }
+    .body { font-size: 12px; fill: #475569; }
+    .small { font-size: 11px; fill: #64748B; }
+    .mono { font-family: 'SF Mono', Menlo, Consolas, monospace; }
+    .math { font-family: 'STIX Two Text', 'Times New Roman', Georgia, serif; font-style: italic; }
+  </style>
+  <rect width="920" height="320" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="36" y="38" class="title">Disjoint (Mutually Exclusive) Sets &amp; Empty Set (∅)</text>
+  <text x="36" y="58" class="subtitle">L-2 (Data Dissection) — Sets with zero elements in common: Class 11 Science vs. Economics</text>
+
+  <!-- Universal set box (left side) -->
+  <rect x="36" y="80" width="470" height="210" rx="10" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.6"/>
+  <text x="54" y="104" font-size="14" font-weight="700" fill="#0F172A">U</text>
+  <text x="72" y="104" font-size="11.5" fill="#64748B">(Universal Set — all students)</text>
+
+  <!-- Circle A -->
+  <circle cx="164" cy="194" r="68" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.4"/>
+  <text x="164" y="186" text-anchor="middle" font-size="17" font-weight="700" fill="#2563EB">A</text>
+  <text x="164" y="206" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Class 11</text>
+  <text x="164" y="222" text-anchor="middle" font-size="11.5" fill="#475569">(Science)</text>
+
+  <!-- Gap annotation -->
+  <line x1="238" y1="194" x2="304" y2="194" stroke="#DC2626" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="271" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#DC2626">No overlap</text>
+  <text x="271" y="213" text-anchor="middle" font-size="11.5" font-weight="700" fill="#DC2626">A ∩ B = ∅</text>
+
+  <!-- Circle B -->
+  <circle cx="378" cy="194" r="68" fill="#FEF3C7" stroke="#D97706" stroke-width="2.4"/>
+  <text x="378" y="186" text-anchor="middle" font-size="17" font-weight="700" fill="#D97706">B</text>
+  <text x="378" y="208" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Economics</text>
+
+  <!-- Right side structured summary cards -->
+  <rect x="526" y="80" width="358" height="62" rx="9" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="544" y="102" font-size="13" font-weight="700" fill="#DC2626">Intersection Set &amp; Count</text>
+  <text x="544" y="124" font-size="12" font-weight="600" fill="#0F172A">A ∩ B = ∅  (empty set)    ⇒    n(A ∩ B) = 0</text>
+
+  <rect x="526" y="154" width="358" height="62" rx="9" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+  <text x="544" y="175" font-size="13" font-weight="700" fill="#16A34A">Simplified Union &amp; Probability Rule</text>
+  <text x="544" y="193" font-size="11.5" font-weight="600" fill="#0F172A">n(A ∪ B) = n(A) + n(B)</text>
+  <text x="544" y="208" font-size="11.5" font-weight="600" fill="#0F172A">P(A ∪ B) = P(A) + P(B)   (mutually exclusive)</text>
+
+  <rect x="526" y="228" width="358" height="62" rx="9" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <text x="544" y="249" font-size="12" font-weight="700" fill="#D97706">Whiteboard Notation Note (7:47)</text>
+  <text x="544" y="266" font-size="10.8" fill="#475569">Board writes n(A ∩ B) = φ (“null set”). Formally, use</text>
+  <text x="544" y="280" font-size="10.8" fill="#475569">A ∩ B = ∅ for the set and n(A ∩ B) = 0 for its count.</text>
+</svg>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320">
+  <title>Probability Scale (0 to 1)</title>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0F172A; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 13px; fill: #64748B; }
+    .label { font-size: 13px; font-weight: 600; }
+    .body { font-size: 12px; fill: #475569; }
+    .small { font-size: 11px; fill: #64748B; }
+    .mono { font-family: 'SF Mono', Menlo, Consolas, monospace; }
+    .math { font-family: 'STIX Two Text', 'Times New Roman', Georgia, serif; font-style: italic; }
+  </style>
+  <rect width="920" height="320" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <defs>
+    <linearGradient id="probGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="28%" stop-color="#D97706"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="75%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+    <marker id="arrowR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <text x="36" y="38" class="title">Probability Scale: Quantifying Likelihood on [0, 1]</text>
+  <text x="36" y="58" class="subtitle">L-1 (Data Dissection) — Every event probability satisfies 0 ≤ P(E) ≤ 1 (0% to 100%)</text>
+
+  <!-- Soft background track -->
+  <rect x="90" y="175" width="740" height="22" rx="11" fill="url(#probGrad)" opacity="0.92"/>
+  <rect x="90" y="175" width="740" height="22" rx="11" fill="none" stroke="#0F172A" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="90.0" y1="197" x2="90.0" y2="209" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="90.0" y="226" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">0.0</text>
+  <text x="90.0" y="241" text-anchor="middle" font-size="10.5" fill="#64748B">0%</text>
+  <line x1="164.0" y1="197" x2="164.0" y2="204" stroke="#64748B" stroke-width="1.1"/>
+  <text x="164.0" y="226" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">0.1</text>
+  <text x="164.0" y="241" text-anchor="middle" font-size="10.5" fill="#64748B">10%</text>
+  <line x1="238.0" y1="197" x2="238.0" y2="204" stroke="#64748B" stroke-width="1.1"/>
+  <text x="238.0" y="226" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">0.2</text>
+  <text x="238.0" y="241" text-anchor="middle" font-size="10.5" fill="#64748B">20%</text>
+  <line x1="312.0" y1="197" x2="312.0" y2="204" stroke="#64748B" stroke-width="1.1"/>
+  <text x="312.0" y="226" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">0.3</text>
+  <text x="312.0" y="241" text-anchor="middle" font-size="10.5" fill="#64748B">30%</text>
+  <line x1="386.0" y1="197" x2="386.0" y2="204" stroke="#64748B" stroke-width="1.1"/>
+  <text x="386.0" y="226" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">0.4</text>
+  <text x="386.0" y="241" text-anchor="middle" font-size="10.5" fill="#64748B">40%</text>
+  <line x1="460.0" y1="197" x2="460.0" y2="209" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="460.0" y="226" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">0.5</text>
+  <text x="460.0" y="241" text-anchor="middle" font-size="10.5" fill="#64748B">50%</text>
+  <line x1="534.0" y1="197" x2="534.0" y2="204" stroke="#64748B" stroke-width="1.1"/>
+  <text x="534.0" y="226" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">0.6</text>
+  <text x="534.0" y="241" text-anchor="middle" font-size="10.5" fill="#64748B">60%</text>
+  <line x1="608.0" y1="197" x2="608.0" y2="204" stroke="#64748B" stroke-width="1.1"/>
+  <text x="608.0" y="226" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">0.7</text>
+  <text x="608.0" y="241" text-anchor="middle" font-size="10.5" fill="#64748B">70%</text>
+  <line x1="682.0" y1="197" x2="682.0" y2="204" stroke="#64748B" stroke-width="1.1"/>
+  <text x="682.0" y="226" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">0.8</text>
+  <text x="682.0" y="241" text-anchor="middle" font-size="10.5" fill="#64748B">80%</text>
+  <line x1="756.0" y1="197" x2="756.0" y2="204" stroke="#64748B" stroke-width="1.1"/>
+  <text x="756.0" y="226" text-anchor="middle" font-size="12" font-weight="500" fill="#475569">0.9</text>
+  <text x="756.0" y="241" text-anchor="middle" font-size="10.5" fill="#64748B">90%</text>
+  <line x1="830.0" y1="197" x2="830.0" y2="209" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="830.0" y="226" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">1.0</text>
+  <text x="830.0" y="241" text-anchor="middle" font-size="10.5" fill="#64748B">100%</text>
+  <text x="164.0" y="276" text-anchor="middle" font-size="11.5" font-weight="600" fill="#DC2626">Impossible / Very Unlikely</text>
+  <text x="326.8" y="276" text-anchor="middle" font-size="11.5" font-weight="600" fill="#D97706">Unlikely</text>
+  <text x="460.0" y="276" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">Even Chance</text>
+  <text x="637.6" y="276" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0D9488">Likely</text>
+  <text x="770.8" y="276" text-anchor="middle" font-size="11.5" font-weight="600" fill="#16A34A">Certain</text>
+  <path d="M 125.0 136.0 C 125.0 155.5, 90.0 155.5, 90.0 172.0" fill="none" stroke="#DC2626" stroke-width="2" opacity="0.9"/>
+  <circle cx="90.0" cy="186.0" r="7.5" fill="#FFFFFF" stroke="#DC2626" stroke-width="3"/>
+  <rect x="37.5" y="86.0" width="175" height="50" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.3"/>
+  <text x="125.0" y="107.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">P(Sun from West) = 0</text>
+  <text x="125.0" y="124.0" text-anchor="middle" font-size="10.8" fill="#475569">Impossible (never occurs)</text>
+  <path d="M 425.0 136.0 C 425.0 155.5, 460.0 155.5, 460.0 172.0" fill="none" stroke="#2563EB" stroke-width="2" opacity="0.9"/>
+  <circle cx="460.0" cy="186.0" r="7.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+  <rect x="327.5" y="86.0" width="195" height="50" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.3"/>
+  <text x="425.0" y="107.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">P(Odd on fair die) = 0.5</text>
+  <text x="425.0" y="124.0" text-anchor="middle" font-size="10.8" fill="#475569">E = {1, 3, 5} → 3/6 = 50%</text>
+  <path d="M 610.0 136.0 C 610.0 155.5, 534.0 155.5, 534.0 172.0" fill="none" stroke="#0D9488" stroke-width="2" opacity="0.9"/>
+  <circle cx="534.0" cy="186.0" r="7.5" fill="#FFFFFF" stroke="#0D9488" stroke-width="3"/>
+  <rect x="536.0" y="86.0" width="148" height="50" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.3"/>
+  <text x="610.0" y="107.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">P(E) = 0.6 (60%)</text>
+  <text x="610.0" y="124.0" text-anchor="middle" font-size="10.8" fill="#475569">~60 hits per 100 trials</text>
+  <path d="M 795.0 136.0 C 795.0 155.5, 830.0 155.5, 830.0 172.0" fill="none" stroke="#16A34A" stroke-width="2" opacity="0.9"/>
+  <circle cx="830.0" cy="186.0" r="7.5" fill="#FFFFFF" stroke="#16A34A" stroke-width="3"/>
+  <rect x="707.5" y="86.0" width="175" height="50" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.3"/>
+  <text x="795.0" y="107.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">P(Sun from East) = 1</text>
+  <text x="795.0" y="124.0" text-anchor="middle" font-size="10.8" fill="#475569">Certain (always occurs)</text>
+  <text x="460" y="303" text-anchor="middle" font-size="11" fill="#64748B">Values near 0 indicate low likelihood; values near 1 indicate high likelihood.</text>
+</svg>
