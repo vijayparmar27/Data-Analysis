@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 395" width="940" height="395">
+  <title>Deviations from Mean: Raw, Absolute, and Squared</title>
+  <style>
+    svg { fill: #0F172A; }
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 12.6px; fill: #64748B; }
+  </style>
+  <rect width="940" height="395" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="34" y="38" class="title">How Variance &amp; Standard Deviation Measure Spread Around the Mean</text>
+  <text x="34" y="58" class="subtitle">L-11 (kdqTXtomMT8) — Data {8, 9, 10, 11, 12}, mean x̄ = 10: raw deviations cancel to 0, so we take |d| or d²</text>
+
+  <!-- LEFT: RESIDUAL PLOT FROM MEAN LINE x̄ = 10 -->
+  <rect x="34" y="78" width="430" height="292" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="52" y="102" font-size="13.2" font-weight="700" fill="#0F172A">1. Distance of Each Point from Mean (x̄ = 10)</text>
+  <line x1="84" y1="296.0" x2="434" y2="296.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="none"/>
+  <text x="76" y="300.0" text-anchor="end" font-size="10.2" font-weight="500" fill="#64748B">7</text>
+  <line x1="84" y1="267.7" x2="434" y2="267.7" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="none"/>
+  <text x="76" y="271.7" text-anchor="end" font-size="10.2" font-weight="500" fill="#64748B">8</text>
+  <line x1="84" y1="239.3" x2="434" y2="239.3" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="none"/>
+  <text x="76" y="243.3" text-anchor="end" font-size="10.2" font-weight="500" fill="#64748B">9</text>
+  <line x1="84" y1="211.0" x2="434" y2="211.0" stroke="#2563EB" stroke-width="2.2" stroke-dasharray="7,4"/>
+  <text x="76" y="215.0" text-anchor="end" font-size="10.2" font-weight="700" fill="#2563EB">10</text>
+  <line x1="84" y1="182.7" x2="434" y2="182.7" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="none"/>
+  <text x="76" y="186.7" text-anchor="end" font-size="10.2" font-weight="500" fill="#64748B">11</text>
+  <line x1="84" y1="154.3" x2="434" y2="154.3" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="none"/>
+  <text x="76" y="158.3" text-anchor="end" font-size="10.2" font-weight="500" fill="#64748B">12</text>
+  <line x1="84" y1="126.0" x2="434" y2="126.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="none"/>
+  <text x="76" y="130.0" text-anchor="end" font-size="10.2" font-weight="500" fill="#64748B">13</text>
+  <text x="90.0" y="204.0" text-anchor="start" font-size="10.2" font-weight="700" fill="#2563EB">Mean x̄ = 10</text>
+  <line x1="119.0" y1="211.0" x2="119.0" y2="267.7" stroke="#DC2626" stroke-width="3.2"/>
+  <text x="101.0" y="243.3" text-anchor="middle" font-size="10.5" font-weight="700" fill="#DC2626">-2</text>
+  <circle cx="119.0" cy="267.7" r="6.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="119.0" y="312.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">x1=8</text>
+  <line x1="189.0" y1="211.0" x2="189.0" y2="239.3" stroke="#DC2626" stroke-width="3.2"/>
+  <text x="171.0" y="229.2" text-anchor="middle" font-size="10.5" font-weight="700" fill="#DC2626">-1</text>
+  <circle cx="189.0" cy="239.3" r="6.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="189.0" y="312.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">x2=9</text>
+  <circle cx="259.0" cy="211.0" r="6.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="259.0" y="312.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">x3=10</text>
+  <line x1="329.0" y1="211.0" x2="329.0" y2="182.7" stroke="#16A34A" stroke-width="3.2"/>
+  <text x="347.0" y="200.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#16A34A">+1</text>
+  <circle cx="329.0" cy="182.7" r="6.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="329.0" y="312.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">x4=11</text>
+  <line x1="399.0" y1="211.0" x2="399.0" y2="154.3" stroke="#16A34A" stroke-width="3.2"/>
+  <text x="417.0" y="186.7" text-anchor="middle" font-size="10.5" font-weight="700" fill="#16A34A">+2</text>
+  <circle cx="399.0" cy="154.3" r="6.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="399.0" y="312.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">x5=12</text>
+  <rect x="52" y="324" width="394" height="34" rx="7" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.1"/>
+  <text x="249" y="345" text-anchor="middle" font-size="11.2" font-weight="700" fill="#DC2626">Raw sum = (−2) + (−1) + 0 + 1 + 2 = 0  (cancels out!)</text>
+
+  <rect x="482" y="78" width="424" height="292" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="500" y="102" font-size="13.2" font-weight="700" fill="#0F172A">2. Absolute |xᵢ − x̄|  vs.  Squared (xᵢ − x̄)²</text>
+  <line x1="532" y1="290.0" x2="878" y2="290.0" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="524" y="294.0" text-anchor="end" font-size="10" fill="#64748B">0</text>
+  <line x1="532" y1="257.5" x2="878" y2="257.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="524" y="261.5" text-anchor="end" font-size="10" fill="#64748B">1</text>
+  <line x1="532" y1="225.0" x2="878" y2="225.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="524" y="229.0" text-anchor="end" font-size="10" fill="#64748B">2</text>
+  <line x1="532" y1="192.5" x2="878" y2="192.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="524" y="196.5" text-anchor="end" font-size="10" fill="#64748B">3</text>
+  <line x1="532" y1="160.0" x2="878" y2="160.0" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="524" y="164.0" text-anchor="end" font-size="10" fill="#64748B">4</text>
+  <rect x="544.1" y="225.0" width="21" height="65.0" rx="3" fill="#0D9488"/>
+  <text x="554.6" y="221.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0D9488">2</text>
+  <rect x="568.1" y="160.0" width="21" height="130.0" rx="3" fill="#7C3AED"/>
+  <text x="578.6" y="156.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7C3AED">4</text>
+  <text x="566.6" y="306.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">x=8</text>
+  <rect x="613.3" y="257.5" width="21" height="32.5" rx="3" fill="#0D9488"/>
+  <text x="623.8" y="253.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0D9488">1</text>
+  <rect x="637.3" y="257.5" width="21" height="32.5" rx="3" fill="#7C3AED"/>
+  <text x="647.8" y="253.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7C3AED">1</text>
+  <text x="635.8" y="306.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">x=9</text>
+  <text x="705.0" y="284.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#64748B">0</text>
+  <text x="705.0" y="306.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">x=10</text>
+  <rect x="751.7" y="257.5" width="21" height="32.5" rx="3" fill="#0D9488"/>
+  <text x="762.2" y="253.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0D9488">1</text>
+  <rect x="775.7" y="257.5" width="21" height="32.5" rx="3" fill="#7C3AED"/>
+  <text x="786.2" y="253.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7C3AED">1</text>
+  <text x="774.2" y="306.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">x=11</text>
+  <rect x="820.9" y="225.0" width="21" height="65.0" rx="3" fill="#0D9488"/>
+  <text x="831.4" y="221.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0D9488">2</text>
+  <rect x="844.9" y="160.0" width="21" height="130.0" rx="3" fill="#7C3AED"/>
+  <text x="855.4" y="156.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7C3AED">4</text>
+  <text x="843.4" y="306.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">x=12</text>
+  <rect x="576" y="114" width="11" height="11" rx="2" fill="#0D9488"/>
+  <text x="592" y="123.5" font-size="10.2" font-weight="600" fill="#0F172A">|xᵢ − x̄|  (sum = 6)</text>
+  <rect x="724" y="114" width="11" height="11" rx="2" fill="#7C3AED"/>
+  <text x="740" y="123.5" font-size="10.2" font-weight="600" fill="#0F172A">(xᵢ − x̄)²  (sum = 10)</text>
+  <rect x="500" y="324" width="388" height="34" rx="7" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.1"/>
+  <text x="694" y="345" text-anchor="middle" font-size="11.2" font-weight="700" fill="#7C3AED">MAD = 6/5 = 1.20  ·  σ² = 10/5 = 2.00  ·  σ = √2 ≈ 1.414</text>
+</svg>

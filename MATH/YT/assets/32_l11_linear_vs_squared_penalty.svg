@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 385" width="940" height="385">
+  <title>Linear vs Squared Deviation Penalty</title>
+  <style>
+    svg { fill: #0F172A; }
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 12.6px; fill: #64748B; }
+  </style>
+  <rect width="940" height="385" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="34" y="38" class="title">Why Square Deviations? Linear |d| vs. Quadratic d² Penalty</text>
+  <text x="34" y="58" class="subtitle">L-11 (01:49:30–01:51:08) — Squaring amplifies large deviations, making Standard Deviation sensitive to extremes</text>
+
+  <!-- LEFT: CURVE PLOT d in [0, 10] -->
+  <rect x="34" y="78" width="548" height="282" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="96" y1="310.0" x2="552" y2="310.0" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="88" y="314.0" text-anchor="end" font-size="10" fill="#64748B">0</text>
+  <line x1="96" y1="272.9" x2="552" y2="272.9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="276.9" text-anchor="end" font-size="10" fill="#64748B">20</text>
+  <line x1="96" y1="235.8" x2="552" y2="235.8" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="239.8" text-anchor="end" font-size="10" fill="#64748B">40</text>
+  <line x1="96" y1="198.7" x2="552" y2="198.7" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="202.7" text-anchor="end" font-size="10" fill="#64748B">60</text>
+  <line x1="96" y1="161.6" x2="552" y2="161.6" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="165.6" text-anchor="end" font-size="10" fill="#64748B">80</text>
+  <line x1="96" y1="124.5" x2="552" y2="124.5" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="88" y="128.5" text-anchor="end" font-size="10" fill="#64748B">100</text>
+  <line x1="96.0" y1="106" x2="96.0" y2="310" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="96.0" y="326.0" text-anchor="middle" font-size="10.2" fill="#64748B">0</text>
+  <line x1="182.9" y1="106" x2="182.9" y2="310" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="182.9" y="326.0" text-anchor="middle" font-size="10.2" fill="#64748B">2</text>
+  <line x1="269.7" y1="106" x2="269.7" y2="310" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="269.7" y="326.0" text-anchor="middle" font-size="10.2" fill="#64748B">4</text>
+  <line x1="356.6" y1="106" x2="356.6" y2="310" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="356.6" y="326.0" text-anchor="middle" font-size="10.2" fill="#64748B">6</text>
+  <line x1="443.4" y1="106" x2="443.4" y2="310" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="443.4" y="326.0" text-anchor="middle" font-size="10.2" fill="#64748B">8</text>
+  <line x1="530.3" y1="106" x2="530.3" y2="310" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="530.3" y="326.0" text-anchor="middle" font-size="10.2" fill="#64748B">10</text>
+  <polyline points="96.0,310.0 104.7,309.6 113.4,309.3 122.1,308.9 130.7,308.5 139.4,308.1 148.1,307.8 156.8,307.4 165.5,307.0 174.2,306.7 182.9,306.3 191.5,305.9 200.2,305.5 208.9,305.2 217.6,304.8 226.3,304.4 235.0,304.1 243.7,303.7 252.3,303.3 261.0,303.0 269.7,302.6 278.4,302.2 287.1,301.8 295.8,301.5 304.5,301.1 313.1,300.7 321.8,300.4 330.5,300.0 339.2,299.6 347.9,299.2 356.6,298.9 365.3,298.5 373.9,298.1 382.6,297.8 391.3,297.4 400.0,297.0 408.7,296.6 417.4,296.3 426.1,295.9 434.7,295.5 443.4,295.2 452.1,294.8 460.8,294.4 469.5,294.1 478.2,293.7 486.9,293.3 495.5,292.9 504.2,292.6 512.9,292.2 521.6,291.8 530.3,291.5 539.0,291.1 547.7,290.7" fill="none" stroke="#0D9488" stroke-width="2.6"/>
+  <polyline points="96.0,310.0 104.7,309.9 113.4,309.7 122.1,309.3 130.7,308.8 139.4,308.1 148.1,307.3 156.8,306.4 165.5,305.3 174.2,304.0 182.9,302.6 191.5,301.0 200.2,299.3 208.9,297.5 217.6,295.5 226.3,293.3 235.0,291.0 243.7,288.6 252.3,286.0 261.0,283.2 269.7,280.3 278.4,277.3 287.1,274.1 295.8,270.8 304.5,267.3 313.1,263.6 321.8,259.9 330.5,255.9 339.2,251.8 347.9,247.6 356.6,243.2 365.3,238.7 373.9,234.0 382.6,229.2 391.3,224.2 400.0,219.1 408.7,213.9 417.4,208.4 426.1,202.9 434.7,197.2 443.4,191.3 452.1,185.3 460.8,179.1 469.5,172.8 478.2,166.4 486.9,159.8 495.5,153.0 504.2,146.1 512.9,139.1 521.6,131.9 530.3,124.5 539.0,117.1 547.7,109.4" fill="none" stroke="#DC2626" stroke-width="3"/>
+  <circle cx="182.9" cy="306.3" r="4.5" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="182.9" cy="302.6" r="5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="530.3" cy="291.5" r="4.5" fill="#0D9488" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="530.3" cy="124.5" r="5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="530.3" y1="285.5" x2="530.3" y2="130.5" stroke="#7C3AED" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <rect x="456.3" y="192.4" width="66" height="20" rx="5" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1"/>
+  <text x="489.3" y="205.9" text-anchor="middle" font-size="9.8" font-weight="700" fill="#7C3AED">10× gap!</text>
+  <text x="295.8" y="191.3" font-size="11.2" font-weight="700" fill="#DC2626">d² (quadratic)</text>
+  <text x="452.1" y="280.3" font-size="11.2" font-weight="700" fill="#0D9488">|d| (linear)</text>
+  <text x="324.0" y="346" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Deviation from mean,  |d| = |xᵢ − x̄|</text>
+  <text x="58" y="208.0" text-anchor="middle" font-size="11" font-weight="600" fill="#475569" transform="rotate(-90 58 208.0)">Penalty Contributed to Sum</text>
+
+  <rect x="600" y="78" width="306" height="282" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="753" y="104" text-anchor="middle" font-size="13.2" font-weight="700" fill="#0F172A">L-11 Car Buyer Example</text>
+  <text x="753" y="121" text-anchor="middle" font-size="10.5" fill="#64748B">Avg = 10 cars · Outlier owner = 100 cars</text>
+
+  <rect x="618" y="138" width="270" height="58" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="632" y="159" font-size="11.5" font-weight="700" fill="#0D9488">Absolute (Linear):  |x − x̄|</text>
+  <text x="632" y="180" font-size="13" font-weight="700" fill="#0F172A">|100 − 10|  =  90</text>
+
+  <rect x="618" y="208" width="270" height="62" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="632" y="229" font-size="11.5" font-weight="700" fill="#DC2626">Squared (Quadratic):  (x − x̄)²</text>
+  <text x="632" y="251" font-size="13" font-weight="700" fill="#0F172A">(100 − 10)²  =  90²  =  8,100</text>
+  <text x="876" y="251" text-anchor="end" font-size="10.5" font-weight="700" fill="#DC2626">(90× bigger!)</text>
+
+  <rect x="618" y="282" width="270" height="64" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="632" y="302" font-size="11" font-weight="700" fill="#2563EB">Bonus ML Reason to Square:</text>
+  <text x="632" y="319" font-size="10" fill="#475569">• d² is smooth &amp; differentiable at d = 0</text>
+  <text x="632" y="334" font-size="10" fill="#475569">• |d| has a sharp kink (no unique slope at 0)</text>
+</svg>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 325" width="940" height="325">
+  <title>Probability vs Impact Expected Value Intuition</title>
+  <style>
+    svg { fill: #0F172A; }
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 12.6px; fill: #64748B; }
+  </style>
+  <rect width="940" height="325" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="34" y="38" class="title">Why Probability Alone Misleads: Expected Value = Probability × Impact</text>
+  <text x="34" y="58" class="subtitle">L-12 (01:54:47–01:56:35) — A low-probability event with huge severity dominates expected risk (Shraddha vs. Khali intuition)</text>
+
+  <rect x="34" y="78" width="420" height="220" rx="10" fill="#F8FAFC" stroke="#2563EB" stroke-width="1.4"/>
+  <text x="244" y="103" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2563EB">Outcome A: High Probability, Low Impact</text>
+  <text x="244" y="120" text-anchor="middle" font-size="10.8" fill="#64748B">(L-12 analogy: Shraddha — 9 of 10 turns)</text>
+
+  <!-- Probability bar -->
+  <text x="58" y="152" font-size="11.2" font-weight="700" fill="#0F172A">Probability P(A)</text>
+  <text x="430" y="152" text-anchor="end" font-size="11.2" font-weight="700" fill="#2563EB">9 / 10 = 90%</text>
+  <rect x="58" y="160" width="372" height="20" rx="5" fill="#E2E8F0"/>
+  <rect x="58" y="160" width="334.8" height="20" rx="5" fill="#2563EB"/>
+
+  <!-- Impact badge -->
+  <rect x="58" y="196" width="372" height="40" rx="7" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.1"/>
+  <text x="244" y="213" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16A34A">Weight / Impact:  mₙ  (low damage, face intact)</text>
+  <text x="244" y="229" text-anchor="middle" font-size="10" fill="#475569">Contribution = (9/10) × mₙ   ·   Real-world analog: minor UI glitch</text>
+
+  <text x="244" y="274" text-anchor="middle" font-size="10.8" font-weight="600" fill="#475569">If you ONLY look at probability → you expect Outcome A.</text>
+
+  <rect x="486" y="78" width="420" height="220" rx="10" fill="#F8FAFC" stroke="#DC2626" stroke-width="1.4"/>
+  <text x="696" y="103" text-anchor="middle" font-size="13.5" font-weight="700" fill="#DC2626">Outcome B: Low Probability, High Impact</text>
+  <text x="696" y="120" text-anchor="middle" font-size="10.8" fill="#64748B">(L-12 analogy: Khali — 1 of 10 turns)</text>
+
+  <!-- Probability bar -->
+  <text x="510" y="152" font-size="11.2" font-weight="700" fill="#0F172A">Probability P(B)</text>
+  <text x="882" y="152" text-anchor="end" font-size="11.2" font-weight="700" fill="#DC2626">1 / 10 = 10%</text>
+  <rect x="510" y="160" width="372" height="20" rx="5" fill="#E2E8F0"/>
+  <rect x="510" y="160" width="37.2" height="20" rx="5" fill="#DC2626"/>
+
+  <!-- Impact badge -->
+  <rect x="510" y="196" width="372" height="40" rx="7" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.1"/>
+  <text x="696" y="213" text-anchor="middle" font-size="11.5" font-weight="700" fill="#DC2626">Weight / Impact:  m  (severe damage!)</text>
+  <text x="696" y="229" text-anchor="middle" font-size="10" fill="#475569">Contribution = (1/10) × m   ·   Real-world analog: data breach / crash</text>
+
+  <text x="696" y="274" text-anchor="middle" font-size="10.8" font-weight="600" fill="#DC2626">If m is huge (e.g., 100× worse) → Outcome B dominates E[X]!</text>
+</svg>
