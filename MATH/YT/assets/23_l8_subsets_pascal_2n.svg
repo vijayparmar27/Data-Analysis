@@ -2,7 +2,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 390" width="940" height="390">
   <title>Sum of Combinations Equals 2 to the n and Pascals Triangle</title>
   <style>
-    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0F172A; }
+    svg { fill: #0F172A; }
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .title { font-size: 20px; font-weight: 700; }
     .subtitle { font-size: 12.6px; fill: #64748B; }
   </style>
