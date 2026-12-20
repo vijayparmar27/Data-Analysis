@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 382" width="940" height="382">
+  <title>52-Card Deck Grid Proving Independence of King and Heart</title>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0F172A; }
+    .title { font-size: 20px; font-weight: 700; }
+    .subtitle { font-size: 12.6px; fill: #64748B; }
+  </style>
+  <rect width="940" height="382" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <text x="34" y="38" class="title">Why King &amp; Heart Are Independent: Exact 4 × 13 Deck Grid</text>
+  <text x="34" y="58" class="subtitle">L-5 Proof (00:39:20–00:42:00) — Equal proportions inside the row/column mean knowing suit or rank gives zero extra info</text>
+
+  <rect x="34" y="76" width="872" height="206" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="153.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">A</text>
+  <text x="209.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">2</text>
+  <text x="265.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">3</text>
+  <text x="321.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">4</text>
+  <text x="377.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">5</text>
+  <text x="433.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">6</text>
+  <text x="489.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">7</text>
+  <text x="545.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">8</text>
+  <text x="601.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">9</text>
+  <text x="657.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">10</text>
+  <text x="713.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">J</text>
+  <text x="769.0" y="98" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">Q</text>
+  <text x="825.0" y="98" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563EB">K</text>
+  <text x="114" y="128" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">♠ Spades</text>
+  <rect x="128" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="153.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">A♠</text>
+  <rect x="184" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="209.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">2♠</text>
+  <rect x="240" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="265.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">3♠</text>
+  <rect x="296" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="321.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">4♠</text>
+  <rect x="352" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="377.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">5♠</text>
+  <rect x="408" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="433.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">6♠</text>
+  <rect x="464" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="489.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">7♠</text>
+  <rect x="520" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="545.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">8♠</text>
+  <rect x="576" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="601.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">9♠</text>
+  <rect x="632" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="657.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">10♠</text>
+  <rect x="688" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="713.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">J♠</text>
+  <rect x="744" y="108" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="769.0" y="128" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">Q♠</text>
+  <rect x="800" y="108" width="50" height="32" rx="5" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+  <text x="825.0" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">K♠</text>
+  <text x="114" y="166" text-anchor="end" font-size="12" font-weight="700" fill="#0D9488">♥ Hearts</text>
+  <rect x="128" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="153.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">A♥</text>
+  <rect x="184" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="209.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">2♥</text>
+  <rect x="240" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="265.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">3♥</text>
+  <rect x="296" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="321.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">4♥</text>
+  <rect x="352" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="377.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">5♥</text>
+  <rect x="408" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="433.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">6♥</text>
+  <rect x="464" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="489.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">7♥</text>
+  <rect x="520" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="545.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">8♥</text>
+  <rect x="576" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="601.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">9♥</text>
+  <rect x="632" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="657.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">10♥</text>
+  <rect x="688" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="713.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">J♥</text>
+  <rect x="744" y="146" width="50" height="32" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+  <text x="769.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">Q♥</text>
+  <rect x="800" y="146" width="50" height="32" rx="5" fill="#7C3AED" stroke="#5B21B6" stroke-width="2.2"/>
+  <text x="825.0" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">K♥</text>
+  <text x="114" y="204" text-anchor="end" font-size="12" font-weight="600" fill="#DC2626">♦ Diamonds</text>
+  <rect x="128" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="153.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">A♦</text>
+  <rect x="184" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="209.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">2♦</text>
+  <rect x="240" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="265.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">3♦</text>
+  <rect x="296" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="321.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">4♦</text>
+  <rect x="352" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="377.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">5♦</text>
+  <rect x="408" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="433.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">6♦</text>
+  <rect x="464" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="489.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">7♦</text>
+  <rect x="520" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="545.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">8♦</text>
+  <rect x="576" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="601.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">9♦</text>
+  <rect x="632" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="657.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">10♦</text>
+  <rect x="688" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="713.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">J♦</text>
+  <rect x="744" y="184" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="769.0" y="204" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">Q♦</text>
+  <rect x="800" y="184" width="50" height="32" rx="5" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+  <text x="825.0" y="204" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">K♦</text>
+  <text x="114" y="242" text-anchor="end" font-size="12" font-weight="600" fill="#0F172A">♣ Clubs</text>
+  <rect x="128" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="153.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">A♣</text>
+  <rect x="184" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="209.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">2♣</text>
+  <rect x="240" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="265.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">3♣</text>
+  <rect x="296" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="321.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">4♣</text>
+  <rect x="352" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="377.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">5♣</text>
+  <rect x="408" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="433.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">6♣</text>
+  <rect x="464" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="489.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">7♣</text>
+  <rect x="520" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="545.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">8♣</text>
+  <rect x="576" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="601.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">9♣</text>
+  <rect x="632" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="657.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">10♣</text>
+  <rect x="688" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="713.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">J♣</text>
+  <rect x="744" y="222" width="50" height="32" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="769.0" y="242" text-anchor="middle" font-size="11" font-weight="500" fill="#64748B">Q♣</text>
+  <rect x="800" y="222" width="50" height="32" rx="5" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+  <text x="825.0" y="242" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">K♣</text>
+  <rect x="125" y="143" width="728" height="38" rx="7" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="5,3"/>
+  <rect x="797" y="105" width="56" height="152" rx="7" fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="5,3"/>
+
+  <!-- Card 1: P(King | Heart) = P(King) -->
+  <rect x="34" y="294" width="424" height="70" rx="9" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.3"/>
+  <text x="52" y="316" font-size="12.5" font-weight="700" fill="#2563EB">Condition on Heart Row (B)  →  Same King Share!</text>
+  <text x="52" y="336" font-size="11.8" font-weight="600" fill="#0F172A">P(King | Heart) = 1 / 13 = 7.69%</text>
+  <text x="52" y="353" font-size="11.2" fill="#475569">P(King overall) = 4 / 52 = 1 / 13 = 7.69%   ✓ Equal</text>
+
+  <!-- Card 2: P(Heart | King) = P(Heart) -->
+  <rect x="482" y="294" width="424" height="70" rx="9" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.3"/>
+  <text x="500" y="316" font-size="12.5" font-weight="700" fill="#0D9488">Condition on King Column (A)  →  Same Heart Share!</text>
+  <text x="500" y="336" font-size="11.8" font-weight="600" fill="#0F172A">P(Heart | King) = 1 / 4 = 25.0%</text>
+  <text x="500" y="353" font-size="11.2" fill="#475569">P(Heart overall) = 13 / 52 = 1 / 4 = 25.0%   ✓ Equal</text>
+</svg>
