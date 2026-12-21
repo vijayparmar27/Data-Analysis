@@ -8,19 +8,45 @@
 
 ## Contents
 
-1. [Motivating Example: Rolling 5 Dice for Exactly One `2`](#1-motivating-example-rolling-5-dice-for-exactly-one-2)
-2. [Why Multiply by $\binom{5}{1}$? All Five Arrangements](#2-why-multiply-by-binom51-all-five-arrangements)
-3. [Generalized Binomial Distribution Formula](#3-generalized-binomial-distribution-formula)
-4. [Full Distribution Table for `Bin(5, 1/6)`](#4-full-distribution-table-for-bin5-16)
-5. [Core Assumptions & Bernoulli Special Case (`n = 1`)](#5-core-assumptions--bernoulli-special-case-n--1)
-6. [Bonus Properties & AI/ML Connections](#6-bonus-properties--aiml-connections)
-7. [Video Slips & ASR Clarifications](#7-video-slips--asr-clarifications)
-8. [How to Pronounce the Math](#8-how-to-pronounce-the-math)
-9. [Quick Self-Check](#9-quick-self-check)
+1. [Key Definitions & Core Explanations](#1-key-definitions--core-explanations)
+2. [Motivating Example: Rolling 5 Dice for Exactly One `2`](#2-motivating-example-rolling-5-dice-for-exactly-one-2)
+3. [Why Multiply by $\binom{5}{1}$? All Five Arrangements](#3-why-multiply-by-binom51-all-five-arrangements)
+4. [Generalized Binomial Distribution Formula](#4-generalized-binomial-distribution-formula)
+5. [Full Distribution Table for `Bin(5, 1/6)`](#5-full-distribution-table-for-bin5-16)
+6. [Core Assumptions & Bernoulli Special Case (`n = 1`)](#6-core-assumptions--bernoulli-special-case-n--1)
+7. [Bonus Properties & AI/ML Connections](#7-bonus-properties--aiml-connections)
+8. [Video Slips & ASR Clarifications](#8-video-slips--asr-clarifications)
+9. [How to Pronounce the Math](#9-how-to-pronounce-the-math)
+10. [Quick Self-Check](#10-quick-self-check)
 
 ---
 
-## 1. Motivating Example: Rolling 5 Dice for Exactly One `2`
+## 1. Key Definitions & Core Explanations
+
+- **Probability Distribution**: A mathematical rule assigning probabilities to every possible outcome of a random variable.
+  - *Intuition:* The complete blueprint showing *"which values happen often, and which are rare."*
+- **Bernoulli Trial**: A single random experiment with **exactly two** possible outcomes: Success (`1`, prob $p$) or Failure (`0`, prob $1 - p$).
+  - *Intuition:* One yes/no flip — coin toss, click/no-click, pass/fail, spam/not-spam.
+- **Bernoulli Distribution**: $\operatorname{Bernoulli}(p)$: special case of Binomial with **$n = 1$** trial ($P(X=1)=p,\; P(X=0)=1-p$).
+  - *Intuition:* Models a single binary prediction (e.g., logistic regression output $\hat{p}$).
+- **Binomial Distribution**: $\operatorname{Bin}(n, p)$: distribution of the **total number of successes** across $n$ independent Bernoulli($p$) trials.
+  - *Intuition:* Answers: *"Out of `n` tries, what's the chance of getting **exactly `r` successes**?"*
+- **Parameters ($n, p$) vs. Variable ($r$)**: $n$ (fixed trial count) and $p$ (fixed success prob.) define *which* Binomial curve you have; $r$ is the specific count you query.
+  - *Intuition:* Like a recipe: $(n, p)$ are the settings, $r \in \{0, \dots, n\}$ is the outcome you plug in.
+- **Binomial Coefficient $\binom{n}{r}$**: $\frac{n!}{r!(n - r)!}$ — counts ways to arrange $r$ successes and $n - r$ failures across $n$ slots.
+  - *Intuition:* Prevents forgetting orderings! Without it, you only get the chance of *one* specific sequence.
+- **i.i.d.**: *Independent and identically distributed* — each trial doesn't affect others, and all share the exact same $p$.
+  - *Intuition:* Required for $\operatorname{Bin}(n, p)$; drawing cards *without* replacement breaks i.i.d. (use **Hypergeometric**!).
+- **Binomial Mode**: Most likely count(s): $\lfloor (n + 1)p \rfloor$ (if $(n+1)p$ is an integer, *both* it and one below it tie!).
+  - *Intuition:* Explains our 5-dice tie! $(5+1)(1/6) = 1.0$ (exact integer) $\implies$ **`r = 0` and `r = 1` tie at `40.19%`!**
+- **Binary Cross-Entropy (Log-Loss)**: $-\bigl[y\log \hat{p} + (1 - y)\log(1 - \hat{p})\bigr]$ — negative log of the Bernoulli likelihood.
+  - *Intuition:* The exact loss function optimized by Logistic Regression and binary neural classifiers!
+
+> **Why "Binomial"?** *"Bi"* = **two** (only two outcomes per trial: Success or Failure), and *"nomial"* = term — the probabilities $P(X = 0), \dots, P(X = n)$ are literally the terms of the algebraic **Binomial expansion** $(p + (1 - p))^n = \sum_{r=0}^n \binom{n}{r} p^r (1 - p)^{n-r} = 1^n = 1$! That's also why the probabilities *automatically* sum to `1`!
+
+---
+
+## 2. Motivating Example: Rolling 5 Dice for Exactly One `2`
 
 Suppose you roll **5 fair dice** (equivalently, roll one fair die **5 independent times**) and ask:
 
@@ -28,10 +54,13 @@ Suppose you roll **5 fair dice** (equivalently, roll one fair die **5 independen
 
 Define the two complementary outcomes on any single die:
 - **Success (`True` — rolling a `2`):**
+
   $$
   p = P(\text{roll } 2) = \frac{1}{6}
   $$
+
 - **Failure (`False` — rolling `{1, 3, 4, 5, 6}`):**
+
   $$
   1 - p = P(\text{not } 2) = \frac{5}{6}
   $$
@@ -44,7 +73,7 @@ $$
 
 ---
 
-## 2. Why Multiply by $\binom{5}{1}$? All Five Arrangements
+## 3. Why Multiply by $\binom{5}{1}$? All Five Arrangements
 
 Rolling `2` **only** on Die 1 is not the only way to get one `2`. The single `2` can land on **Die 1, Die 2, Die 3, Die 4, or Die 5** (`02:30:44–02:32:42`). Every arrangement multiplies **one** $p$ and **four** $(1 - p)$ factors, so all 5 cases have the exact same probability $\frac{625}{7{,}776}$.
 
@@ -58,7 +87,7 @@ $$
 
 ---
 
-## 3. Generalized Binomial Distribution Formula
+## 4. Generalized Binomial Distribution Formula
 
 For **$n$ independent trials**, where each trial succeeds with probability $p$ (and fails with probability $1 - p$), let $X$ be the count of successes. The probability of getting **exactly $r$ successes** is (`02:33:10–02:34:00`):
 
@@ -77,7 +106,7 @@ $$
 
 ---
 
-## 4. Full Distribution Table for `Bin(5, 1/6)`
+## 5. Full Distribution Table for `Bin(5, 1/6)`
 
 Applying the formula to every possible value of $r \in \{0, 1, 2, 3, 4, 5\}$ for 5 fair dice:
 
@@ -97,9 +126,10 @@ Applying the formula to every possible value of $r \in \{0, 1, 2, 3, 4, 5\}$ for
 
 ---
 
-## 5. Core Assumptions & Bernoulli Special Case (`n = 1`)
+## 6. Core Assumptions & Bernoulli Special Case (`n = 1`)
 
 ### Conditions for a Binomial Experiment (BINS)
+
 A random variable $X$ follows $\operatorname{Bin}(n, p)$ when four conditions hold:
 1. **Binary outcomes:** Each trial results in either **Success (`1` / True)** or **Failure (`0` / False)**.
 2. **Independent trials:** One trial's outcome does not affect any other trial.
@@ -109,6 +139,7 @@ A random variable $X$ follows $\operatorname{Bin}(n, p)$ when four conditions ho
 And as the video emphasizes (`02:34:00–02:34:14`), the Binomial distribution is strictly **discrete** — $X$ only takes integer counts $0, 1, \dots, n$ (never fractional values like `1.5` twos).
 
 ### Special Case: Bernoulli Distribution (`n = 1`)
+
 When you run only **one trial** ($n = 1$), the Binomial distribution reduces to a **Bernoulli distribution** (`02:34:20–02:34:34`):
 
 $$
@@ -125,7 +156,7 @@ Think of a **Binomial($n, p$)** random variable as simply the **sum of $n$ indep
 
 ---
 
-## 6. Bonus Properties & AI/ML Connections
+## 7. Bonus Properties & AI/ML Connections
 
 *(Extensions beyond the short `5:57` video, linking directly to L-12/L-13.)*
 
@@ -144,7 +175,7 @@ Think of a **Binomial($n, p$)** random variable as simply the **sum of $n$ indep
 
 ---
 
-## 7. Video Slips & ASR Clarifications
+## 8. Video Slips & ASR Clarifications
 
 A few quick catches from reviewing the verbatim Hindi transcript so your notes stay exact:
 - **`02:29:10`, `02:29:26`, `02:30:44`:** Speaker briefly says `"1/2"` as a slip of the tongue when referring to *"one roll showing face 2"*, immediately correcting to probability **$1/6$**.
@@ -154,7 +185,7 @@ A few quick catches from reviewing the verbatim Hindi transcript so your notes s
 
 ---
 
-## 8. How to Pronounce the Math
+## 9. How to Pronounce the Math
 
 ### A. Symbol-by-Symbol Pronunciation Guide
 
@@ -180,13 +211,14 @@ A few quick catches from reviewing the verbatim Hindi transcript so your notes s
 | $E[X] = np,\quad \operatorname{Var}(X) = np(1 - p)$ | *"The expected value of X equals n p, and the variance of X equals n p times one minus p."* |
 
 ### C. Quick Watchlist
+
 - **Binomial vs. Bernoulli:** **Bernoulli** = **1** coin flip (`0` or `1`); **Binomial** = **`n`** independent coin flips (count `0` to `n`).
 - **`"n choose r"` vs. division:** Never say *"n over r"* for $\binom{n}{r}$ — that sounds like the fraction $\frac{n}{r}$! Always say **"n choose r"**.
 - **Don't drop $\binom{n}{r}$:** $p^r(1-p)^{n-r}$ gives the probability of **one specific sequence**; multiplying by $\binom{n}{r}$ accounts for **all possible orderings**.
 
 ---
 
-## 9. Quick Self-Check
+## 10. Quick Self-Check
 
 1. **You toss a fair coin `n = 4` times (`p = 0.5`). What is the probability of getting _exactly_ `2` heads?**
    *Answer:* $P(X = 2) = \binom{4}{2}(0.5)^2(0.5)^2 = 6 \times \frac{1}{16} = \frac{3}{8} = \mathbf{0.375}$ ($37.5\%$).

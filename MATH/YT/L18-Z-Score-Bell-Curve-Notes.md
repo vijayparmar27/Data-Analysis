@@ -8,18 +8,49 @@
 
 ## Contents
 
-1. [The `68–95–99.7%` Empirical Rule (Normal Bell Curve)](#1-the-6895997-empirical-rule-normal-bell-curve)
-2. [Worked Two-Part Problem (`μ = 35, σ = 5`)](#2-worked-two-part-problem--35--5)
-3. [Z-Score (Standard Score) & Standardization](#3-z-score-standard-score--standardization)
-4. [Confidence Intervals & Key Statistical Nuances](#4-confidence-intervals--key-statistical-nuances)
-5. [AI/ML & Data Science Connections](#5-aiml--data-science-connections)
-6. [Video Slips & ASR Clarifications](#6-video-slips--asr-clarifications)
-7. [How to Pronounce the Math](#7-how-to-pronounce-the-math)
-8. [Quick Self-Check](#8-quick-self-check)
+1. [Key Definitions & Core Explanations](#1-key-definitions--core-explanations)
+2. [The `68–95–99.7%` Empirical Rule (Normal Bell Curve)](#2-the-6895997-empirical-rule-normal-bell-curve)
+3. [Worked Two-Part Problem ($\mu = 35, \sigma = 5$)](#3-worked-two-part-problem-mu--35-sigma--5)
+4. [Z-Score (Standard Score) & Standardization](#4-z-score-standard-score--standardization)
+5. [Confidence Intervals & Key Statistical Nuances](#5-confidence-intervals--key-statistical-nuances)
+6. [AI/ML & Data Science Connections](#6-aiml--data-science-connections)
+7. [Video Slips & ASR Clarifications](#7-video-slips--asr-clarifications)
+8. [How to Pronounce the Math](#8-how-to-pronounce-the-math)
+9. [Quick Self-Check](#9-quick-self-check)
 
 ---
 
-## 1. The `68–95–99.7%` Empirical Rule (Normal Bell Curve)
+## 1. Key Definitions & Core Explanations
+
+- **Normal (Gaussian) Distribution**: Continuous symmetric bell-shaped PDF defined completely by mean $\mu$ and variance $\sigma^2$: $X \sim N(\mu, \sigma^2)$.
+  - *Intuition:* Mean sets the *center*; SD sets the *width* (small $\sigma$ = tall skinny bell; large $\sigma$ = wide flat bell).
+- **Empirical Rule (`68–95–99.7%`)**: Approx. probability within $\pm 1\sigma, \pm 2\sigma, \pm 3\sigma$ of $\mu$ for any Normal distribution.
+  - *Intuition:* Fast mental-math shortcut — no Z-table or calculator needed for integer multiples of $\sigma$!
+- **Z-Score (Standard Score)**: $z = \frac{x - \mu}{\sigma}$ — signed distance of $x$ from $\mu$ measured in units of $\sigma$.
+  - *Intuition:* Answers *"how unusual is this value?"* — `+2.5` means `2.5` SDs *above* average; `−1.0` means `1` SD *below*.
+- **Standard Normal Distribution**: $Z \sim N(0, 1)$ — the unique Normal curve with mean `0` and standard deviation `1`.
+  - *Intuition:* Universal reference curve; **every** Z-table and `norm.cdf(z)` maps to this single curve!
+- **Standardization vs. Min-Max Normalization**: *Standardization*: $(x - \mu)/\sigma$ (mean `0`, SD `1`, unbounded). *Min-Max*: $(x - x_{\min})/(x_{\max} - x_{\min})$ (`[0, 1]`).
+  - *Intuition:* Use **standardization** when data is roughly Normal or has outliers; **Min-Max** when strict `[0, 1]` bounds are needed.
+- **Standard Normal CDF ($\Phi(z)$)**: $\Phi(z) = P(Z \le z) = \int_{-\infty}^{z} \frac{1}{\sqrt{2\pi}} e^{-t^2/2}\,dt$.
+  - *Intuition:* Gives exact area to the **left** of any Z-score `z` (e.g., $\Phi(0) = 0.5$, $\Phi(1.96) \approx 0.975$).
+
+| **One-Tailed vs. Two-Tailed Area** | One tail = $P(Z > z)$ (one side only); two tails = $P(\lvert Z \rvert > z)$ (both outer edges combined). | Why `P(Z > 2) ≈ 2.5%` (half of `5%`), whereas `|Z| > 2` covers `5%` across *both* ends! |
+
+- **Critical Value ($z^*$)**: Boundary Z-score capturing a desired confidence level (e.g., `1.96` for `95%`, `2.576` for `99%`).
+  - *Intuition:* Exact multiplier replacing the rough `"±2σ"` rule in formal hypothesis tests and CIs.
+- **Standard Error ($\text{SE}$)**: $\sigma / \sqrt{n}$ — standard deviation of the **sample mean $\bar{x}$** across repeated samples of size $n$.
+  - *Intuition:* Shrinks as $\sqrt{n}$ grows — `4×` more data cuts estimation uncertainty in **half**!
+- **Probability Interval vs. Confidence Interval**: $\mu \pm z\sigma$ predicts a *single observation*; $\bar{x} \pm z^*\frac{\sigma}{\sqrt{n}}$ estimates the *unknown population mean $\mu$*.
+  - *Intuition:* Individual observations stay noisy forever; the *mean* pinpoints tighter with larger $n$.
+- **3-Sigma Outlier Rule**: Flag observations where $\lvert z \rvert > 3$ as extreme anomalies (only `0.27%` chance under a Normal model).
+  - *Intuition:* Quick automated check — though avoid it on heavily skewed data (use IQR / `MAD_median` instead!).
+
+> **Why Z-Scores Let You Compare Apples and Oranges:** Scoring `85` in Math (`μ = 75, σ = 5` $\implies z = \mathbf{+2.0}$) is actually **more impressive** than scoring `90` in English (`μ = 85, σ = 10` $\implies z = \mathbf{+0.5}$)! Z-scores remove arbitrary grading scales and compare *relative standing*.
+
+---
+
+## 2. The `68–95–99.7%` Empirical Rule (Normal Bell Curve)
 
 For any **Normal (Gaussian) distribution** $X \sim N(\mu, \sigma^2)$ centered at mean $\mu$ with standard deviation $\sigma$, fixed percentages of the total area lie within $\pm 1\sigma$, $\pm 2\sigma$, and $\pm 3\sigma$ (`02:56:50–03:00:54`):
 
@@ -30,6 +61,7 @@ For any **Normal (Gaussian) distribution** $X \sim N(\mu, \sigma^2)$ centered at
 | $\mu \pm 3\sigma$ | **$99.7\%$** | $99.73\%$ | $0.27\%$ | $[4,\; 16]$ runs |
 
 ### Per-Slice Breakdown (Using Symmetry!)
+
 - $[\mu,\; \mu + 1\sigma]$ and $[\mu - 1\sigma,\; \mu]$: **`34.13%` each**
 - $[\mu + 1\sigma,\; \mu + 2\sigma]$ and $[\mu - 2\sigma,\; \mu - 1\sigma]$: **`13.59%` each**
 - $[\mu + 2\sigma,\; \mu + 3\sigma]$ and $[\mu - 3\sigma,\; \mu - 2\sigma]$: **`2.14%` each** *(using rounded rule: $(99.7 - 95)/2 = \mathbf{2.35\%}$)*
@@ -41,19 +73,22 @@ For any **Normal (Gaussian) distribution** $X \sim N(\mu, \sigma^2)$ centered at
 
 ---
 
-## 2. Worked Two-Part Problem ($\mu = 35, \sigma = 5$)
+## 3. Worked Two-Part Problem ($\mu = 35, \sigma = 5$)
 
 Given a Normal distribution with mean $\mu = 35$ and standard deviation $\sigma = 5$ (`03:01:02–03:05:55`):
 
 ### Part 1 — Symmetric Range: $P(25 \le X \le 45)$
+
 - $25 = 35 - 2(5) = \mu - 2\sigma$
 - $45 = 35 + 2(5) = \mu + 2\sigma$
 - Directly apply the $\pm 2\sigma$ empirical rule:
+
   $$
   P(25 \le X \le 45) = P(\mu - 2\sigma \le X \le \mu + 2\sigma) \approx \mathbf{95\%} \;\;(0.95)
   $$
 
 ### Part 2 — Asymmetric Range: $P(25 \le X \le 50)$
+
 - $25 = 35 - 2(5) = \mu - 2\sigma$
 - $50 = 35 + 3(5) = \mu + 3\sigma$
 
@@ -74,7 +109,7 @@ $$
 
 ---
 
-## 3. Z-Score (Standard Score) & Standardization
+## 4. Z-Score (Standard Score) & Standardization
 
 Look at the multipliers $1, 2, 3$ in $\mu + 1\sigma$, $\mu + 2\sigma$, $\mu + 3\sigma$ (`03:05:55–03:07:39`). That multiplier **is the Z-score** — *"how many standard deviations away from the mean is $x$?"*
 
@@ -93,18 +128,18 @@ $$
 
 ---
 
-## 4. Confidence Intervals & Key Statistical Nuances
+## 5. Confidence Intervals & Key Statistical Nuances
 
 At `03:07:39–03:08:23`, the video notes that larger $\lvert z \rvert$ gives a wider range and higher probability (*"confidence"*). Keep two closely related formulas distinct:
 
 | Concept | Formula | Meaning | Common Critical Value |
 | :--- | :---: | :--- | :---: |
 | **Normal Probability Interval** (single observation $X$) | $\mu \pm z\,\sigma$ | Where a random draw $X$ is likely to fall | `±1.96σ` for exact `95%` (`≈ ±2σ`) |
-| **Confidence Interval for Mean $\mu$** (inference from sample) | $\bar{x} \pm z^* \dfrac{\sigma}{\sqrt{n}}$ | Uncertainty around the estimated population mean $\mu$ | `z* = 1.96` (`95%` CI), `z* = 2.576` (`99%` CI) |
+| **Confidence Interval for Mean $\mu$** (inference from sample) | $\bar{x} \pm z^* \frac{\sigma}{\sqrt{n}}$ | Uncertainty around the estimated population mean $\mu$ | `z* = 1.96` (`95%` CI), `z* = 2.576` (`99%` CI) |
 
 ---
 
-## 5. AI/ML & Data Science Connections
+## 6. AI/ML & Data Science Connections
 
 - **Feature Scaling (`StandardScaler`):** `scikit-learn`'s `StandardScaler()` transforms every numeric feature column using the exact Z-score formula $(x - \bar{x}) / s$ — essential for gradient descent, SVM, k-NN, PCA, and logistic regression.
 - **Outlier Detection:** Points with **$\lvert z \rvert > 3$** lie in the extreme `0.27%` tails of a Normal distribution and are commonly flagged as statistical outliers.
@@ -113,7 +148,7 @@ At `03:07:39–03:08:23`, the video notes that larger $\lvert z \rvert$ gives a 
 
 ---
 
-## 6. Video Slips & ASR Clarifications
+## 7. Video Slips & ASR Clarifications
 
 - **`03:00:19` & `03:00:34` (Slip / ASR):** `"14 से 16"` and `"46"` both mean **`4` to `16` runs** ($10 - 6 = 4$, $10 + 6 = 16$).
 - **`03:01:18`:** Speaker briefly writes `40` and immediately corrects to **`45`** at `03:01:35` ($35 + 2 \times 5 = 45$).
@@ -123,37 +158,38 @@ At `03:07:39–03:08:23`, the video notes that larger $\lvert z \rvert$ gives a 
 
 ---
 
-## 7. How to Pronounce the Math
+## 8. How to Pronounce the Math
 
 ### A. Symbol-by-Symbol Pronunciation Guide
 
 | Symbol / Term | Name | How to Say It | Example |
 | :--- | :--- | :--- | :--- |
-| $z = \dfrac{x - \mu}{\sigma}$ | Z-score | *"z equals x minus mu, over sigma"* | `z = +3` (three SDs above mean) |
+| $z = \frac{x - \mu}{\sigma}$ | Z-score | *"z equals x minus mu, over sigma"* | `z = +3` (three SDs above mean) |
 | $\mu \pm 2\sigma$ | Plus-or-minus interval | *"mu plus or minus two sigma"* | `[μ - 2σ, μ + 2σ]` |
 | $Z \sim N(0, 1)$ | Standard Normal | *"capital Z follows a standard normal distribution with mean zero and variance one"* | Standardized scale |
 | $\Phi(z)$ | Standard Normal CDF | *"capital phi of z"* (`/faɪ/`) | $\Phi(3) - \Phi(-2)$ |
 | $z^*$ | Critical Z-value | *"z star"* | $z^* = 1.96$ for `95%` CI |
 | $\lvert z \rvert > 3$ | Absolute Z threshold | *"the absolute value of z is greater than three"* | Outlier rule |
-| $\dfrac{\sigma}{\sqrt{n}}$ | Standard error | *"sigma over the square root of n"* | Used in mean CIs |
+| $\frac{\sigma}{\sqrt{n}}$ | Standard error | *"sigma over the square root of n"* | Used in mean CIs |
 | `68–95–99.7` | Empirical rule | *"sixty-eight, ninety-five, ninety-nine point seven rule"* | 1, 2, 3 sigma bands |
 
 ### B. Full Equations Read Aloud
 
 | Equation | Spoken English |
 | :--- | :--- |
-| $z = \dfrac{x - \mu}{\sigma}$ | *"z equals x minus mu, divided by sigma."* |
-| $P(\mu - 2\sigma \le X \le \mu + 3\sigma) = 95\% + \dfrac{99.7\% - 95\%}{2} = 97.35\%$ | *"The probability that X lies between mu minus two sigma and mu plus three sigma equals ninety-five percent plus half of ninety-nine point seven minus ninety-five percent, which equals ninety-seven point three five percent."* |
-| $\bar{x} \pm z^* \dfrac{\sigma}{\sqrt{n}}$ | *"x bar plus or minus z star times sigma over the square root of n."* |
+| $z = \frac{x - \mu}{\sigma}$ | *"z equals x minus mu, divided by sigma."* |
+| $P(\mu - 2\sigma \le X \le \mu + 3\sigma) = 95\% + \frac{99.7\% - 95\%}{2} = 97.35\%$ | *"The probability that X lies between mu minus two sigma and mu plus three sigma equals ninety-five percent plus half of ninety-nine point seven minus ninety-five percent, which equals ninety-seven point three five percent."* |
+| $\bar{x} \pm z^* \frac{\sigma}{\sqrt{n}}$ | *"x bar plus or minus z star times sigma over the square root of n."* |
 
 ### C. Quick Watchlist
+
 - **Z-score is *signed*, not always positive:** Below-mean values have **negative** Z-scores (e.g., $x = 25$ when $\mu = 35$ gives $z = -2$, *not* `+2`).
 - **`N(μ, σ²)` second parameter:** In math notation, the second slot is usually **variance $\sigma^2$** (e.g., $N(35, 5^2) = N(35, 25)$), whereas in Python `scipy.stats.norm(loc=35, scale=5)`, `scale` is **standard deviation $\sigma$**!
 - **Exact `95%` Z-value:** The empirical rule rounds `95%` to `±2σ`, while the exact `95%` critical value is **`±1.96σ`**.
 
 ---
 
-## 8. Quick Self-Check
+## 9. Quick Self-Check
 
 1. **IQ scores follow $N(\mu = 100, \sigma = 15)$. What is the Z-score for `x = 130`, and what range covers `68%` of people?**
    *Answer:* $z = (130 - 100)/15 = \mathbf{+2}$; the `68%` range is $[100 - 15,\; 100 + 15] = \mathbf{[85,\; 115]}$.

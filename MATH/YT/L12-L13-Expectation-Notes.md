@@ -13,17 +13,45 @@
 
 ## Contents
 
-1. [L-12: What Is Expectation? (Probability-Weighted Average)](#1-l-12-what-is-expectation-probability-weighted-average)
-2. [L-12: Worked Example — Dice Gambling Game (+₹100 / −₹10)](#2-l-12-worked-example--dice-gambling-game-100--10)
-3. [L-12: Large-Sample Link to Population Mean ($\mu$)](#3-l-12-large-sample-link-to-population-mean-mu)
-4. [L-13: Properties of Expectation (Scaling & Linearity)](#4-l-13-properties-of-expectation-scaling--linearity)
-5. [AI & Data Science Connections](#5-ai--data-science-connections)
-6. [How to Pronounce the Math](#6-how-to-pronounce-the-math)
-7. [Quick Self-Check](#7-quick-self-check)
+1. [Key Definitions & Core Explanations](#1-key-definitions--core-explanations)
+2. [L-12: What Is Expectation? (Probability-Weighted Average)](#2-l-12-what-is-expectation-probability-weighted-average)
+3. [L-12: Worked Example — Dice Gambling Game (+₹100 / −₹10)](#3-l-12-worked-example--dice-gambling-game-100--10)
+4. [L-12: Large-Sample Link to Population Mean ($\mu$)](#4-l-12-large-sample-link-to-population-mean-mu)
+5. [L-13: Properties of Expectation (Scaling & Linearity)](#5-l-13-properties-of-expectation-scaling--linearity)
+6. [AI & Data Science Connections](#6-ai--data-science-connections)
+7. [How to Pronounce the Math](#7-how-to-pronounce-the-math)
+8. [Quick Self-Check](#8-quick-self-check)
 
 ---
 
-## 1. L-12: What Is Expectation? (Probability-Weighted Average)
+## 1. Key Definitions & Core Explanations
+
+- **Expectation / Expected Value ($E[X]$)**: Probability-weighted average of every possible value of $X$: $\sum_i x_i P(X = x_i)$ (discrete) or $\int x f(x)\,dx$ (continuous).
+  - *Intuition:* The **long-run average payoff** if you repeated the random game infinitely many times.
+- **Weighted Average Link**: Special case of weighted mean $\bar{x}_w$ where weights are probabilities $w_i = P(X = x_i)$ summing to `1`.
+  - *Intuition:* Because $\sum P(X = x_i) = 1$, there's no need to divide by $\sum w_i$!
+- **Payoff vs. Probability**: Probability measures *how often* an event happens; payoff $x_i$ measures *how big* the reward or cost is.
+  - *Intuition:* A rare catastrophic loss (`1% × −₹10,000 = −₹100`) outweighs a frequent tiny gain (`99% × +₹1 = +₹0.99`)!
+- **Law of Large Numbers (LLN)**: Sample average $\bar{x}_n = \frac{1}{n}\sum_{i=1}^n X_i$ converges to $E[X] = \mu$ as $n \to \infty$.
+  - *Intuition:* Why casinos and insurance companies make predictable profits despite random individual bets.
+- **Constant Expectation ($E[c] = c$)**: A non-random constant $c$ always takes value $c$ with probability `1`, so $E[c] = c \cdot 1 = c$.
+  - *Intuition:* Adding a guaranteed `₹10` entry fee shifts expected payoff by exactly `−₹10`.
+- **Scaling Property ($E[aX]$)**: $E[aX] = a\,E[X]$ for any constant $a \in \mathbb{R}$.
+  - *Intuition:* Converting payoff from USD to INR (`× 80`) simply multiplies expected value by `80`.
+- **Additivity ($E[X + Y]$)**: $E[X + Y] = E[X] + E[Y]$ for **any** two random variables (dependent or independent!).
+  - *Intuition:* Expected sum always equals the sum of expectations — one of the most useful shortcuts in probability.
+- **Linearity of Expectation**: Combined rule: $E[aX + bY + c] = a\,E[X] + b\,E[Y] + c$.
+  - *Intuition:* Lets you pass $E[\,\cdot\,]$ straight through constants and `+`/`−` signs!
+- **Marginal Probability**: $P(X = x_i) = \sum_j P(X = x_i, Y = y_j)$, obtained by summing a joint table across the other variable.
+  - *Intuition:* Collapses a 2D table back down to one variable — why additivity works even when $X, Y$ are dependent!
+- **$k$-th Moment ($E[X^k]$)**: Expected value of $X$ raised to power $k$ ($k=1$ is mean; $k=2$ is used in Variance).
+  - *Intuition:* Building blocks describing a distribution's center ($k=1$), spread ($k=2$), skew ($k=3$), and tails ($k=4$).
+
+> **Why $E[X]$ Can Be a Value You Can _Never_ Get:** In a single coin flip (`1` for Heads, `0` for Tails), $E[X] = 0.5$ — even though you can never flip half a head! Think of $E[X]$ as the **center of mass** of the probability distribution, not a promised single-trial outcome.
+
+---
+
+## 2. L-12: What Is Expectation? (Probability-Weighted Average)
 
 In Hindi, *expectation* means **उम्मीद** (*"what should we expect on average?"*). Mathematically, **expected value** is a **probability-weighted average** of all possible outcomes:
 
@@ -34,6 +62,7 @@ $$
 where $x_i$ is the numeric **value / weight / payoff** of outcome $i$, and $P(X = x_i)$ is its probability.
 
 ### Why Probability Alone Isn't Enough (`01:54:47–01:56:35`)
+
 The lecture illustrates this with a playful **risk analogy** (Shraddha Kapoor vs. The Great Khali, $10$ turns total):
 - **Outcome A (Shraddha):** $9/10$ ($90\%$) chance, low impact ($m_n$ = face intact).
 - **Outcome B (Khali):** $1/10$ ($10\%$) chance, severe impact ($m$ = face broken).
@@ -48,7 +77,7 @@ $$
 
 ---
 
-## 2. L-12: Worked Example — Dice Gambling Game (+₹100 / −₹10)
+## 3. L-12: Worked Example — Dice Gambling Game (+₹100 / −₹10)
 
 Roll a fair 6-sided die (`01:56:40–01:58:35`):
 - If **`3`** appears ($P = 1/6$): **Win `+₹100`**
@@ -70,7 +99,7 @@ $$
 
 ---
 
-## 3. L-12: Large-Sample Link to Population Mean ($\mu$)
+## 4. L-12: Large-Sample Link to Population Mean ($\mu$)
 
 In a body-weight example (`50, 70, 80, 110, 125 kg`) across **`1 lakh` (`100,000`) people** (`01:58:35–01:59:40`):
 - Rare extreme weights ($110, 125\text{ kg}$) occur with very small probabilities, so their weights settle smoothly into the overall average.
@@ -82,9 +111,10 @@ $$
 
 ---
 
-## 4. L-13: Properties of Expectation (Scaling & Linearity)
+## 5. L-13: Properties of Expectation (Scaling & Linearity)
 
 ### Property 1 — Scaling by a Constant (`02:00:34–02:01:48`)
+
 For any constant $a \in \mathbb{R}$:
 
 $$
@@ -100,6 +130,7 @@ $$
 *(Audio/ASR note: at `02:01:45` the transcript briefly says `"e ax = ax"` instead of `a E[X]` — corrected at `02:05:47` as `"a ex"`.)*
 
 ### Property 2 — Additivity (`02:01:56–02:05:35`)
+
 For any two random variables $X$ and $Y$:
 
 $$
@@ -119,6 +150,7 @@ $$
 > **Important Generalization (Interview Bonus!):** $E[X + Y] = E[X] + E[Y]$ **does NOT actually require independence!** Even if $X$ and $Y$ are strongly dependent, summing the joint distribution over $j$ *always* collapses to the marginal $\sum_j P(x_i, y_j) = P(x_i)$ (see the $2 \times 2$ grid in the figure below).
 
 ### General Linearity of Expectation (Combined Rule)
+
 For any constants $a, b, c \in \mathbb{R}$ and any random variables $X, Y$:
 
 $$
@@ -129,7 +161,7 @@ $$
 
 ---
 
-## 5. AI & Data Science Connections
+## 6. AI & Data Science Connections
 
 - **Expectation Unlocks Variance & Covariance (next chapters!):**
   - $\text{Var}(X) = E\bigl[(X - \mu)^2\bigr] = E[X^2] - \bigl(E[X]\bigr)^2$
@@ -139,7 +171,7 @@ $$
 
 ---
 
-## 6. How to Pronounce the Math
+## 7. How to Pronounce the Math
 
 ### A. Symbol-by-Symbol Pronunciation Guide
 
@@ -165,13 +197,14 @@ $$
 | $E[aX + bY + c] = a\,E[X] + b\,E[Y] + c$ | *"The expected value of a X plus b Y plus c equals a times E of X, plus b times E of Y, plus c."* |
 
 ### C. Quick Watchlist
+
 - **Expected value might NEVER happen on one trial!** In the dice game, you can never win `₹8.33` on a single roll (you only ever get `+₹100` or `−₹10`) — $E[X]$ is the **long-run average**.
 - **$E[XY] \neq E[X]\,E[Y]$ in general!** Additivity ($E[X+Y] = E[X]+E[Y]$) *always* holds, whereas **multiplicativity** ($E[XY] = E[X]E[Y]$) holds when $X$ and $Y$ are independent (or uncorrelated).
 - **Parentheses matter:** $E[X^2]$ (*square first, then average*) is different from $(E[X])^2$ (*average first, then square*) — their difference is literally **Variance**!
 
 ---
 
-## 7. Quick Self-Check
+## 8. Quick Self-Check
 
 1. **You flip a fair coin: Heads = `+₹20`, Tails = `−₹10`. What is $E[X]$?**
    *Answer:* $E[X] = 0.5(20) + 0.5(-10) = 10 - 5 = \mathbf{+₹5}$ per toss.

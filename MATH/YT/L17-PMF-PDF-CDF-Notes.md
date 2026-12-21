@@ -8,18 +8,53 @@
 
 ## Contents
 
-1. [PMF — Probability Mass Function (Discrete)](#1-pmf--probability-mass-function-discrete)
-2. [PDF — Probability Density Function (Continuous)](#2-pdf--probability-density-function-continuous)
-3. [CDF — Cumulative Distribution Function (Both)](#3-cdf--cumulative-distribution-function-both)
-4. [Worked 3-Part Example: Hitting a 3-Meter Rod (Uniform Distribution)](#4-worked-3-part-example-hitting-a-3-meter-rod-uniform-distribution)
-5. [PMF vs. PDF vs. CDF Summary & AI/ML Connections](#5-pmf-vs-pdf-vs-cdf-summary--aiml-connections)
-6. [Video Slips & ASR Clarifications](#6-video-slips--asr-clarifications)
-7. [How to Pronounce the Math](#7-how-to-pronounce-the-math)
-8. [Quick Self-Check](#8-quick-self-check)
+1. [Key Definitions & Core Explanations](#1-key-definitions--core-explanations)
+2. [PMF — Probability Mass Function (Discrete)](#2-pmf--probability-mass-function-discrete)
+3. [PDF — Probability Density Function (Continuous)](#3-pdf--probability-density-function-continuous)
+4. [CDF — Cumulative Distribution Function (Both)](#4-cdf--cumulative-distribution-function-both)
+5. [Worked 3-Part Example: Hitting a 3-Meter Rod (Uniform Distribution)](#5-worked-3-part-example-hitting-a-3-meter-rod-uniform-distribution)
+6. [PMF vs. PDF vs. CDF Summary & AI/ML Connections](#6-pmf-vs-pdf-vs-cdf-summary--aiml-connections)
+7. [Video Slips & ASR Clarifications](#7-video-slips--asr-clarifications)
+8. [How to Pronounce the Math](#8-how-to-pronounce-the-math)
+9. [Quick Self-Check](#9-quick-self-check)
 
 ---
 
-## 1. PMF — Probability Mass Function (Discrete)
+## 1. Key Definitions & Core Explanations
+
+- **PMF (Probability Mass Function)**: $p_X(k) = P(X = k)$ for **discrete** $X$; sums to `1` over all integer outcomes.
+  - *Intuition:* *"How much probability **mass** sits directly on point $k$?"* Read straight off the bar height.
+- **PDF (Probability Density Function)**: $f(x) \ge 0$ for **continuous** $X$; total integral $= 1$; $P(a \le X \le b) = \int_a^b f(x)\,dx$.
+  - *Intuition:* *"How **crowded** (dense) are values near $x$?"* Like population density (people per km²): multiply density $\times$ width to get probability!
+- **Density vs. Probability**: Density has units of `1 / unit(x)` and can exceed `1`; probability is unitless and always in `[0, 1]`.
+  - *Intuition:* A flat PDF on `[0, 0.25]` has height `f(x) = 4`, yet its total probability area is `0.25 × 4 = 1.0`.
+- **CDF (Cumulative Distribution Function)**: $F(x) = P(X \le x)$ — total probability accumulated from $-\infty$ up to $x$.
+  - *Intuition:* A *"running total"* percentage — works cleanly for **both** discrete and continuous variables!
+- **Definite Integral ($\int_a^b f(x)\,dx$)**: Signed area bounded by curve $f(x)$ and the x-axis between $a$ and $b$.
+  - *Intuition:* Calculus equivalent of adding up infinitely many ultra-thin probability bars.
+- **Derivative ($F'(x) = f(x)$)**: Slope (rate of change) of the CDF curve at point $x$ (continuous case).
+  - *Intuition:* How fast cumulative probability is piling up right at $x$ — high PDF = steep CDF ramp!
+- **Monotonically Non-Decreasing**: For any $x_1 < x_2$, $F(x_1) \le F(x_2)$ — never drops downward.
+  - *Intuition:* Because you only ever *add* non-negative probabilities as you move right.
+- **Right-Continuous Step Function**: Discrete CDF jumps upward at each integer; filled dot ($\bullet$) marks the included value, open dot ($\circ$) the excluded limit.
+  - *Intuition:* Means $F(3)$ already *includes* $P(X = 3)$ — that's why it's defined as $P(X \le x)$, not $P(X < x)$!
+- **Saturation**: As $x \to +\infty$, $F(x)$ approaches and stays flat at **`1.0` (`100%`)**.
+  - *Intuition:* Once you've passed every possible outcome, you've accounted for `100%` of probability.
+- **Continuous Uniform Distribution $U(a, b)$**: Constant density $f(x) = \frac{1}{b - a}$ across $[a, b]$, zero elsewhere.
+  - *Intuition:* *"Every sub-interval of equal length is equally likely"* — exact model for the 3-meter rod!
+- **Normal (Gaussian) Distribution**: Symmetric bell curve parameterized by mean $\mu$ and SD $\sigma$.
+  - *Intuition:* Ubiquitous in nature and ML (measurement noise, CLT, z-scores).
+- **Quantile / Inverse CDF (`ppf`)**: Given probability $q \in (0, 1)$, returns $x$ such that $F(x) = q$ (*percent-point function*).
+  - *Intuition:* Reverses the question: *"Below what delivery time do `95%` of orders arrive?"*
+
+> **Everyday Analogy (`Mass` vs. `Density`):** Imagine a 3-meter steel rod weighing `1 kg`.
+> - **Mass at a single spot (PDF analogy):** An infinitely thin razor slice weighs **`0 kg`** — you must specify a *length* (say `0.3 m` slice $\to 0.3 \times \frac{1}{3} = 0.1\text{ kg}$).
+> - **Linear density:** `1/3 kg/m` everywhere along the rod.
+> - **Cumulative mass from `0` to `x` (CDF analogy):** `x / 3 kg`, smoothly climbing to **`1 kg`** at `x = 3 m`!
+
+---
+
+## 2. PMF — Probability Mass Function (Discrete)
 
 A **PMF** assigns an exact probability $P(X = k)$ to every possible value of a **discrete random variable** (`02:35:04–02:37:35`):
 
@@ -31,6 +66,7 @@ $$
 - **Reading the graph:** You read the probability of any specific value **directly from the bar height**.
 
 ### Course Example: Football Match Goals
+
 The video lists match counts `{0: 10, 1: 30, 2: 50, 3: 10, 4: 5}` *(these sum to `105` matches — normalized below so total probability equals `1.0000`)*:
 
 | Goals $k$ | Matches (Video Counts) | Normalized PMF $P(X = k)$ | Percentage |
@@ -46,23 +82,27 @@ The video lists match counts `{0: 10, 1: 30, 2: 50, 3: 10, 4: 5}` *(these sum to
 
 ---
 
-## 2. PDF — Probability Density Function (Continuous)
+## 3. PDF — Probability Density Function (Continuous)
 
 A **PDF** $f(x)$ describes a **continuous random variable** — values that can fall anywhere on a real interval, like food delivery times (`30`, `40`, `40.55`, `41.33` min) (`02:37:45–02:43:08`).
 
 ### Core Properties
+
 $$
 f(x) \ge 0, \qquad \int_{-\infty}^{+\infty} f(x)\,dx = 1, \qquad P(a \le X \le b) = \int_{a}^{b} f(x)\,dx
 $$
 
 - **Area = Probability, NOT Height:** $f(x)$ is **probability density** (probability per unit of $x$ — it can even exceed `1`!).
 - **Single point = zero:** For any continuous variable,
+
   $$
   P(X = 40.00) = \int_{40}^{40} f(x)\,dx = 0
   $$
+
   That is why you ask for an **interval** (*"between `50` and `60` minutes"*) instead of an exact instant.
 
 ### Course Example: Zomato / Swiggy Delivery Time
+
 Using an illustrative Normal curve with mean $\mu = 60\text{ min}$ and standard deviation $\sigma = 10\text{ min}$, the **Normal (Gaussian) PDF** is:
 
 $$
@@ -87,7 +127,7 @@ $$
 
 ---
 
-## 3. CDF — Cumulative Distribution Function (Both)
+## 4. CDF — Cumulative Distribution Function (Both)
 
 The **CDF** $F(x)$ gives the probability that $X$ takes a value **less than or equal to $x$** (`02:43:08–02:50:29`):
 
@@ -105,6 +145,7 @@ $$
 - **Inverse relationship (continuous):** $f(x) = \dfrac{d}{dx} F(x)$.
 
 ### Course Example: Drawing `n = 5` Balls (Red Count $X$)
+
 The video pairs the Binomial setup ($p = L/M$, `L` red balls out of `M` total) with an illustrative PMF for $k \in \{0, 1, 2, 3, 4, 5\}$ *(adjusted from `0.21` to `0.20` at `k = 4` so the PMF sums to exactly `1.00` instead of `1.01`)*:
 
 | $k$ (Red Balls) | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ |
@@ -118,7 +159,7 @@ Notice how $P(X \le 3) = P(0) + P(1) + P(2) + P(3) = 0.05 + 0.10 + 0.25 + 0.30 =
 
 ---
 
-## 4. Worked 3-Part Example: Hitting a 3-Meter Rod (Uniform Distribution)
+## 5. Worked 3-Part Example: Hitting a 3-Meter Rod (Uniform Distribution)
 
 A person strikes a **3-meter rod** uniformly at random anywhere along $[0, 3]$ (`02:50:52–02:55:31`). Because position $x$ is **continuous**, the probability **density** is constant:
 
@@ -131,17 +172,22 @@ f(x) =
 $$
 
 1. **Part 1 — Probability of hitting between `0.2 m` and `0.5 m`:**
+
    $$
    P(0.2 \le X \le 0.5) = \text{width} \times \text{height} = (0.5 - 0.2) \times \frac{1}{3} = 0.3 \times \frac{1}{3} = \mathbf{0.1} \;\;(10\%)
    $$
+
 2. **Part 2 — Probability of hitting the entire rod ($X \le 3$):**
+
    $$
    P(X \le 3) = (3 - 0) \times \frac{1}{3} = \mathbf{1} \;\;(100\%)
    $$
+
 3. **Part 3 — CDF $F(x) = P(X \le x)$:**
    - $F(1) = 1 \cdot \frac{1}{3} = \frac{1}{3}$
    - $F(2) = 2 \cdot \frac{1}{3} = \frac{2}{3}$
    - $F(3) = 3 \cdot \frac{1}{3} = 1$
+
    $$
    F(x) =
    \begin{cases}
@@ -150,13 +196,14 @@ $$
    1 & x > 3
    \end{cases}
    $$
+
    *(A straight ramp from `(0, 0)` to `(3, 1)`, then flat at `1` forever!)*
 
 ![3-Meter Rod Continuous Uniform PDF and Piecewise Linear CDF](./assets/49_l17_uniform_rod_pdf_cdf.svg)
 
 ---
 
-## 5. PMF vs. PDF vs. CDF Summary & AI/ML Connections
+## 6. PMF vs. PDF vs. CDF Summary & AI/ML Connections
 
 | Feature | PMF $P(X = k)$ | PDF $f(x)$ | CDF $F(x) = P(X \le x)$ |
 | :--- | :---: | :---: | :---: |
@@ -168,6 +215,7 @@ $$
 | **Typical Plot** | Separated bars / stems | Smooth continuous curve | Non-decreasing step or S-curve |
 
 ### AI & Data Science Connections
+
 - **Interval probabilities in Python:** `scipy.stats.<dist>.cdf(b) - .cdf(a)` works cleanly without numerical integration.
 - **Density estimation (KDE):** `seaborn.kdeplot()` estimates a smooth PDF from finite continuous samples.
 - **Sampling & Inverse Transform (`ppf`):** Inverting the CDF ($F^{-1}(u)$) powers random number generators and quantile calculations (`norm.ppf(0.95) ≈ 1.645`).
@@ -175,7 +223,7 @@ $$
 
 ---
 
-## 6. Video Slips & ASR Clarifications
+## 7. Video Slips & ASR Clarifications
 
 Quick fact-checks from reading the full Hindi transcript verbatim:
 - **`02:37:48` (Naming):** Video calls PDF *"Probability **Distribution** Function"*. Standard name is **Probability _Density_ Function** (*CDF* is *Cumulative Distribution Function*).
@@ -189,7 +237,7 @@ Quick fact-checks from reading the full Hindi transcript verbatim:
 
 ---
 
-## 7. How to Pronounce the Math
+## 8. How to Pronounce the Math
 
 ### A. Symbol-by-Symbol Pronunciation Guide
 
@@ -200,7 +248,7 @@ Quick fact-checks from reading the full Hindi transcript verbatim:
 | $F(x) = P(X \le x)$ | CDF | *"capital F of x equals the probability that X is less than or equal to x"* | Note capital `F` vs. lowercase `f`! |
 | $\int_a^b f(x)\,dx$ | Definite integral | *"the integral from a to b of f of x, d x"* | Area under PDF on $[a, b]$ |
 | $\lim_{x \to +\infty} F(x) = 1$ | Limit at infinity | *"the limit as x approaches positive infinity of capital F of x equals one"* | CDF saturation |
-| $\dfrac{d}{dx} F(x)$ | Derivative | *"d by d x of capital F of x"* (or *"F prime of x"*) | Recovers PDF from CDF |
+| $\frac{d}{dx} F(x)$ | Derivative | *"d by d x of capital F of x"* (or *"F prime of x"*) | Recovers PDF from CDF |
 | $\exp(\cdot)$ | Exponential | *"e to the power of..."* | $\exp(-z^2/2) = e^{-z^2/2}$ |
 | $\text{m}^{-1}$ | Per meter | *"per meter"* / *"inverse meters"* | Density unit on a rod |
 | $F(b) - F(a)$ | Interval probability | *"capital F of b minus capital F of a"* | Equals $P(a \le X \le b)$ |
@@ -210,17 +258,18 @@ Quick fact-checks from reading the full Hindi transcript verbatim:
 | Equation | Spoken English |
 | :--- | :--- |
 | $P(a \le X \le b) = \displaystyle\int_a^b f(x)\,dx = F(b) - F(a)$ | *"The probability that X lies between a and b equals the integral from a to b of f of x d x, which equals capital F of b minus capital F of a."* |
-| $f(x) = \dfrac{1}{\sigma\sqrt{2\pi}}\,e^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2}$ | *"f of x equals one over sigma times the square root of two pi, times e to the negative one-half times the quantity x minus mu over sigma, squared."* |
-| $P(0.2 \le X \le 0.5) = (0.5 - 0.2) \cdot \dfrac{1}{3} = 0.1$ | *"The probability that X is between zero point two and zero point five equals zero point five minus zero point two, times one-third, which equals zero point one."* |
+| $f(x) = \frac{1}{\sigma\sqrt{2\pi}}\,e^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2}$ | *"f of x equals one over sigma times the square root of two pi, times e to the negative one-half times the quantity x minus mu over sigma, squared."* |
+| $P(0.2 \le X \le 0.5) = (0.5 - 0.2) \cdot \frac{1}{3} = 0.1$ | *"The probability that X is between zero point two and zero point five equals zero point five minus zero point two, times one-third, which equals zero point one."* |
 
 ### C. Quick Watchlist
+
 - **Lowercase `f(x)` vs. Capital `F(x)`:** Lowercase **`f`** = **PDF** (density curve); capital **`F`** = **CDF** (cumulative curve). Always say *"capital F"* aloud when reading CDF equations!
 - **PDF $\neq$ "Probability Distribution Function":** Say **"Probability _Density_ Function"** for continuous PDFs, and **"Probability _Mass_ Function"** for discrete PMFs.
 - **Density can exceed `1`:** A uniform distribution on $[0, 0.5]$ has constant PDF $f(x) = 2$ — completely valid because $0.5 \times 2 = 1$!
 
 ---
 
-## 8. Quick Self-Check
+## 9. Quick Self-Check
 
 1. **For a continuous random variable `X` (height in cm), what is $P(X = 170.000\ldots)$?**
    *Answer:* **`0`** — single points have zero width, so zero area under a PDF.

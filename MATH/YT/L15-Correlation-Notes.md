@@ -8,28 +8,61 @@
 
 ## Contents
 
-1. [Why Covariance Isn't Enough — Scale Dependence (INR vs. USD)](#1-why-covariance-isnt-enough--scale-dependence-inr-vs-usd)
-2. [Pearson's Correlation Formula & Range](#2-pearsons-correlation-formula--range)
-3. [Proof: Any Straight Line $y = mx + c$ Gives $r = \pm 1$](#3-proof-any-straight-line-y--mx--c-gives-r--pm-1)
+1. [Key Definitions & Core Explanations](#1-key-definitions--core-explanations)
+2. [Why Covariance Isn't Enough — Scale Dependence (INR vs. USD)](#2-why-covariance-isnt-enough--scale-dependence-inr-vs-usd)
+3. [Pearson's Correlation Formula & Range](#3-pearsons-correlation-formula--range)
+4. [Proof: Any Straight Line $y = mx + c$ Gives $r = \pm 1$](#4-proof-any-straight-line-y--mx--c-gives-r--pm-1)
 4. [Intuition & Correlation Spectrum ($r \in [-1, +1]$)](#4-intuition--correlation-spectrum-r-in--1-1)
-5. [Worked Two-Part Visual Quiz: Steep Line A vs. Shallow Line B](#5-worked-two-part-visual-quiz-steep-line-a-vs-shallow-line-b)
-6. [Covariance vs. Correlation & AI/ML Connections](#6-covariance-vs-correlation--aiml-connections)
-7. [How to Pronounce the Math](#7-how-to-pronounce-the-math)
-8. [Quick Self-Check](#8-quick-self-check)
+6. [Worked Two-Part Visual Quiz: Steep Line A vs. Shallow Line B](#6-worked-two-part-visual-quiz-steep-line-a-vs-shallow-line-b)
+7. [Covariance vs. Correlation & AI/ML Connections](#7-covariance-vs-correlation--aiml-connections)
+8. [How to Pronounce the Math](#8-how-to-pronounce-the-math)
+9. [Quick Self-Check](#9-quick-self-check)
 
 ---
 
-## 1. Why Covariance Isn't Enough — Scale Dependence (INR vs. USD)
+## 1. Key Definitions & Core Explanations
+
+- **Pearson Correlation ($\rho_{X,Y}$ / $r_{X,Y}$)**: Standardized covariance: $\frac{\text{Cov}(X, Y)}{\sigma_X \sigma_Y}$, always inside $[-1, +1]$.
+  - *Intuition:* Measures **both direction and tightness** of a straight-line relationship, free of units!
+- **Normalization (Standardizing)**: Dividing by $\sigma_X \sigma_Y$ — equivalent to taking covariance of the **Z-scores** of $X$ and $Y$.
+  - *Intuition:* Puts every feature on a universal `[-1, +1]` ruler so you can compare apples, rupees, and years.
+- **Scale & Shift Invariance**: Adding constants ($X + b$) or multiplying by positive constants ($aX$, $a > 0$) leaves $r$ unchanged.
+  - *Intuition:* Converting salary from INR to USD (`÷ 80`) or °C to °F never changes how tightly linear the data is!
+- **Unitless Quantity**: Numerator and denominator carry identical product units ($\text{unit}_X \cdot \text{unit}_Y$), canceling completely.
+  - *Intuition:* `r = 0.85` is a pure number — never write `"0.85 meters"` or `"0.85 INR"`.
+- **Cauchy–Schwarz Inequality**: $\lvert \text{Cov}(X, Y) \rvert \le \sigma_X \sigma_Y$ for all finite-variance random variables.
+  - *Intuition:* The exact mathematical guarantee proving Pearson correlation can **never** exceed `+1` or drop below `−1`.
+- **Sign Function ($\operatorname{sign}(m)$)**: $+1$ if $m > 0$, $-1$ if $m < 0$, $0$ if $m = 0$.
+  - *Intuition:* Why *every* tilted straight line yields $r = +1$ or $-1$, regardless of how steep or shallow it is!
+- **Multicollinearity**: Two or more predictor features strongly linearly correlated with each other ($\lvert r \rvert$ close to `1`).
+  - *Intuition:* Confuses linear regression coefficient weights (inflated variance / unstable signs).
+- **Coefficient of Determination ($R^2$)**: Fraction of variance in $Y$ explained linearly by $X$; equals **$r^2$** in simple 1-feature OLS regression.
+  - *Intuition:* If `r = 0.8`, then `64%` of $Y$'s variance tracks the straight-line trend with $X$.
+- **Confounding Variable**: Hidden third variable driving both $X$ and $Y$ (e.g., *summer heat* driving ice-cream sales and drowning).
+  - *Intuition:* The classic reason **correlation does not imply causation**!
+- **Spearman Rank Correlation ($r_s$)**: Pearson correlation computed on the **ranks** of $X$ and $Y$ instead of raw values.
+  - *Intuition:* Catches curved-but-monotonic trends (e.g., $y = e^x$ or $y = \log x$) and resists outliers!
+
+> **Practical Strength Rule of Thumb (Context-Dependent!):**
+> `|r| = 0.0–0.2` (negligible / very weak) · `0.2–0.5` (weak–moderate) · `0.5–0.8` (moderate–strong) · `0.8–1.0` (very strong). *(In noisy human behavior studies `r = 0.35` can be meaningful; in physics experiments `r = 0.95` might still look noisy!)*
+
+---
+
+## 2. Why Covariance Isn't Enough — Scale Dependence (INR vs. USD)
 
 Before introducing correlation, the video highlights a major gap of **covariance** (`02:18:22–02:19:50`): **changing the units changes $\text{Cov}(X, Y)$!**
 
 ### Course Example: Age vs. Salary
+
 - **Age ($X$):** $\{30, 35, 40\}$ years ($\bar{x} = 35$)
 - **Salary in INR ($Y_{\text{INR}}$):** $\{₹10\text{L},\; ₹15\text{L},\; ₹20\text{L}\}$ ($\bar{y} = ₹15\text{L}$)
+
   $$
   \text{Cov}(X, Y_{\text{INR}}) = \frac{(-5)(-500{,}000) + 0 + (5)(500{,}000)}{3 - 1} = \mathbf{2{,}500{,}000} \;\text{INR}\cdot\text{yr}
   $$
+
 - **Same Salary in USD ($Y_{\text{USD}} = Y_{\text{INR}} / 80$):** $\{\$12{,}500,\; \$18{,}750,\; \$25{,}000\}$
+
   $$
   \text{Cov}(X, Y_{\text{USD}}) = \frac{2{,}500{,}000}{80} = \mathbf{31{,}250} \;\text{USD}\cdot\text{yr}
   $$
@@ -40,7 +73,7 @@ Clearly $\text{Cov}(\text{Age}, \text{Salary}_{\text{INR}}) \neq \text{Cov}(\tex
 
 ---
 
-## 2. Pearson's Correlation Formula & Range
+## 3. Pearson's Correlation Formula & Range
 
 **Pearson's correlation coefficient** ($\rho_{X, Y}$ for population, $r_{X, Y}$ for sample) divides covariance by the product of both standard deviations:
 
@@ -59,7 +92,7 @@ $$
 
 ---
 
-## 3. Proof: Any Straight Line $y = mx + c$ Gives $r = \pm 1$
+## 4. Proof: Any Straight Line $y = mx + c$ Gives $r = \pm 1$
 
 Suppose every point lies on a straight line $y_i = mx_i + c$ with non-zero slope $m \neq 0$ (`02:21:42–02:24:05`). Then $\bar{y} = m\bar{x} + c$, so the intercept $c$ cancels:
 
@@ -84,9 +117,10 @@ $$
 
 ---
 
-## 4. Intuition & Correlation Spectrum ($r \in [-1, +1]$)
+## 5. Intuition & Correlation Spectrum ($r \in [-1, +1]$)
 
 **Whiteboard definition (`02:24:13–02:25:55`):**
+
 > *"A statistical measure that expresses the extent to which two variables $X$ and $Y$ are **linearly related**."*
 
 Practical reading: *"With how much accuracy can you **linearly** predict $Y$ if you know $X$?"*
@@ -96,7 +130,7 @@ Practical reading: *"With how much accuracy can you **linearly** predict $Y$ if 
 
 ---
 
-## 5. Worked Two-Part Visual Quiz: Steep Line A vs. Shallow Line B
+## 6. Worked Two-Part Visual Quiz: Steep Line A vs. Shallow Line B
 
 Compare two perfect straight lines over the same $x$-spread (`02:26:03–02:28:40`) — e.g., **Line A** ($y = 3x$, steep) and **Line B** ($y = 0.5x$, shallow):
 
@@ -109,7 +143,7 @@ Compare two perfect straight lines over the same $x$-spread (`02:26:03–02:28:4
 
 ---
 
-## 6. Covariance vs. Correlation & AI/ML Connections
+## 7. Covariance vs. Correlation & AI/ML Connections
 
 | Property | Covariance $\text{Cov}(X, Y)$ | Pearson Correlation $\rho_{X, Y}$ / $r$ |
 | :--- | :---: | :---: |
@@ -120,6 +154,7 @@ Compare two perfect straight lines over the same $x$-spread (`02:26:03–02:28:4
 | **Detects Non-Linear Curves?** | **No** ($y = x^2 \implies 0$) | **No** ($y = x^2 \implies 0$) |
 
 ### AI & Data Science Connections
+
 - **Feature Selection & Multicollinearity:** Drop or combine highly correlated predictors ($\lvert r \rvert > 0.9$) in linear/logistic regression to stabilize coefficient estimates.
 - **Simple Linear Regression $R^2$:** In single-feature OLS regression, the coefficient of determination equals **$R^2 = r^2$**!
 - **Correlation $\neq$ Causation:** Ice-cream sales and drowning rates are strongly correlated only because *summer heat* drives both (confounding variable).
@@ -127,7 +162,7 @@ Compare two perfect straight lines over the same $x$-spread (`02:26:03–02:28:4
 
 ---
 
-## 7. How to Pronounce the Math
+## 8. How to Pronounce the Math
 
 ### A. Symbol-by-Symbol Pronunciation Guide
 
@@ -148,19 +183,20 @@ Compare two perfect straight lines over the same $x$-spread (`02:26:03–02:28:4
 
 | Equation | Spoken English |
 | :--- | :--- |
-| $\rho_{X, Y} = \dfrac{\text{Cov}(X, Y)}{\sigma_X \, \sigma_Y}$ | *"Rho of X and Y equals the covariance of X and Y, divided by sigma sub X times sigma sub Y."* |
-| $r = \dfrac{m}{\lvert m \rvert} = \operatorname{sign}(m)$ | *"r equals m over the absolute value of m, which is the sign of m."* |
+| $\rho_{X, Y} = \frac{\text{Cov}(X, Y)}{\sigma_X \, \sigma_Y}$ | *"Rho of X and Y equals the covariance of X and Y, divided by sigma sub X times sigma sub Y."* |
+| $r = \frac{m}{\lvert m \rvert} = \operatorname{sign}(m)$ | *"r equals m over the absolute value of m, which is the sign of m."* |
 | $\text{Cov}(X, mx + c) = m\,\text{Var}(X)$ | *"The covariance of X and m X plus c equals m times the variance of X."* |
 | $\lvert \text{Cov}(X, Y) \rvert \le \sigma_X \sigma_Y$ | *"The absolute value of the covariance of X and Y is less than or equal to sigma sub X times sigma sub Y."* |
 
 ### C. Quick Watchlist
+
 - **$\rho$ ("rho") vs. $p$ ("p-value"):** Greek $\rho$ looks like a rounded italic `p` — always pronounce it **"rho"** when talking about correlation!
 - **Steeper slope $\neq$ higher correlation:** A $100\times$ steeper perfect line still has $r = +1.0$, not $r = +100$.
 - **Zero correlation $\neq$ independence:** Just like covariance, Pearson $r = 0$ only rules out a **linear** trend (it still misses $y = x^2$).
 
 ---
 
-## 8. Quick Self-Check
+## 9. Quick Self-Check
 
 1. **You convert both `Height` (m $\to$ cm, $\times 100$) and `Weight` (kg $\to$ g, $\times 1{,}000$). What happens to Pearson $r$?**
    *Answer:* **Nothing** — $r$ stays **exactly the same** (positive scaling cancels out in numerator and denominator!).

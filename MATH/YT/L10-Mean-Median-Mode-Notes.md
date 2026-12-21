@@ -8,17 +8,50 @@
 
 ## Contents
 
-1. [Mean (Arithmetic Average) & the Outlier Problem](#1-mean-arithmetic-average--the-outlier-problem)
-2. [Median — Outlier-Robust Middle Value](#2-median--outlier-robust-middle-value)
-3. [Mode — Most Frequently Occurring Value](#3-mode--most-frequently-occurring-value)
-4. [Weighted Mean — College CGPA & Credit Sensitivity](#4-weighted-mean--college-cgpa--credit-sensitivity)
-5. [When to Use Which & AI/ML Connections](#5-when-to-use-which--aiml-connections)
-6. [How to Pronounce the Math](#6-how-to-pronounce-the-math)
-7. [Quick Self-Check](#7-quick-self-check)
+1. [Key Definitions & Core Explanations](#1-key-definitions--core-explanations)
+2. [Mean (Arithmetic Average) & the Outlier Problem](#2-mean-arithmetic-average--the-outlier-problem)
+3. [Median — Outlier-Robust Middle Value](#3-median--outlier-robust-middle-value)
+4. [Mode — Most Frequently Occurring Value](#4-mode--most-frequently-occurring-value)
+5. [Weighted Mean — College CGPA & Credit Sensitivity](#5-weighted-mean--college-cgpa--credit-sensitivity)
+6. [When to Use Which & AI/ML Connections](#6-when-to-use-which--aiml-connections)
+7. [How to Pronounce the Math](#7-how-to-pronounce-the-math)
+8. [Quick Self-Check](#8-quick-self-check)
 
 ---
 
-## 1. Mean (Arithmetic Average) & the Outlier Problem
+## 1. Key Definitions & Core Explanations
+
+- **Measure of Central Tendency**: A single summary statistic locating the *"center"* or *"typical value"* of a distribution.
+  - *Intuition:* One number trying to stand in for an entire column of data (mean, median, mode).
+- **Arithmetic Mean ($\bar{x}$, $\mu$)**: Sum of all observations divided by count: $\bar{x} = \frac{1}{n}\sum_{i=1}^n x_i$.
+  - *Intuition:* The **seesaw balance point** of the data — every extreme value acts like a heavy weight pulling it!
+- **Population ($\mu$) vs. Sample ($\bar{x}$)**: $\mu$ averages the *entire* population of size $N$; $\bar{x}$ averages an observed subset of size $n$.
+  - *Intuition:* $\mu$ is usually unknown truth; $\bar{x}$ is our estimate from collected data.
+- **Outlier**: An observation lying unusually far from the bulk of the remaining data (e.g., `1,000` fans vs. `8–12`).
+  - *Intuition:* An extreme anomaly — can be a genuine rare case (billionaire income) or a data-entry typo.
+- **Median ($\tilde{x}$)**: The `50th` percentile — middle value of the **sorted** data (average of middle two if $n$ is even).
+  - *Intuition:* Splits the dataset strictly **50% below / 50% above**; ignores *how extreme* the outer values are!
+- **Order Statistic ($x_{(k)}$)**: The $k$-th smallest observation after sorting $x_{(1)} \le x_{(2)} \le \dots \le x_{(n)}$.
+  - *Intuition:* Formal label for *"sorted position #k"* used to define median and percentiles.
+- **Mode**: The value(s) appearing with the **highest frequency** (`unimodal` = 1, `bimodal` = 2, `multimodal` = 3+).
+  - *Intuition:* The *"most popular"* value — the only central measure that works on pure text labels!
+- **Weighted Mean ($\bar{x}_w$)**: $\frac{\sum w_i x_i}{\sum w_i}$, where each observation $x_i$ carries importance weight $w_i \ge 0$.
+  - *Intuition:* Like an ordinary mean where higher-credit courses (or larger groups) count more heavily.
+- **Skewness**: Asymmetry of a distribution's tail (*right-skew*: long high tail; *left-skew*: long low tail).
+  - *Intuition:* Tells you which way outliers are pulling the mean away from the median!
+- **Robust Statistic**: A summary measure barely affected when a fraction of observations are corrupted or extreme.
+  - *Intuition:* **Median** is robust (`50%` breakdown point); **Mean** has `0%` breakdown (one `∞` ruins it!).
+- **Imputation**: Replacing missing (`NaN`) cells with a plausible substitute (mean, median, mode, or model prediction).
+  - *Intuition:* Choosing **median** over mean for skewed income keeps missing-value fills realistic.
+
+> **Skewness Rule of Thumb (How Mean, Median & Mode Line Up):**
+> - **Symmetric (bell curve):** $\text{Mode} \approx \text{Median} \approx \text{Mean}$
+> - **Right-skewed** (e.g., salaries, house prices — rare huge values pull right): $\text{Mode} < \text{Median} < \text{Mean}$
+> - **Left-skewed** (e.g., easy exam scores — rare very low scores pull left): $\text{Mean} < \text{Median} < \text{Mode}$
+
+---
+
+## 2. Mean (Arithmetic Average) & the Outlier Problem
 
 The **mean** summarizes a dataset with a single *"typical"* value — if you pick a random observation (e.g., student height or number of fans in a home), it gives the balancing point of the data:
 
@@ -29,6 +62,7 @@ $$
 *(For a full population, write $\mu = \dfrac{1}{N}\sum_{i=1}^{N} x_i$.)*
 
 ### Worked Example (`01:37:34–01:38:24`)
+
 Dataset: $\{10, 11, 12, 9, 8\}$, with $n = 5$:
 
 $$
@@ -36,6 +70,7 @@ $$
 $$
 
 ### The Flaw — Extreme Outliers (`01:38:33–01:39:31`)
+
 Now include **Ambani's house**, which has **`1,000` fans**! The dataset becomes $\{8, 9, 10, 11, 12, 1000\}$ ($n = 6$):
 
 $$
@@ -48,7 +83,7 @@ An observation far above or below the general pattern (like $1{,}000$) is called
 
 ---
 
-## 2. Median — Outlier-Robust Middle Value
+## 3. Median — Outlier-Robust Middle Value
 
 The **median** ($\tilde{x}$) solves the outlier problem by focusing purely on **position** after sorting the data in ascending order: $x_{(1)} \le x_{(2)} \le \dots \le x_{(n)}$.
 
@@ -61,10 +96,12 @@ x_{\left(\frac{n+1}{2}\right)} & \text{if } n \text{ is odd} \\[6pt]
 $$
 
 ### Worked Examples (`01:39:41–01:40:33`)
+
 1. **Odd $n = 5$ (no outlier):** Sort $\{11, 10, 12, 9, 8\} \to \{8, 9, \mathbf{10}, 11, 12\}$
    - Middle ($3$rd) value $\implies \tilde{x} = \mathbf{10}$.
 2. **Even $n = 6$ (with Ambani's `1,000` outlier!):** Sorted $\{8, 9, \mathbf{10}, \mathbf{11}, 12, 1000\}$
    - Average the two middle values ($3$rd and $4$th):
+
      $$
      \tilde{x} = \frac{10 + 11}{2} = \mathbf{10.5}
      $$
@@ -75,7 +112,7 @@ While the **mean** explodes from $10 \to 175$, the **median** barely moves from 
 
 ---
 
-## 3. Mode — Most Frequently Occurring Value
+## 4. Mode — Most Frequently Occurring Value
 
 The **mode** is the value with the **highest frequency (count)** in the dataset:
 
@@ -84,6 +121,7 @@ $$
 $$
 
 ### Worked Example (`01:41:09–01:42:00`)
+
 Fan counts observed across $n = 10$ homes (`2 + 1 + 3 + 2 + 2 = 10`):
 
 | Fan Count ($x$) | `8` | `9` | **`10`** | `11` | `12` |
@@ -96,7 +134,7 @@ Since **`10`** occurs most often (`3` times), **$\text{Mode} = 10$**.
 
 ---
 
-## 4. Weighted Mean — College CGPA & Credit Sensitivity
+## 5. Weighted Mean — College CGPA & Credit Sensitivity
 
 When some observations matter **more** than others, assign a non-negative **weight** $w_i$ to each value $x_i$:
 
@@ -105,6 +143,7 @@ $$
 $$
 
 ### Worked Example — College Grades (`01:42:05–01:45:18`)
+
 Suppose you take **3 Core courses (`C1, C2, C3`)** and **2 Electives (`EC1, EC2`)**, graded out of `10`:
 
 | Course | Type | Credits / Weight ($w_i$) | Grade ($x_i$) | Contribution ($w_i x_i$) | Share of Score |
@@ -123,6 +162,7 @@ $$
 *(Matches the video's `"7 point something, around 8"` at `01:44:18`.)*
 
 ### Weight Sensitivity Insight (`01:44:31–01:45:10`)
+
 - **`C1` drops by `2` points (`8 → 6`):** Weighted score drops by $2 \times 4 = \mathbf{8}$ $\implies \dfrac{93}{13} \approx \mathbf{7.15}$ ($-0.62$ GPA).
 - **`EC2` jumps by `3` points (`7 → 10`):** Weighted score rises by only $3 \times 1 = \mathbf{3}$ $\implies \dfrac{104}{13} = \mathbf{8.00}$ ($+0.23$ GPA).
 - **Both together (`-8 + 3 = -5`):** $\dfrac{96}{13} \approx \mathbf{7.38}$ — GPA **still drops** because `C1` carries **$4\times$** the weight of `EC2`!
@@ -131,7 +171,7 @@ $$
 
 ---
 
-## 5. When to Use Which & AI/ML Connections
+## 6. When to Use Which & AI/ML Connections
 
 | Measure | Robust to Outliers? | Works on Categorical Data? | Best Used For |
 | :--- | :---: | :---: | :--- |
@@ -141,13 +181,14 @@ $$
 | **Weighted Mean ($\bar{x}_w$)** | Depends on weights | No | GPA, portfolio returns, weighted F1 / class-imbalanced loss |
 
 ### ML Connections
+
 - **Missing-Value Imputation:** Use **median** for skewed numeric columns (e.g., salary), **mean** for clean symmetric numeric columns, and **mode** for categorical columns (e.g., city).
 - **Weighted Averages in Evaluation:** `weighted` Precision/Recall/F1 weight each class's score by its support ($w_i = n_i$), exactly like credit-weighted GPA!
 - **Deep Learning:** Softmax-weighted averages (Attention in Transformers!) compute $\sum_i w_i \mathbf{v}_i$ where $\sum_i w_i = 1$.
 
 ---
 
-## 6. How to Pronounce the Math
+## 7. How to Pronounce the Math
 
 ### A. Symbol-by-Symbol Pronunciation Guide
 
@@ -169,19 +210,20 @@ $$
 
 | Equation | Spoken English |
 | :--- | :--- |
-| $\bar{x} = \dfrac{1}{n}\sum_{i=1}^{n} x_i$ | *"x bar equals one over n times the sum from i equals one to n of x-sub-i."* |
-| $\tilde{x} = \dfrac{x_{(n/2)} + x_{(n/2+1)}}{2}$ | *"x tilde equals the average of the n-over-two-th and the n-over-two-plus-one-th sorted values."* |
+| $\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i$ | *"x bar equals one over n times the sum from i equals one to n of x-sub-i."* |
+| $\tilde{x} = \frac{x_{(n/2)} + x_{(n/2+1)}}{2}$ | *"x tilde equals the average of the n-over-two-th and the n-over-two-plus-one-th sorted values."* |
 | $\text{Mode}(X) = \arg\max_x \text{Count}(X = x)$ | *"The mode of X is the value of x that maximizes the count of observations equal to x."* |
-| $\bar{x}_w = \dfrac{\sum_{i=1}^{n} w_i x_i}{\sum_{i=1}^{n} w_i} = \dfrac{101}{13} \approx 7.77$ | *"x bar sub w equals the sum of w-sub-i times x-sub-i, divided by the sum of w-sub-i, which is one hundred one over thirteen, approximately seven point seven seven."* |
+| $\bar{x}_w = \frac{\sum_{i=1}^{n} w_i x_i}{\sum_{i=1}^{n} w_i} = \frac{101}{13} \approx 7.77$ | *"x bar sub w equals the sum of w-sub-i times x-sub-i, divided by the sum of w-sub-i, which is one hundred one over thirteen, approximately seven point seven seven."* |
 
 ### C. Quick Watchlist
+
 - **Always sort before Median!** Never take the middle element of an unsorted list.
 - **Note on `Mean` vs. `Weighted Mean`:** An ordinary mean is simply a weighted mean where all weights are equal ($w_i = 1$, so $\sum w_i = n$).
 - **Don't confuse `argmax` with `max`:** $\max$ returns the **highest frequency** (`3`), whereas $\arg\max$ returns **which value** achieved it (`10` fans = the Mode!).
 
 ---
 
-## 7. Quick Self-Check
+## 8. Quick Self-Check
 
 1. **Find Mean, Median, and Mode of $\{2, 3, 3, 4, 100\}$.**
    *Answer:* Mean $= 112/5 = 22.4$ (skewed by `100`), Median $= 3$, Mode $= 3$.

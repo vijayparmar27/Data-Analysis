@@ -16,12 +16,65 @@
 
 ## Contents
 
-1. [L-1: Introduction to Probability](#l-1-introduction-to-probability)
-2. [L-2: Sets for Probability](#l-2-sets-for-probability)
-3. [L-3: Fair vs. Unfair Events](#l-3-fair-vs-unfair-events)
-4. [Quick Master Reference & ML Connections](#quick-master-reference--ml-connections)
-5. [How to Pronounce the Math](#how-to-pronounce-the-math)
-6. [Quick Self-Check](#quick-self-check)
+1. [Key Definitions & Core Explanations](#key-definitions--core-explanations)
+2. [L-1: Introduction to Probability](#l-1-introduction-to-probability)
+3. [L-2: Sets for Probability](#l-2-sets-for-probability)
+4. [L-3: Fair vs. Unfair Events](#l-3-fair-vs-unfair-events)
+5. [Quick Master Reference & ML Connections](#quick-master-reference--ml-connections)
+6. [How to Pronounce the Math](#how-to-pronounce-the-math)
+7. [Quick Self-Check](#quick-self-check)
+
+---
+
+## Key Definitions & Core Explanations
+
+- **Random Experiment (Trial)**: A repeatable procedure with a well-defined set of outcomes whose specific result cannot be predicted in advance.
+  - *Intuition:* An action with uncertain outcome — e.g., flipping a coin, rolling a die, or showing an ad to a user.
+- **Outcome ($\omega$)**: A single indivisible result of one execution of an experiment.
+  - *Intuition:* One specific result, like rolling a `4` or getting `Heads`.
+- **Sample Space ($S$)**: The set of *all* possible outcomes of an experiment; every run produces exactly one element of $S$.
+  - *Intuition:* The complete menu of possibilities — nothing missing, nothing extra.
+- **Event ($E \subseteq S$)**: Any subset of the sample space $S$ (including $\emptyset$ and $S$ itself).
+  - *Intuition:* A question you care about — e.g., *"rolled an odd number"* $= \{1, 3, 5\}$.
+- **Cardinality ($n(E)$ / $\lvert E \rvert$)**: The number of distinct elements contained in a finite set $E$.
+  - *Intuition:* Simply counting how many items sit inside the curly braces.
+- **Equally Likely Outcomes**: Outcomes that share the exact same chance of occurring (symmetry / no bias).
+  - *Intuition:* Required for the ratio $\frac{n(E)}{n(S)}$ — do *not* use it on a weighted die!
+- **Classical Probability**: $P(E) = \frac{n(E)}{n(S)}$, derived logically from symmetry before running trials.
+  - *Intuition:* Counting favorable outcomes over total equally likely outcomes.
+- **Empirical (Experimental) Probability**: $\hat{P}_n(E) = \frac{\text{occurrences of } E}{n}$, measured by actually repeating an experiment $n$ times.
+  - *Intuition:* Observed frequency in real data — gets closer to the truth as $n$ grows.
+- **Set**: An organized, unordered collection of distinct objects (elements); duplicates are not counted twice.
+  - *Intuition:* A labeled bucket of items, like *"students in Class 9."*
+- **Universal Set ($U$)**: The overarching set containing every element relevant to the current problem.
+  - *Intuition:* The outer rectangle of a Venn diagram — defines the whole world under discussion.
+- **Subset ($\subseteq$) vs. Proper Subset ($\subset$)**: $A \subseteq B$ means every element of $A$ is in $B$; $A \subset B$ additionally requires $A \neq B$.
+  - *Intuition:* In probability, $E = S$ (certain event) is allowed, so $E \subseteq S$ is the exact rule.
+- **Complement ($S \setminus E$ or $E^c$)**: Every outcome in $S$ that is **not** in $E$; $P(E^c) = 1 - P(E)$.
+  - *Intuition:* The *"opposite"* event — e.g., complement of odd is even.
+- **Intersection ($A \cap B$)**: Elements belonging to **both** $A$ **and** $B$ simultaneously.
+  - *Intuition:* The overlapping lens of two Venn circles (`AND`).
+- **Union ($A \cup B$)**: Elements belonging to $A$, **or** $B$, **or both** (unique elements only).
+  - *Intuition:* Merging two lists while deleting duplicates (`OR`).
+- **Inclusion–Exclusion**: $n(A \cup B) = n(A) + n(B) - n(A \cap B)$.
+  - *Intuition:* Prevents counting overlapping items twice when merging two groups.
+- **Disjoint / Mutually Exclusive**: Two sets with zero overlap: $A \cap B = \emptyset$ and $n(A \cap B) = 0$.
+  - *Intuition:* Impossible for both to happen at the same time.
+- **Empty (Null) Set ($\emptyset$)**: The unique set containing zero elements; its count is $0$, not $\emptyset$.
+  - *Intuition:* An empty folder — the *folder* is $\emptyset$, the *item count* is `0`.
+- **Venn Diagram**: Visual diagram using closed curves (circles) inside a rectangle ($U$) to depict set relationships.
+  - *Intuition:* A quick picture that immediately reveals overlaps and gaps.
+- **Fair vs. Biased (Unfair) Event**: Fair if long-run empirical frequency converges to theoretical probability; biased if it persistently diverges.
+  - *Intuition:* A fair coin settles near `50%` Heads; a weighted coin settles elsewhere (say `70%`).
+- **Law of Large Numbers (LLN)**: As independent trial count $n \to \infty$, $\hat{P}_n(E)$ converges to the true probability $P(E)$.
+  - *Intuition:* Small samples fluctuate wildly; huge samples stabilize on the truth.
+
+> **Three Ways People Think About Probability:**
+> 1. **Classical (counting):** Used in L-1 (`3/6 = 0.5` for odd on a fair die).
+> 2. **Frequentist (long-run trials):** Used in L-3 (`500,010 / 1,000,000 ≈ 0.5` for a fair coin).
+> 3. **Subjective / Bayesian (degree of belief updated by evidence):** Previewed in L-1's *"chances"* intuition and developed formally in L-6 (**Bayes' Theorem**).
+>
+> **Why Subtract $n(A \cap B)$ Only _Once_ (Not Twice)?** Students in the overlap are counted **twice** in $n(A) + n(B)$ (once in $A$, once in $B$). Subtracting $n(A \cap B)$ **once** leaves them counted **exactly once** ($2 - 1 = 1$). Subtracting it twice would erase them completely!
 
 ---
 
@@ -30,6 +83,7 @@
 ### 1. Definition & Intuition
 
 **Whiteboard definition:**
+
 > *"Probability is the measure of the likelihood or chances that an event will occur."*
 
 #### Why Measure Likelihood as a Number? (Income Analogy)
@@ -81,18 +135,25 @@ where $n(E) = \lvert E \rvert$ is the cardinality (element count) of event $E$, 
 #### Example: Rolling an Odd Number on a Fair Die
 
 1. **Sample space and uniform distribution (PMF):**
+
    $$
    S = \{1, 2, 3, 4, 5, 6\}, \qquad P(X = k) = \frac{1}{6} \approx 0.1667 \quad \forall k \in S
    $$
+
 2. **Event (odd number) and complement:**
+
    $$
    E = \{1, 3, 5\}, \qquad S \setminus E = \{2, 4, 6\}, \qquad n(E) = 3,\; n(S) = 6
    $$
+
 3. **Probability calculation:**
+
    $$
    P(E) = \frac{n(E)}{n(S)} = \frac{3}{6} = \frac{1}{2} = 0.5 = 50\% \quad \left(\frac{50}{100}\right)
    $$
+
    Equivalently, summing the individual probabilities of the odd faces:
+
    $$
    P(E) = \sum_{k \in \{1, 3, 5\}} P(X = k) = \frac{1}{6} + \frac{1}{6} + \frac{1}{6} = \frac{3}{6} = 0.5
    $$
@@ -114,6 +175,7 @@ $$
 - This motivates **L-3**: *how do we define and test whether a coin, die, or process is "fair"?*
 
 ### L-1 Key Takeaways
+
 - Probability quantifies uncertainty on $[0, 1]$, with $0$ = impossible and $1$ = certain.
 - Always specify $S$ first; every event satisfies $E \subseteq S$.
 - For equally likely outcomes, $P(E) = \dfrac{n(E)}{n(S)}$.
@@ -125,6 +187,7 @@ $$
 ### 1. What is a Set?
 
 **Whiteboard definition:**
+
 > *"Sets: An organized collection of objects."*
 
 The video covers only the set-theory primitives required for probability — **universal set** ($U$), **intersection** ($\cap$), **union** ($\cup$), **inclusion–exclusion**, and **disjoint / empty sets** ($\emptyset$) — visualized with **Venn diagrams**.
@@ -197,6 +260,7 @@ $$
 > **Formal Math Note (`7:47` on whiteboard):** The board writes $n(A \cap B) = \varphi$ (labeled *"null set"*). Strictly speaking, set equality and cardinality are distinct types: the **set** is empty ($A \cap B = \emptyset$), and its **count** is zero ($n(A \cap B) = 0$).
 
 ### L-2 Key Takeaways
+
 - $U$ is the universal set containing all elements under consideration.
 - **Intersection ($A \cap B$)** = common elements (**AND**); **Union ($A \cup B$)** = combined unique elements (**OR**).
 - **Inclusion–Exclusion:** $n(A \cup B) = n(A) + n(B) - n(A \cap B)$ prevents double-counting.
@@ -259,6 +323,7 @@ $$
 If the observed rate persistently diverges from $P_{\text{theory}}(E)$ even for very large $n$, the process is **unfair / biased**.
 
 ### L-3 Key Takeaways
+
 - Never judge fairness from a tiny sample ($n = 10$ produces normal random variation).
 - A fair event's empirical frequency $\hat{P}_n(E)$ converges to its theoretical probability $P_{\text{theory}}(E)$ as $n \to \infty$.
 
@@ -272,19 +337,21 @@ If the observed rate persistently diverges from $P_{\text{theory}}(E)$ even for 
 | :--- | :--- | :--- |
 | **Probability Range** | $0 \le P(E) \le 1$ | $0$ = impossible, $1$ = certain |
 | **Sample Space & Event** | $E \subseteq S$, $n(S) = \lvert S \rvert$ | Event is a subset of all outcomes |
-| **Classical Probability** | $P(E) = \dfrac{n(E)}{n(S)}$ | Ratio for equally likely outcomes |
+| **Classical Probability** | $P(E) = \frac{n(E)}{n(S)}$ | Ratio for equally likely outcomes |
 | **Intersection (`AND`)** | $A \cap B = \{x \in U : x \in A \text{ and } x \in B\}$ | Common elements in both sets |
 | **Union (`OR`)** | $n(A \cup B) = n(A) + n(B) - n(A \cap B)$ | Unique elements without double-counting |
 | **Disjoint / Empty Set** | $A \cap B = \emptyset \implies n(A \cap B) = 0$ | No overlap (mutually exclusive) |
 | **Empirical Convergence** | $\lim_{n \to \infty} \hat{P}_n(E) = P_{\text{theory}}(E)$ | Fairness criterion (LLN intuition) |
 
 ### Connection to Existing Repo Notes
+
 - **L-1 + L-2 $\to$ [1. Probability-Addition-Rule.md](file:///Users/svaggy/vijay/code/LEARN/Data-Analysis/MATH/Probability/Notes/1.%20Probability-Addition-Rule.md):**
   Dividing $n(A \cup B)$ by $n(S)$ yields $P(A \cup B) = P(A) + P(B) - P(A \cap B)$; disjoint sets ($n(A \cap B) = 0$) reduce to mutually exclusive events.
 - **L-2 ($\cap$) $\to$ [2. Probability-Multiplication-Rule.md](file:///Users/svaggy/vijay/code/LEARN/Data-Analysis/MATH/Probability/Notes/2.%20Probability-Multiplication-Rule.md):**
   The intersection $A \cap B$ represents the joint event $P(A \text{ and } B)$, computed via $P(A)P(B)$ (independent) or $P(A)P(B \mid A)$ (dependent).
 
 ### Data Analysis & AI/ML Relevance
+
 - **Calibrated model outputs:** Classification models output probabilities constrained to $[0, 1]$ (e.g., sigmoid/softmax), matching L-1's scale.
 - **Distinct user / cohort counts:** Computing users in segment $A$ OR segment $B$ requires subtracting the overlap $n(A \cap B)$ (`COUNT(DISTINCT id)` / SQL `UNION`), never blindly summing counts.
 - **A/B testing & sample size:** Just as $\hat{P}_{10}(H) = 0.60$ is noisy, small sample sizes in A/B experiments produce high variance — larger $n$ shrinks $\lvert \hat{P}_n - P \rvert$ around the true conversion rate.
@@ -342,6 +409,7 @@ If the observed rate persistently diverges from $P_{\text{theory}}(E)$ even for 
 | $\lim_{n \to \infty} \hat{P}_n(H) = P_{\text{theory}}(H)$ | *"The limit as n approaches infinity of P-hat sub n of H equals the theoretical probability of H."* |
 
 ### C. Same-Symbol / Easy-to-Confuse Watchlist
+
 - **Vertical bars:**
   - Around a **set** ($\lvert S \rvert$) $\to$ *"cardinality / size of S"*.
   - Around a **number** ($\lvert -0.1 \rvert$) $\to$ *"absolute value of negative zero point one"*.
